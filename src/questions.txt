@@ -1,0 +1,144 @@
+Q s1e1a|s1e1|cloze|Mục đích, định nghĩa
+S 通関業法は、通関業を営む者についてその業務の規制、（イ）の設置等必要な事項を定め、その業務の適正な運営を図ることにより、関税の申告納付その他貨物の通関に関する手続の（ロ）な実施を確保することを目的とする。 || Luật Kinh doanh thông quan quy định các nội dung cần thiết như quản lý nghiệp vụ của người kinh doanh thông quan, việc bố trí (イ)..., nhằm bảo đảm các thủ tục thông quan hàng hóa như khai nộp thuế được thực hiện một cách (ロ).
+o 通関士 || tsukanshi
+o 営業所 || văn phòng
+o 適正かつ迅速 || đúng đắn và nhanh chóng
+o 公正かつ円滑 || công bằng và trôi chảy
+o 確実かつ効率的 || chắc chắn và hiệu quả
+A イ=1,ロ=3
+E Điều 1. Cụm phải thuộc nguyên văn: 通関士の設置等 và 適正かつ迅速な実施.
+Q s1e1b|s1e1|multi|Giấy phép kinh doanh
+S 次の記述は、通関業の許可に関するものであるが、その記述の正しいものはどれか。すべてを選びなさい。 || Các phát biểu sau nói về giấy phép kinh doanh thông quan. Phát biểu nào đúng? Chọn tất cả.
+o+ 通関業を営もうとする者は、財務大臣の許可を受けなければならない。 || Người muốn kinh doanh thông quan phải được Bộ trưởng Tài chính cho phép. || Đúng nguyên tắc ở Điều 3.
+o- 通関業を営もうとする者は、財務大臣に届け出れば足りる。 || Người muốn kinh doanh thông quan chỉ cần thông báo cho Bộ trưởng Tài chính. || Phải là 許可, không phải 届出.
+o+ 財務大臣は、通関業の許可に条件を付することができる。 || Bộ trưởng Tài chính có thể kèm điều kiện vào giấy phép. || Đúng. Ví dụ giới hạn loại hàng hoặc thời hạn giấy phép.
+o- 弁護士は、その職務として通関業務を行う場合であっても、通関業の許可を受けなければならない。 || Luật sư dù làm nghiệp vụ thông quan trong phạm vi chức trách vẫn phải có giấy phép. || Sai. Luật sư làm trong phạm vi chức trách thì không cần giấy phép.
+E Điều 3. Các cặp hay bị tráo: 許可 / 届出 / 承認.
+Q s1e1c|s1e1|single|Mục đích, định nghĩa
+S 次の行為のうち、通関業に該当するものはどれか。 || Trong các hành vi sau, hành vi nào thuộc kinh doanh thông quan?
+o- 製造業者が、自社で使用する原料について自ら輸入申告を行う行為 || Nhà sản xuất tự khai nhập khẩu nguyên liệu công ty mình dùng || Hàng của mình, không có 他人の依頼.
+o+ 倉庫業者が、他人の依頼によって反復継続して輸入申告の代理を行う行為 || Công ty kho nhận ủy thác của người khác, khai nhập khẩu thay một cách lặp lại, liên tục || Có ủy thác và làm lặp lại liên tục (業として).
+o- 運送業者が、輸入許可を受けた貨物を国内で配送する行為 || Công ty vận tải giao hàng trong nước sau khi hàng được phép nhập khẩu || Chỉ là vận chuyển, không phải nghiệp vụ thông quan.
+E Điều 2: 通関業 = 業として通関業務を行うこと, và 通関業務 phải là làm 他人の依頼によって.
+Q s1e2a|s1e2|cloze|Bố trí tsukanshi
+S 通関業者は、通関業務を適正に行うため、その通関業務を行う（イ）、政令で定めるところにより、通関士を置かなければならない。ただし、当該営業所において取り扱う通関業務に係る貨物が通関業の許可の（ロ）として一定の種類の貨物のみに限られている場合は、この限りでない。 || Để làm nghiệp vụ thông quan đúng đắn, đại lý phải bố trí tsukanshi (イ) theo quy định của Chính phủ. Trừ trường hợp hàng hóa xử lý tại văn phòng đó bị giới hạn ở một số loại nhất định, là (ロ) của giấy phép.
+o 会社ごとに || theo từng công ty
+o 営業所ごとに || theo từng văn phòng
+o 税関ごとに || theo từng cơ quan hải quan
+o 条件 || điều kiện
+o 基準 || tiêu chuẩn
+A イ=2,ロ=4
+E Điều 13. Số người (員数) tính theo khối lượng nghiệp vụ (通関業務の量).
+Q s1e2b|s1e2|single|Văn phòng thông quan
+S 次の記述のうち、誤っているものはどれか。 || Phát biểu nào sau đây SAI?
+o- 通関業者は、通関業務を行う営業所を新たに設けようとするときは、原則として財務大臣の許可を受けなければならない。 || Khi muốn mở mới văn phòng làm nghiệp vụ thông quan, về nguyên tắc đại lý phải được Bộ trưởng Tài chính cho phép. || Phát biểu đúng (Điều 8).
+o+ 認定通関業者は、通関業務を行う営業所を新たに設けた後、一年以内に財務大臣に届け出ればよい。 || Đại lý được chứng nhận chỉ cần thông báo cho Bộ trưởng Tài chính trong vòng một năm sau khi mở văn phòng mới. || Sai. Ngoại lệ ở Điều 9 là thông báo TRƯỚC, không phải sau khi mở.
+o- 通関業務の量が多い営業所には、その量に応じて必要な員数の通関士を置かなければならない。 || Văn phòng có nhiều nghiệp vụ phải bố trí đủ số tsukanshi cần thiết theo khối lượng. || Phát biểu đúng.
+E Điều 8, Điều 9 và Điều 13.
+Q s1e3a|s1e3|multi|Thẩm tra của tsukanshi
+S 次の書類のうち、通関業者が通関士にその内容を審査させなければならないものはどれか。すべてを選びなさい（通関士が通関業務に従事している営業所における通関業務に係るものとする。）。 || Trong các giấy tờ sau, giấy tờ nào đại lý phải cho tsukanshi thẩm tra nội dung? Chọn tất cả (thuộc nghiệp vụ của văn phòng có tsukanshi làm việc).
+o+ 輸入申告書 || tờ khai nhập khẩu || Thuộc diện phải thẩm tra.
+o+ 輸出申告書 || tờ khai xuất khẩu || Thuộc diện phải thẩm tra.
+o+ 修正申告書 || tờ khai bổ sung (tăng thuế) || Thuộc diện phải thẩm tra.
+o- 通関業の許可申請書 || đơn xin giấy phép kinh doanh thông quan || Đây là đơn của chính đại lý, không phải 通関書類 làm theo ủy thác của khách.
+E Điều 14 và Nghị định thi hành. 通関書類 phải là giấy tờ nộp theo ủy thác của người khác.
+Q s1e3b|s1e3|single|Cấm cho mượn danh nghĩa
+S 名義貸しの禁止に関する次の記述のうち、正しいものはどれか。 || Phát biểu nào đúng về cấm cho mượn danh nghĩa?
+o- 通関業者は、他人の承諾を得れば、その名義を他人に通関業のため使用させることができる。 || Đại lý có thể cho người khác dùng danh nghĩa để kinh doanh thông quan nếu người đó đồng ý. || Không có ngoại lệ như vậy.
+o+ 通関士は、その名義を他人に通関業務のため使用させてはならない。 || Tsukanshi không được để người khác dùng danh nghĩa của mình cho nghiệp vụ thông quan. || Đúng, Điều 33.
+o- 名義貸しの禁止は、法人である通関業者には適用されない。 || Quy định cấm cho mượn danh nghĩa không áp dụng cho đại lý là pháp nhân. || Áp dụng cho mọi đại lý, Điều 17.
+E Công ty: Điều 17. Cá nhân tsukanshi: Điều 33.
+Q s1e4a|s1e4|multi|Nêu ý kiến, kiểm hóa
+S 次の記述は、更正に関する意見の聴取に関するものであるが、その記述の正しいものはどれか。すべてを選びなさい。 || Các phát biểu sau nói về việc nghe ý kiến khi điều chỉnh thuế. Phát biểu nào đúng? Chọn tất cả.
+o+ 関税率表の適用上の所属の相違に基因して納付すべき関税の額を増加する更正をすべき場合には、税関長は、当該通関業者に対し、意見を述べる機会を与えなければならない。 || Khi phải điều chỉnh tăng số thuế do khác quan điểm về phân loại trong biểu thuế, Cục trưởng Hải quan phải cho đại lý cơ hội nêu ý kiến. || Đúng, trường hợp điển hình của Điều 15.
+o- 納付すべき関税の額を減少する更正をすべき場合にも、税関長は、必ず意見を述べる機会を与えなければならない。 || Khi điều chỉnh giảm số thuế cũng nhất thiết phải cho cơ hội nêu ý kiến. || Chỉ áp dụng khi TĂNG số thuế.
+o- 計算の誤りによることが客観的に明らかである場合にも、税関長は、意見を述べる機会を与えなければならない。 || Khi sai sót rõ ràng khách quan là do tính nhầm cũng phải cho cơ hội nêu ý kiến. || Đây là trường hợp loại trừ.
+E Điều 15. Từ khóa: 増加する更正, 相違に基因, 計算又は転記の誤り.
+Q s1e4b|s1e4|single|Nêu ý kiến, kiểm hóa
+S 税関長は、通関業者の行う通関手続に関し、税関職員に貨物の検査をさせるときは、当該通関業者に対し、何をしなければならないか。 || Khi cho nhân viên hải quan kiểm tra hàng liên quan đến thủ tục do đại lý thực hiện, Cục trưởng Hải quan phải làm gì với đại lý đó?
+o- 検査の手数料を請求する || Yêu cầu trả phí kiểm hóa || Không có quy định này ở Điều 16.
+o+ 当該通関業者又はその従業者の立会いを求めるため、その旨を通知する || Thông báo để đề nghị đại lý hoặc nhân viên của họ có mặt chứng kiến || Đúng, Điều 16.
+o- 検査の前に意見書の提出を命ずる || Ra lệnh nộp bản ý kiến trước khi kiểm hóa || Nhầm với ý kiến ở Điều 15.
+E Điều 16 (検査の通知): từ khóa là 立会い và 通知.
+Q s1e5a|s1e5|multi|Nghĩa vụ của đại lý
+S 秘密を守る義務に関する次の記述のうち、正しいものはどれか。すべてを選びなさい。 || Phát biểu nào đúng về nghĩa vụ giữ bí mật? Chọn tất cả.
+o+ 通関士は、正当な理由がなくて、通関業務に関して知り得た秘密を他に漏らしてはならない。 || Tsukanshi không được tiết lộ bí mật biết được qua nghiệp vụ thông quan khi không có lý do chính đáng. || Đúng, Điều 19.
+o- 通関士は、通関士でなくなった後は、秘密を守る義務を負わない。 || Sau khi không còn là tsukanshi thì không còn nghĩa vụ giữ bí mật. || Sai. Vẫn phải giữ sau khi thôi việc.
+o+ 通関士でない通関業務の従業者も、秘密を守る義務を負う。 || Nhân viên nghiệp vụ thông quan không phải tsukanshi cũng có nghĩa vụ giữ bí mật. || Đúng, áp dụng cho cả その他の通関業務の従業者.
+E Điều 19. Bẫy quen thuộc: "chỉ tsukanshi" và "nghỉ việc là hết".
+Q s1e5b|s1e5|single|Nghĩa vụ của đại lý
+S 通関業者が営業所において依頼者の見やすいように掲示しなければならないものはどれか。 || Đại lý phải niêm yết gì trong văn phòng ở chỗ khách dễ thấy?
+o- 依頼者の一覧 || danh sách khách hàng || Đây là thông tin phải giữ kín.
+o+ 通関業務及び関連業務の料金の額 || mức phí nghiệp vụ thông quan và nghiệp vụ liên quan || Đúng, Điều 18.
+o- 通関士試験の合格証書 || giấy chứng nhận đỗ kỳ thi tsukanshi || Không có nghĩa vụ này.
+E Điều 18: phí của cả 通関業務 và 関連業務.
+Q s1e6a|s1e6|cloze|Xác nhận, kỷ luật
+S 財務大臣は、通関士が通関業法の規定に違反したときは、その通関士に対し、（イ）し、（ロ）以内の期間を定めてその者が通関業務に従事することを停止し、又は（ハ）間その者が通関業務に従事することを禁止することができる。 || Khi tsukanshi vi phạm Luật Kinh doanh thông quan, Bộ trưởng Tài chính có thể (イ), đình chỉ người đó làm nghiệp vụ trong thời hạn không quá (ロ), hoặc cấm làm nghiệp vụ trong (ハ).
+o 戒告 || khiển trách
+o 勧告 || khuyến nghị
+o 一年 || một năm
+o 二年 || hai năm
+o 三年 || ba năm
+A イ=1,ロ=3,ハ=4
+E Điều 35. Nhớ theo thứ tự nặng dần: 戒告, 1年以内の停止, 2年間の禁止.
+Q s1e6b|s1e6|single|Xác nhận, kỷ luật
+S 通関士に関する次の記述のうち、正しいものはどれか。 || Phát biểu nào đúng về tsukanshi?
+o- 通関士試験に合格した者は、合格と同時に通関士となる。 || Người đỗ kỳ thi trở thành tsukanshi ngay khi đỗ. || Còn cần được xác nhận và làm nghiệp vụ thông quan.
+o+ 通関業者は、試験に合格した者を通関士として通関業務に従事させようとするときは、財務大臣の確認を受けなければならない。 || Khi muốn cho người đã đỗ làm nghiệp vụ với tư cách tsukanshi, đại lý phải được Bộ trưởng Tài chính xác nhận. || Đúng, Điều 31.
+o- 通関士に対する懲戒処分として、罰金を科することができる。 || Có thể phạt tiền như một hình thức kỷ luật tsukanshi. || Phạt tiền (罰金) là hình phạt hình sự, không phải kỷ luật.
+E Điều 31 và Điều 35.
+Q s1e6c|s1e6|single|Xử phạt công ty
+S 通関業者に対する監督処分として、通関業法に規定されているものはどれか。 || Hình thức xử phạt giám sát nào đối với đại lý được quy định trong luật?
+o- 戒告又は二年間の業務の禁止 || khiển trách hoặc cấm nghiệp vụ 2 năm || Đây là kỷ luật cá nhân tsukanshi ở Điều 35.
+o+ 一年以内の期間を定めた業務の全部若しくは一部の停止又は許可の取消し || đình chỉ toàn bộ hoặc một phần nghiệp vụ trong thời hạn không quá 1 năm, hoặc thu hồi giấy phép || Đúng, Điều 34.
+o- 三年以内の期間を定めた営業所の閉鎖 || đóng cửa văn phòng trong thời hạn không quá 3 năm || Không có hình thức này.
+E Điều 34 (công ty) và Điều 35 (cá nhân) rất hay bị tráo cho nhau.
+Q s2e1a|s2e1|multi|Định nghĩa luật hải quan
+S 次に掲げる貨物のうち、関税法上の外国貨物に該当するものはどれか。すべてを選びなさい。 || Hàng nào sau đây là "hàng nước ngoài" theo Luật Hải quan? Chọn tất cả.
+o+ 輸出の許可を受けた貨物で、まだ船舶に積み込まれていないもの || Hàng đã được phép xuất khẩu nhưng chưa xếp lên tàu || Từ lúc có giấy phép xuất khẩu đã là 外国貨物.
+o+ 外国から本邦に到着した貨物で、輸入が許可される前のもの || Hàng từ nước ngoài đến Nhật, trước khi được phép nhập khẩu || Đúng định nghĩa.
+o- 本邦の船舶により公海で採捕された水産物 || Thủy sản do tàu Nhật đánh bắt ở vùng biển quốc tế || Là 内国貨物.
+o+ 外国の船舶により公海で採捕された水産物で、輸入が許可される前のもの || Thủy sản do tàu nước ngoài đánh bắt ở vùng biển quốc tế, trước khi được phép nhập khẩu || Được định nghĩa gộp vào 外国貨物.
+E Luật Hải quan Điều 2. Quốc tịch của tàu quyết định, không phải nơi đánh bắt.
+Q s2e1b|s2e1|cloze|Khai báo và cho phép
+S 貨物を輸出し、又は輸入しようとする者は、政令で定めるところにより、当該貨物の品名並びに数量及び価格その他必要な事項を（イ）に申告し、貨物につき必要な（ロ）を経て、その（ハ）を受けなければならない。 || Người muốn xuất hoặc nhập khẩu hàng phải khai với (イ) tên hàng, số lượng, giá và các mục cần thiết khác, qua (ロ) cần thiết đối với hàng, rồi được (ハ).
+o 税関長 || Cục trưởng Hải quan
+o 財務大臣 || Bộ trưởng Tài chính
+o 検査 || kiểm tra
+o 許可 || cho phép
+o 承認 || chấp thuận
+A イ=1,ロ=3,ハ=4
+E Luật Hải quan Điều 67: 申告 → 検査 → 許可. Người nhận khai là 税関長.
+Q s2e2a|s2e2|cloze|Khu vực bảo thuế
+S 保税蔵置場に外国貨物を入れる者は、当該貨物をその入れた日から（イ）を超えて当該保税蔵置場に置こうとする場合には、税関長に申請し、その（ロ）を受けなければならない。 || Người đưa hàng nước ngoài vào kho bảo thuế, nếu muốn để hàng quá (イ) kể từ ngày đưa vào, phải nộp đơn cho Cục trưởng Hải quan và được (ロ).
+o 一月 || 1 tháng
+o 三月 || 3 tháng
+o 二年 || 2 năm
+o 承認 || chấp thuận
+o 許可 || cho phép
+A イ=2,ロ=4
+E Luật Hải quan Điều 43の3. Sau khi được chấp thuận: 2 năm kể từ ngày 承認 (Điều 43の2). Trong luật, "三月" đọc là さんげつ, nghĩa là 3 tháng.
+Q s2e2b|s2e2|single|Khu vực bảo thuế
+S 次のうち、関税法に規定する保税地域でないものはどれか。 || Đâu KHÔNG phải là khu vực bảo thuế theo Luật Hải quan?
+o- 指定保税地域 || khu bảo thuế chỉ định || Là một trong 5 loại.
+o- 保税展示場 || khu triển lãm bảo thuế || Là một trong 5 loại.
+o- 保税工場 || nhà máy bảo thuế || Là một trong 5 loại.
+o+ 保税運送場 || "bãi vận chuyển bảo thuế" || Không tồn tại. 保税運送 là một thủ tục, không phải khu vực.
+E Luật Hải quan Điều 29: 指定保税地域, 保税蔵置場, 保税工場, 保税展示場, 総合保税地域.
+Q s3e1a|s3e1|calc|Trị giá tính thuế
+S 次の情報に基づき、輸入貨物の課税価格（円）を計算しなさい。
+・現実支払価格 1,000,000円（FOB価格）
+・輸入港までの運賃 80,000円、保険料 10,000円（買手が負担）
+・買手が無償で提供した生地の費用 200,000円
+・買付手数料 50,000円
+・輸入港到着後の国内運送費 30,000円 || Dựa vào thông tin sau, tính trị giá tính thuế (yên): giá thực trả 1.000.000 (giá FOB); cước đến cảng nhập 80.000, bảo hiểm 10.000 (bên mua chịu); vải bên mua cung cấp miễn phí 200.000; hoa hồng mua hàng 50.000; vận chuyển nội địa sau khi đến cảng 30.000.
+A 1290000
+E 1.000.000 + 80.000 + 10.000 + 200.000 = 1.290.000. Không cộng 買付手数料 và cước nội địa sau khi hàng đến cảng.
+Q s3e1b|s3e1|multi|Trị giá tính thuế
+S 次に掲げる費用のうち、買手により負担される場合に、現実支払価格に含まれていない限度において課税価格に算入されるものはどれか。すべてを選びなさい。 || Chi phí nào sau đây, khi bên mua chịu và chưa nằm trong giá thực trả, được tính vào trị giá tính thuế? Chọn tất cả.
+o+ 輸入貨物が輸入港に到着するまでの運送に要する保険料 || Phí bảo hiểm cho việc vận chuyển đến khi hàng tới cảng nhập || Yếu tố cộng thêm.
+o- 買付けに関し買手を代理する者に対し支払う買付手数料 || Hoa hồng mua hàng trả cho người đại diện bên mua || Được loại trừ rõ trong luật.
+o+ 輸入貨物の容器の費用 || Chi phí bao bì chứa hàng nhập khẩu || Yếu tố cộng thêm.
+o+ 輸入貨物に係る特許権の使用に伴う対価で、輸入取引をするために買手により支払われるもの || Tiền sử dụng bằng sáng chế liên quan đến hàng, bên mua trả để thực hiện giao dịch nhập khẩu || Tiền bản quyền là điều kiện giao dịch thì cộng.
+o- 輸入港到着後の国内運送に要する運賃 || Cước vận chuyển nội địa sau khi đến cảng nhập || Phát sinh sau khi đến cảng nên không cộng.
+E Luật Thuế quan Điều 4 khoản 1.

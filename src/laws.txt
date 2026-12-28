@@ -1,0 +1,16 @@
+# tsu1 | 通関業法 | 第1条 | 目的 | Mục đích | 第一章 総則
+この法律は、通関業を営む者についてその業務の規制、通関士の設置等必要な事項を定め、その業務の適正な運営を図ることにより、関税の申告納付その他貨物の通関に関する手続の適正かつ迅速な実施を確保することを目的とする。 || Luật này quy định các nội dung cần thiết như quản lý nghiệp vụ của người kinh doanh thông quan và việc bố trí tsukanshi, giúp nghiệp vụ được vận hành đúng đắn, nhờ đó bảo đảm thủ tục thông quan hàng hóa, gồm cả khai và nộp thuế quan, được thực hiện đúng đắn và nhanh chóng.
+* Hay đục lỗ 通関士の設置 và 適正かつ迅速.
+# tsu3 | 通関業法 | 第3条 | 通関業の許可 | Giấy phép kinh doanh thông quan | 第二章 通関業
+通関業を営もうとする者は、財務大臣の許可を受けなければならない。 || Người muốn kinh doanh thông quan phải được Bộ trưởng Tài chính cho phép.
+財務大臣は、前項の許可に条件を付することができる。 || Bộ trưởng Tài chính có thể kèm điều kiện vào giấy phép nói ở khoản trước.
+* Là 許可, không phải 届出 hay 登録.
+# tsu13 | 通関業法 | 第13条 | 通関士の設置 | Bố trí tsukanshi | 第二章 通関業
+通関業者は、通関業務を適正に行うため、その通関業務を行う営業所ごとに、政令で定めるところにより、通関士を置かなければならない。ただし、当該営業所において取り扱う通関業務に係る貨物が通関業の許可の条件として一定の種類の貨物のみに限られている場合は、この限りでない。 || Để làm nghiệp vụ thông quan đúng đắn, đại lý phải bố trí tsukanshi ở từng văn phòng làm nghiệp vụ đó, theo quy định của nghị định. Quy định này không áp dụng khi hàng hóa văn phòng xử lý bị điều kiện giấy phép giới hạn ở một số loại nhất định.
+* 営業所ごとに, không phải mỗi công ty một người.
+# tsu19 | 通関業法 | 第19条 | 秘密を守る義務 | Nghĩa vụ giữ bí mật | 第二章 通関業
+通関業者（法人である場合には、その役員）及び通関士その他の通関業務の従業者は、正当な理由がなくて、通関業務に関して知り得た秘密を他に漏らし、又は盗用してはならない。これらの者がこれらの者でなくなつた後も、同様とする。 || Đại lý thông quan (nếu là pháp nhân thì là ban điều hành), tsukanshi và các nhân viên nghiệp vụ thông quan khác không được tiết lộ hoặc sử dụng trộm bí mật biết được qua nghiệp vụ khi không có lý do chính đáng. Sau khi thôi tư cách đó cũng vậy.
+* Vẫn áp dụng sau khi nghỉ việc, và cho cả nhân viên không phải tsukanshi.
+# kan67 | 関税法 | 第67条 | 輸出又は輸入の許可 | Cho phép xuất khẩu hoặc nhập khẩu | 第六章 通関
+貨物を輸出し、又は輸入しようとする者は、政令で定めるところにより、当該貨物の品名並びに数量及び価格その他必要な事項を税関長に申告し、貨物につき必要な検査を経て、その許可を受けなければならない。 || Người muốn xuất hoặc nhập khẩu hàng phải theo nghị định khai với Cục trưởng Hải quan tên hàng, số lượng, giá và các mục cần thiết khác, qua kiểm tra cần thiết đối với hàng rồi được cho phép.
+* Thứ tự: 申告, 検査, 許可.

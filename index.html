@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Học Tsukanshi</title>
+<meta name="claude:search" content="Ứng dụng học thi chứng chỉ tsukanshi (通関士) bằng tiếng Việt. Người học đọc truyện ngắn công sở tiếng Nhật, bấm vào từ để xem cách đọc và nghĩa Việt, làm mondai, tra luật song ngữ và ôn từ vựng bằng thẻ. Giao diện pastel với bãi container minh họa.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Zen+Maru+Gothic:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="app"><nav aria-label="Chính">
+<div class="brand">Học Tsukanshi<span lang="ja">通関士への航海</span></div>
+<a href="#home" data-n="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9H3z"/></svg>Trang chủ</a>
+<a href="#truyen" data-n="truyen"><svg viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zv14"/></svg>Truyện</a>
+<a href="#lam-de" data-n="lam-de"><svg viewBox="0 0 24 24"><path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/></svg>Làm đề</a>
+<a href="#luat" data-n="luat"><svg viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M4 7h16M4 7l-2 6h5zM20 7l-3 6h5z"/></svg>Tra luật</a>
+<a href="#tu-vung" data-n="tu-vung"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg>Từ vựng</a>
+<div class="end" id="sync">Đang mở dữ liệu học</div></nav>
+<main id="main"><div class="in"><h1>Học Tsukanshi</h1><p>Đang mở truyện và câu hỏi...</p></div></main></div>
+<div id="pop" role="dialog" aria-label="Tra từ" hidden></div><div id="toast" role="status" hidden></div>
+<script src="art.js"></script><script src="store.js"></script><script src="app.js"></script></body></html>

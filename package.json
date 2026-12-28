@@ -1,0 +1,1 @@
+{"private":true,"scripts":{"build":"node src/build.js"},"devDependencies":{"kuromoji":"0.1.2"}}

@@ -1,0 +1,170 @@
+# s1e1 | 看板のない部屋 | Căn phòng không có biển hiệu | Văn phòng forwarder | office | tsu1,tsu2,tsu3
+> 四月一日、横浜。グエン・リンは、フォワーダー「みなと通商」の通関部に入社した。 || Ngày 1 tháng 4, Yokohama. Nguyễn Linh vào làm ở bộ phận thông quan của công ty forwarder "Minato Tsusho".
+> 机の上には、朝から書類の山ができている。 || Trên bàn, ngay từ sáng, giấy tờ đã chất thành núi.
+佐伯: リンさん、最初の仕事です。この会社が何の許可で動いているか、壁を見てください。 || Linh, việc đầu tiên nhé. Em nhìn lên tường xem công ty này hoạt động bằng giấy phép gì.
+> 壁の額には「通関業許可書」と書いてある。 || Trong khung treo tường có dòng chữ "Giấy phép kinh doanh dịch vụ thông quan".
+リン: 通関業って、届出だけではできないんですか。 || Kinh doanh thông quan thì chỉ thông báo thôi là không được ạ?
+佐伯: できません。通関業を営もうとする者は、財務大臣の許可を受けなければなりません。 || Không được. Ai muốn kinh doanh dịch vụ thông quan đều phải được Bộ trưởng Tài chính cấp phép.
+> そのとき電話が鳴った。取引先の倉庫会社の、田辺社長だった。 || Đúng lúc đó điện thoại reo. Là giám đốc Tanabe của một công ty kho, khách hàng quen.
+田辺: うちも来月から、お客さんの輸入申告を代わりにやろうと思ってね。まあ、手数料はもらうけど。 || Bên tôi cũng định từ tháng sau khai nhập khẩu thay cho khách. À, có thu phí đấy.
+佐伯: 社長、それは通関業です。他人の依頼によって通関業務を業として行うなら、許可が必要です。 || Giám đốc ơi, đó là kinh doanh thông quan rồi. Nếu làm nghiệp vụ thông quan theo ủy thác của người khác như một nghề thì phải có giấy phép.
+田辺: 自分の会社の貨物なら? || Thế hàng của chính công ty tôi thì sao?
+佐伯: 自社の貨物を自社で申告するのは、他人の依頼ではないので、通関業にはなりません。 || Tự khai hàng của công ty mình thì không phải là theo ủy thác của người khác, nên không phải kinh doanh thông quan.
+> 電話が切れると、リンはノートを開いた。 || Cúp máy xong, Linh mở sổ ra.
+リン: 「他人の依頼」と「業として」。この二つがそろうと、通関業なんですね。 || "Ủy thác của người khác" và "làm như một nghề". Đủ hai điều này thì là kinh doanh thông quan, đúng không ạ?
+佐伯: そうです。でも、許可を受けた者にはもう一つ、守るべき目的があります。 || Đúng. Nhưng người đã được cấp phép còn có một mục đích phải giữ nữa.
+佐伯: 手続の「適正かつ迅速な実施」。速いだけでも、正しいだけでも足りない。 || "Thực hiện đúng đắn và nhanh chóng" các thủ tục. Chỉ nhanh hay chỉ đúng đều chưa đủ.
+> 窓の外で、コンテナ船の汽笛が低く鳴った。 || Ngoài cửa sổ, còi tàu container rúc lên trầm trầm.
+* Kinh doanh thông quan (通関業) = làm nghiệp vụ thông quan theo ủy thác của người khác + làm như một nghề (業として). Không cần có lãi mới tính.
+* Phải có giấy phép (許可) của Bộ trưởng Tài chính. Không phải thông báo (届出), không phải đăng ký (登録).
+* Mục đích của luật (Điều 1): bảo đảm thủ tục được thực hiện 適正かつ迅速. Cụm này hay bị đục lỗ ở câu 選択式.
+
+# s1e2 | 足りない一人 | Thiếu một người | Văn phòng forwarder | office | tsu8,tsu9,tsu13
+> 六月、森田課長が一枚の図面を持ってきた。川崎に新しい営業所を作るという。 || Tháng 6, trưởng phòng Morita mang đến một bản vẽ. Công ty sẽ mở văn phòng mới ở Kawasaki.
+森田: 来月には開けたい。申請は後でいいだろう。 || Tôi muốn mở ngay tháng sau. Đơn thì nộp sau cũng được chứ gì.
+佐伯: 課長、通関業務を行う営業所の新設にも、財務大臣の許可が必要です。 || Trưởng phòng, mở mới văn phòng làm nghiệp vụ thông quan cũng cần Bộ trưởng Tài chính cho phép.
+森田: 隣の会社は、届出だけで新しい営業所を出したと聞いたぞ。 || Tôi nghe nói công ty bên cạnh chỉ thông báo là mở được văn phòng mới mà.
+佐伯: あちらは認定通関業者です。認定を受けた会社なら、届出で足りる特例があります。うちはまだです。 || Bên đó là đại lý thông quan được chứng nhận. Công ty có chứng nhận thì có ngoại lệ chỉ cần thông báo. Mình thì chưa.
+> リンは申請書の下書きを見て、手を止めた。「通関士」の欄が空いている。 || Linh xem bản nháp đơn rồi dừng tay. Ô "tsukanshi" đang để trống.
+リン: 川崎の営業所には、通関士がいません。 || Văn phòng Kawasaki không có tsukanshi ạ.
+森田: 横浜に佐伯さんがいるだろう。一人いれば十分じゃないか。 || Ở Yokohama có Saeki rồi. Một người là đủ chứ?
+佐伯: 会社ごとではなく、営業所ごとです。通関業務の量に応じて、必要な員数の通関士を置かなければなりません。 || Không phải theo từng công ty, mà theo từng văn phòng. Phải bố trí đủ số tsukanshi cần thiết tương ứng với khối lượng nghiệp vụ.
+リン: 例外はないんですか。 || Không có ngoại lệ nào ạ?
+佐伯: 一つあります。許可の条件で、扱う貨物が一定の種類の貨物だけに限られている営業所です。 || Có một. Đó là văn phòng mà theo điều kiện giấy phép chỉ được xử lý một số loại hàng nhất định.
+森田: 川崎は何でも扱う。つまり、例外にはならないわけだ。 || Kawasaki thì hàng gì cũng nhận. Tức là không thuộc ngoại lệ.
+> 森田課長はため息をついて、図面の隅に書いた。「まず、人を探す」。 || Trưởng phòng Morita thở dài, viết vào góc bản vẽ: "Trước hết, tìm người".
+> 佐伯がリンを見た。 || Saeki nhìn sang Linh.
+佐伯: 十月の試験、申し込みましたか。 || Kỳ thi tháng 10, em đăng ký chưa?
+* Mở văn phòng mới có làm nghiệp vụ thông quan: phải xin phép (許可). Riêng 認定通関業者 chỉ cần thông báo trước (届出).
+* Tsukanshi phải có ở từng văn phòng (営業所ごと), số người theo khối lượng nghiệp vụ, không phải mỗi công ty một người.
+* Ngoại lệ duy nhất: hàng văn phòng xử lý bị giới hạn ở một số loại nhất định bởi điều kiện của giấy phép.
+
+# s1e3 | 十七時の申告書 | Tờ khai lúc 17 giờ | Phòng chứng từ | docs | tsu14,tsu17,tsu33
+> 金曜日の十七時。通関部のプリンターが、最後の輸入申告書を吐き出した。 || 17 giờ thứ Sáu. Máy in của bộ phận thông quan nhả ra tờ khai nhập khẩu cuối cùng.
+> 佐伯は税関に出かけていて、まだ戻らない。 || Saeki đang ở hải quan, chưa về.
+森田: 急ぎの貨物だ。リンさん、このまま送信してくれ。 || Hàng gấp đấy. Linh, cứ thế gửi đi giúp tôi.
+リン: でも、通関士の審査が終わっていません。 || Nhưng tsukanshi chưa thẩm tra xong ạ.
+森田: 佐伯さんの名前を入れておけばいい。いつもの書類だ。 || Cứ điền tên Saeki vào là được. Giấy tờ như mọi khi thôi.
+> リンの指が、キーボードの上で止まった。 || Ngón tay Linh khựng lại trên bàn phím.
+リン: それは、できません。通関士が内容を審査して、記名するから意味があるんだと思います。 || Cái đó thì không được ạ. Em nghĩ phải do tsukanshi thẩm tra nội dung rồi ghi tên thì mới có ý nghĩa.
+> 沈黙。そこへ、佐伯が息を切らして戻ってきた。 || Im lặng. Vừa lúc đó Saeki thở hổn hển chạy về.
+佐伯: 待たせました。見せてください。 || Để mọi người chờ rồi. Cho tôi xem nào.
+> 佐伯の目が、品名の行で止まった。 || Ánh mắt Saeki dừng lại ở dòng tên hàng.
+佐伯: 「プラスチック製の箱」。でも仕入書には「紡織用繊維で覆ったもの」とあります。税率が変わるかもしれない。 || "Hộp bằng nhựa". Nhưng trên hóa đơn ghi "loại phủ vật liệu dệt". Thuế suất có thể sẽ khác.
+森田: ……そのまま送っていたら、間違いだったのか。 || ...Nếu cứ thế gửi đi thì đã sai rồi sao.
+佐伯: それに、名前だけを貸すのは名義貸しです。通関士は、自分の名義を他人に使わせてはいけません。 || Hơn nữa, chỉ cho mượn tên là cho mượn danh nghĩa. Tsukanshi không được để người khác dùng danh nghĩa của mình.
+> 申告書は十八時に送信された。審査をした人の、本当の名前と一緒に。 || Tờ khai được gửi lúc 18 giờ, cùng với tên thật của người đã thẩm tra.
+* 通関書類 thuộc loại Chính phủ quy định phải được tsukanshi thẩm tra nội dung (審査) rồi ghi tên (記名).
+* Không phải mọi giấy tờ đều cần. Đề hay hỏi giấy tờ nào thuộc diện phải thẩm tra.
+* Cho mượn danh nghĩa (名義貸し) bị cấm với cả công ty (Điều 17) và cá nhân tsukanshi (Điều 33).
+
+# s1e4 | 税関からの電話 | Cuộc gọi từ hải quan | Quầy hải quan | customs | tsu15,tsu16
+> 朝九時、リンの電話が鳴った。税関の審査官からだった。 || 9 giờ sáng, điện thoại của Linh reo. Là cán bộ thẩm định của hải quan.
+審査官: 先日の輸入申告ですが、関税率表の所属について、当方の見解と違いがあります。税額を増やす更正を考えています。 || Về tờ khai nhập khẩu hôm trước, chúng tôi có quan điểm khác về phân loại trong biểu thuế. Chúng tôi đang cân nhắc điều chỉnh tăng số thuế.
+> リンは真っ青になって佐伯を呼んだ。 || Linh tái mặt gọi Saeki.
+佐伯: 大丈夫。こういうとき、税関長は通関業者に意見を述べる機会を与えなければならないんです。 || Không sao. Những lúc như vậy, Cục trưởng Hải quan phải cho đại lý thông quan cơ hội trình bày ý kiến.
+リン: どんな更正でも、ですか。 || Với mọi lần điều chỉnh luôn ạ?
+佐伯: いいえ。税額が減るときや、計算や転記の誤りが明らかなときは、対象になりません。 || Không. Khi số thuế giảm, hoặc khi sai sót tính toán, chép nhầm là rõ ràng thì không áp dụng.
+> 二人は材質の資料をそろえて、税関の窓口へ向かった。 || Hai người chuẩn bị đủ tài liệu về chất liệu rồi đến quầy hải quan.
+審査官: 資料を拝見しました。では、現物も確認しましょう。検査を行います。 || Tôi đã xem tài liệu. Vậy ta kiểm tra cả hàng thật nhé. Chúng tôi sẽ kiểm hóa.
+リン: 検査には、私たちも行っていいんですか。 || Lúc kiểm hóa chúng em có được đi cùng không ạ?
+審査官: もちろんです。だから、こうして通知しているんですよ。 || Tất nhiên. Vì thế tôi mới thông báo thế này.
+> 検査場で、審査官が箱の布をそっとめくった。リンは立ち会いながら、一つ一つ書き留めた。 || Ở nơi kiểm hóa, cán bộ nhẹ nhàng lật lớp vải của chiếc hộp. Linh đứng chứng kiến và ghi lại từng điều.
+佐伯: 意見を言う機会と、検査の通知。どちらも、依頼者の代わりに立つ私たちのための規定です。 || Cơ hội nêu ý kiến và thông báo kiểm hóa. Cả hai đều là quy định dành cho chúng ta, những người đứng thay cho khách hàng.
+* 意見の聴取 (Điều 15): chỉ khi điều chỉnh làm TĂNG số thuế và nguyên nhân là khác quan điểm (phân loại, trị giá tính thuế...).
+* Không áp dụng khi lỗi tính toán hay chép nhầm (計算又は転記の誤り) là rõ ràng khách quan.
+* 検査の通知 (Điều 16): hải quan phải báo cho đại lý để đại lý hoặc nhân viên có mặt chứng kiến (立会い).
+
+# s1e5 | 居酒屋の秘密 | Bí mật ở quán nhậu | Quán izakaya | izakaya | tsu18,tsu19,tsu20
+> 仕事の後、リンは大学の友人のミカと居酒屋に入った。 || Sau giờ làm, Linh cùng Mika, bạn đại học, vào quán izakaya.
+ミカ: 私の会社、おもちゃの輸入を始めるの。ねえ、リンの会社のお客さんって、いくらで仕入れてるの。 || Công ty tớ sắp bắt đầu nhập đồ chơi. Này, khách của công ty Linh nhập giá bao nhiêu thế?
+> リンの頭に、昨日見た仕入書の数字が浮かんだ。 || Trong đầu Linh hiện lên con số trên hóa đơn thấy hôm qua.
+ミカ: 名前は言わなくていいから。だいたいの値段だけ。 || Không cần nói tên. Chỉ giá áng chừng thôi.
+リン: ごめん。通関業務で知った秘密は、正当な理由がなければ話せないの。 || Xin lỗi. Bí mật biết được qua nghiệp vụ thông quan thì không có lý do chính đáng là tớ không được nói.
+ミカ: じゃあ、リンが会社を辞めた後なら? || Thế sau khi Linh nghỉ việc thì sao?
+リン: 辞めた後も同じ。ずっと守らなきゃいけないの。 || Nghỉ rồi cũng vậy. Phải giữ mãi mãi.
+> ミカは少し黙って、それから笑った。 || Mika im một lúc rồi bật cười.
+ミカ: そういう人になら、うちの通関を頼みたいな。料金はいくらくらい。 || Người như thế thì tớ muốn giao việc thông quan bên tớ đấy. Phí khoảng bao nhiêu?
+リン: それは秘密じゃないよ。料金の額は、営業所の見やすい場所に掲示しているから。 || Cái đó thì không bí mật. Mức phí được niêm yết ở chỗ dễ thấy trong văn phòng mà.
+> 次の日、リンはその話を佐伯にした。 || Hôm sau, Linh kể chuyện đó cho Saeki.
+佐伯: 秘密を守るのは法律の義務。でも、守った結果、信用が残る。通関士の信用や品位を害する行為も、禁止されているんですよ。 || Giữ bí mật là nghĩa vụ theo luật. Nhưng giữ được thì còn lại uy tín. Hành vi làm tổn hại uy tín, phẩm cách của tsukanshi cũng bị cấm đấy.
+* 秘密を守る義務 áp dụng cho đại lý (cả ban điều hành), tsukanshi và nhân viên nghiệp vụ, kể cả sau khi thôi việc.
+* Có ngoại lệ "lý do chính đáng" (正当な理由), ví dụ được khách đồng ý hoặc có nghĩa vụ khai báo theo luật.
+* Bảng phí (料金の額) phải niêm yết ở nơi khách dễ thấy trong văn phòng.
+
+# s1e6 | 確認の朝 | Buổi sáng được xác nhận | Văn phòng forwarder | office | tsu31,tsu34,tsu35
+> 十二月。リンの机に、合格証書が置いてある。 || Tháng 12. Trên bàn Linh có đặt giấy chứng nhận trúng tuyển.
+リン: 今日から、私も通関士ですね。 || Từ hôm nay em cũng là tsukanshi rồi nhỉ.
+佐伯: まだです。合格しただけでは、通関士ではありません。 || Chưa đâu. Chỉ đỗ thôi thì chưa phải là tsukanshi.
+リン: えっ。 || Dạ?
+佐伯: 会社が財務大臣に届け出て、欠格事由に当たらないことの確認を受ける。そして通関業務に従事して、初めて通関士です。 || Công ty phải thông báo với Bộ trưởng Tài chính và được xác nhận là em không thuộc diện bị loại. Rồi làm nghiệp vụ thông quan thì mới là tsukanshi.
+> 森田課長が、確認の届出書を持ってきた。 || Trưởng phòng Morita mang đến bản đăng ký xin xác nhận.
+森田: 川崎の営業所は、リンさんに任せる。確認が済んだらな。 || Văn phòng Kawasaki giao cho Linh. Khi nào xác nhận xong nhé.
+> リンは届出書の裏の注意書きを読んだ。懲戒処分の説明だった。 || Linh đọc phần lưu ý ở mặt sau bản đăng ký. Đó là giải thích về xử lý kỷ luật.
+リン: 戒告、一年以内の従業停止、そして二年間の従業禁止……。 || Khiển trách, đình chỉ hành nghề trong vòng 1 năm, rồi cấm hành nghề 2 năm...
+佐伯: 通関士個人への処分です。会社への監督処分とは別です。 || Đó là xử lý đối với cá nhân tsukanshi. Khác với xử phạt giám sát đối với công ty.
+リン: 会社は、一年以内の業務停止か、許可の取消しですね。 || Công ty thì là đình chỉ nghiệp vụ trong vòng 1 năm, hoặc thu hồi giấy phép, đúng không ạ.
+佐伯: よく勉強しましたね。 || Em học kỹ đấy.
+> 数週間後の朝、確認の通知が届いた。リンは初めて、申告書に自分の名前を記した。 || Vài tuần sau, một buổi sáng, thông báo xác nhận tới. Lần đầu tiên Linh ghi tên mình lên tờ khai.
+> 窓の外で、また汽笛が鳴った。今度は、少し高い音だった。 || Ngoài cửa sổ, tiếng còi tàu lại vang lên. Lần này, âm thanh cao hơn một chút.
+* Đỗ kỳ thi chưa phải là tsukanshi. Cần công ty thông báo, được Bộ trưởng Tài chính xác nhận (確認), rồi làm nghiệp vụ thông quan ở công ty đó.
+* Kỷ luật cá nhân (Điều 35): 戒告 / đình chỉ hành nghề trong 1 năm / cấm hành nghề 2 năm.
+* Xử phạt công ty (Điều 34): đình chỉ toàn bộ hay một phần nghiệp vụ trong 1 năm, hoặc thu hồi giấy phép.
+
+# s2e1 | 国境はどこにある | Biên giới nằm ở đâu | Bãi container ở cảng | port | kan2,kan67
+> 一月の本牧ふ頭。風が冷たい。リンはヘルメットをかぶり、岸壁に立っていた。 || Bến Honmoku tháng Giêng. Gió lạnh. Linh đội mũ bảo hộ, đứng trên cầu cảng.
+> クレーンが、コンテナを一つずつ船から下ろしている。 || Cần cẩu đang hạ từng container từ tàu xuống.
+大野: 通関士さん、質問だ。あの箱はもう日本の地面の上にある。輸入は終わったかね。 || Cô tsukanshi, hỏi cô câu này. Cái thùng kia đã nằm trên đất Nhật rồi. Vậy nhập khẩu đã xong chưa?
+> 現場主任の大野が、にやりと笑った。 || Đốc công Ono cười tủm tỉm.
+リン: いいえ。輸入の許可を受けるまでは、外国貨物です。陸揚げしただけでは、輸入になりません。 || Chưa ạ. Cho đến khi được phép nhập khẩu thì vẫn là hàng nước ngoài. Chỉ dỡ lên bờ thì chưa phải nhập khẩu.
+大野: じゃあ、あっちは? 輸出の許可が出た、うちの国で作った機械だ。まだ船に積んでない。 || Thế bên kia? Máy móc sản xuất trong nước, đã được phép xuất khẩu. Chưa xếp lên tàu.
+> リンは一瞬迷った。日本で作られ、日本にある。でも……。 || Linh lưỡng lự một thoáng. Làm ở Nhật, đang ở Nhật. Nhưng mà...
+リン: 輸出の許可を受けた貨物なので、あれも外国貨物です。 || Vì là hàng đã được phép xuất khẩu nên cái đó cũng là hàng nước ngoài ạ.
+大野: 正解。この港じゃ、国境は海の上にはない。許可という紙の上にあるんだ。 || Chính xác. Ở cảng này, biên giới không nằm trên biển. Nó nằm trên tờ giấy phép.
+> そのとき、漁船が冷凍の魚を下ろし始めた。 || Lúc đó, một tàu cá bắt đầu dỡ cá đông lạnh xuống.
+リン: 公海で日本の船が捕った魚は、内国貨物。だから、輸入の手続はいりませんね。 || Cá do tàu Nhật đánh bắt ở vùng biển quốc tế là hàng nội địa. Nên không cần thủ tục nhập khẩu, đúng không ạ.
+大野: 外国の船が捕った魚なら? || Nếu là cá do tàu nước ngoài đánh bắt?
+リン: 公海で捕っても、外国の船舶が採捕した水産物は外国貨物です。引き取るときに輸入になります。 || Dù đánh bắt ở vùng biển quốc tế, thủy sản do tàu nước ngoài đánh bắt là hàng nước ngoài. Khi nhận về nội địa thì là nhập khẩu.
+> 大野は黙ってヘルメットを軽く叩いた。合格、という意味らしい。 || Ono im lặng gõ nhẹ lên mũ bảo hộ. Hình như nghĩa là "đạt".
+* 外国貨物: hàng đã được phép xuất khẩu; hàng từ nước ngoài tới (gồm thủy sản tàu nước ngoài đánh bắt ở vùng biển quốc tế) chưa được phép nhập khẩu.
+* 内国貨物: hàng ở Nhật không phải hàng nước ngoài, và thủy sản do tàu Nhật đánh bắt ở vùng biển quốc tế.
+* 輸入 = nhận hàng nước ngoài vào Nhật (引き取る). Dỡ hàng lên bờ chưa phải là nhập khẩu.
+
+# s2e2 | 三か月の時計 | Chiếc đồng hồ ba tháng | Kho bảo thuế | warehouse | kan29,kan42,kan43
+> 保税蔵置場の奥に、ほこりをかぶったワインの箱が積まれていた。 || Sâu trong kho bảo thuế, những thùng rượu vang phủ bụi xếp chồng lên nhau.
+田辺: 春になったら売りたいんだ。それまで、ここに置いておいてくれ。税金はまだ払いたくない。 || Tôi muốn đến mùa xuân mới bán. Cứ để ở đây đến lúc đó nhé. Tôi chưa muốn nộp thuế.
+> リンは搬入の記録を見た。入れた日は十一月二十日。今日は二月十日。 || Linh xem sổ nhập kho. Ngày đưa vào là 20 tháng 11. Hôm nay là 10 tháng 2.
+リン: 社長、時計が動いています。三か月を超えて置くなら、税関長の承認が必要です。 || Giám đốc ơi, đồng hồ đang chạy đấy ạ. Nếu để quá ba tháng thì cần Cục trưởng Hải quan chấp thuận.
+田辺: 許可じゃなくて、承認? || Chấp thuận chứ không phải cho phép à?
+リン: はい。蔵入承認といいます。許可が必要なのは、保税蔵置場そのものを始めるときです。 || Vâng. Gọi là chấp thuận gửi kho. Cần giấy phép là khi mở chính cái kho bảo thuế.
+> 田辺社長は、隣の建物を指さした。 || Giám đốc Tanabe chỉ sang tòa nhà bên cạnh.
+田辺: あっちの建物なら、安く置けると聞いたが。 || Nghe nói để bên tòa nhà kia thì rẻ hơn.
+リン: あれは指定保税地域です。みんなが使う場所なので、置けるのは原則として一か月だけです。 || Đó là khu bảo thuế chỉ định. Là chỗ mọi người dùng chung nên về nguyên tắc chỉ để được một tháng.
+田辺: 蔵入承認を受けたら、いつまで置ける。 || Được chấp thuận gửi kho thì để được đến bao giờ?
+リン: 承認の日から二年です。 || Hai năm kể từ ngày chấp thuận ạ.
+> 田辺社長は箱を見上げて、笑った。 || Giám đốc Tanabe ngước nhìn những thùng rượu rồi cười.
+田辺: 二年も置いたら、味が良くなりそうだな。 || Để hai năm thì chắc vị còn ngon hơn ấy chứ.
+> リンはカレンダーの二月二十日に、赤い丸をつけた。 || Linh khoanh tròn đỏ ngày 20 tháng 2 trên lịch.
+* Năm loại khu vực bảo thuế: 指定保税地域, 保税蔵置場, 保税工場, 保税展示場, 総合保税地域.
+* 指定保税地域: tối đa 1 tháng. 保税蔵置場: để quá 3 tháng phải có 蔵入承認, sau đó được 2 năm kể từ ngày chấp thuận.
+* 許可 dành cho việc mở kho, 承認 dành cho việc gửi hàng lâu. Đề hay đổi chỗ hai chữ này.
+
+# s3e1 | 値段の裏側 | Mặt sau của giá cả | Công ty xuất nhập khẩu | trading | tei4
+> 三月、リンは輸入会社の会議室にいた。机の上に、椅子の仕入書が一枚。 || Tháng 3, Linh ngồi trong phòng họp của một công ty nhập khẩu. Trên bàn là một tờ hóa đơn mua ghế.
+ミカ: 価格は百万円。だから、申告も百万円でしょ。 || Giá là một triệu yên. Vậy khai cũng một triệu yên đúng không?
+リン: ちょっと待って。日本の港までの運賃は、誰が払ったの。 || Khoan đã. Cước vận chuyển đến cảng Nhật ai trả?
+ミカ: うちが別に払った。八万円。保険が一万円。 || Bên tớ trả riêng. 80 nghìn yên. Bảo hiểm 10 nghìn yên.
+リン: それは足すの。課税価格は、貨物が輸入港に着くまでの運賃と保険料を含むから。 || Cái đó phải cộng vào. Vì trị giá tính thuế gồm cả cước và phí bảo hiểm đến khi hàng tới cảng nhập.
+ミカ: じゃあ、港から倉庫までのトラック代は? 三万円。 || Thế tiền xe tải từ cảng về kho? 30 nghìn yên.
+リン: 輸入港に着いた後の運送の費用だから、足さない。 || Đó là chi phí vận chuyển sau khi đã đến cảng nhập, nên không cộng.
+> ミカは別のファイルを開いた。 || Mika mở một tập hồ sơ khác.
+ミカ: それから、椅子の布はうちが買って、ただで工場に送ったの。二十万円分。 || Còn nữa, vải bọc ghế là bên tớ mua rồi gửi miễn phí cho nhà máy. Trị giá 200 nghìn yên.
+> リンのペンが止まった。 || Cây bút của Linh dừng lại.
+リン: それ、大事。買手が無償で提供した材料の費用も、課税価格に加えるの。 || Cái đó quan trọng đấy. Chi phí nguyên liệu mà bên mua cung cấp miễn phí cũng cộng vào trị giá tính thuế.
+ミカ: 買付けを頼んだ代理人への手数料、五万円もある。これも? || Còn 50 nghìn yên phí trả cho đại lý mình nhờ mua hàng. Cái này cũng thế à?
+リン: 買付手数料は足さない。でも、売手側の仲介者への手数料なら足す。名前ではなく、中身で決まるの。 || Hoa hồng mua hàng thì không cộng. Nhưng nếu là phí cho người môi giới phía bên bán thì cộng. Quyết định bởi bản chất, không phải tên gọi.
+> ホワイトボードに、数字が並んだ。百万、八万、一万、二十万。 || Trên bảng trắng, các con số xếp hàng. Một triệu, 80 nghìn, 10 nghìn, 200 nghìn.
+ミカ: 百二十九万円。……値段って、裏側があるんだね。 || 1.290.000 yên. ...Giá cả cũng có mặt sau nhỉ.
+* Trị giá tính thuế = giá thực trả (現実支払価格) + các yếu tố phải cộng (加算要素).
+* Phải cộng: cước và bảo hiểm đến cảng nhập, vật liệu bên mua cung cấp miễn phí hoặc giảm giá, tiền bản quyền là điều kiện giao dịch, hoa hồng trung gian (trừ 買付手数料).
+* Không cộng: 買付手数料 và chi phí vận chuyển sau khi hàng đã đến cảng nhập.

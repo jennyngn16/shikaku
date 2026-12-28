@@ -1,0 +1,767 @@
+通関業法	つうかんぎょうほう	Luật Kinh doanh dịch vụ thông quan	T
+通関業者	つうかんぎょうしゃ	đại lý thông quan (đã có giấy phép)	T
+認定通関業者	にんていつうかんぎょうしゃ	đại lý thông quan được chứng nhận (AEO)	T
+通関業許可書	つうかんぎょうきょかしょ	giấy phép kinh doanh thông quan	T
+通関業	つうかんぎょう	kinh doanh dịch vụ thông quan	T
+通関業務	つうかんぎょうむ	nghiệp vụ thông quan	T
+関連業務	かんれんぎょうむ	nghiệp vụ liên quan	T
+通関手続	つうかんてつづき	thủ tục thông quan	T
+通関書類	つうかんしょるい	giấy tờ thông quan	T
+通関士試験	つうかんししけん	kỳ thi tsukanshi	T
+通関士	つうかんし	tsukanshi, chuyên viên thông quan có chứng chỉ quốc gia	T
+通関部	つうかんぶ	bộ phận thông quan	T
+財務大臣	ざいむだいじん	Bộ trưởng Tài chính	T
+税関長	ぜいかんちょう	Cục trưởng Hải quan	T
+税関官署	ぜいかんかんしょ	cơ quan hải quan	T
+税関職員	ぜいかんしょくいん	nhân viên hải quan	T
+審査官	しんさかん	cán bộ thẩm định	T
+営業所	えいぎょうしょ	văn phòng kinh doanh, chi nhánh	T
+輸入申告書	ゆにゅうしんこくしょ	tờ khai nhập khẩu	T
+輸出申告書	ゆしゅつしんこくしょ	tờ khai xuất khẩu	T
+修正申告書	しゅうせいしんこくしょ	tờ khai bổ sung (tăng số thuế)	T
+修正申告	しゅうせいしんこく	khai bổ sung (tăng số thuế)	T
+更正の請求	こうせいのせいきゅう	yêu cầu điều chỉnh giảm thuế	T
+申告納税方式	しんこくのうぜいほうしき	phương thức tự khai tự nộp thuế	T
+賦課課税方式	ふかかぜいほうしき	phương thức hải quan ấn định thuế	T
+輸入申告	ゆにゅうしんこく	khai nhập khẩu	T
+輸出申告	ゆしゅつしんこく	khai xuất khẩu	T
+特例申告	とくれいしんこく	khai đặc lệ (khai thuế sau khi được phép nhập khẩu)	T
+特例輸入者	とくれいゆにゅうしゃ	người nhập khẩu đặc lệ (AEO)	T
+特定輸出者	とくていゆしゅつしゃ	người xuất khẩu đặc định (AEO)	T
+申告書	しんこくしょ	tờ khai	T
+申請書	しんせいしょ	đơn xin	T
+届出書	とどけでしょ	bản thông báo, đăng ký	T
+仕入書	しいれしょ	hóa đơn thương mại (invoice)	T
+輸入者	ゆにゅうしゃ	người nhập khẩu	T
+輸出者	ゆしゅつしゃ	người xuất khẩu	T
+依頼者	いらいしゃ	người ủy thác, khách hàng	T
+合格者	ごうかくしゃ	người thi đỗ	T
+従業者	じゅうぎょうしゃ	nhân viên, người làm việc	T
+外国貨物	がいこくかもつ	hàng nước ngoài (theo Luật Hải quan)	T
+内国貨物	ないこくかもつ	hàng nội địa (theo Luật Hải quan)	T
+輸入貨物	ゆにゅうかもつ	hàng nhập khẩu	T
+輸入港	ゆにゅうこう	cảng nhập	T
+輸入許可	ゆにゅうきょか	giấy phép (cho phép) nhập khẩu	T
+輸入取引	ゆにゅうとりひき	giao dịch nhập khẩu	T
+指定保税地域	していほぜいちいき	khu bảo thuế chỉ định	T
+総合保税地域	そうごうほぜいちいき	khu bảo thuế tổng hợp	T
+保税地域	ほぜいちいき	khu vực bảo thuế	T
+保税蔵置場	ほぜいぞうちじょう	kho bảo thuế	T
+保税工場	ほぜいこうじょう	nhà máy bảo thuế	T
+保税展示場	ほぜいてんじじょう	khu triển lãm bảo thuế	T
+保税運送	ほぜいうんそう	vận chuyển bảo thuế	T
+蔵入承認	くらいれしょうにん	chấp thuận gửi kho bảo thuế quá 3 tháng	T
+蔵置	ぞうち	lưu kho	T
+課税価格	かぜいかかく	trị giá tính thuế	T
+現実支払価格	げんじつしはらいかかく	giá thực trả	T
+買付手数料	かいつけてすうりょう	hoa hồng mua hàng	T
+関税率表	かんぜいりつひょう	biểu thuế quan	T
+関税法	かんぜいほう	Luật Hải quan	T
+関税定率法	かんぜいていりつほう	Luật Thuế quan	T
+特許権	とっきょけん	quyền sáng chế	T
+名義貸し	めいぎがし	cho mượn danh nghĩa	T
+立会い	たちあい	có mặt chứng kiến	T
+懲戒処分	ちょうかいしょぶん	xử lý kỷ luật	T
+監督処分	かんとくしょぶん	xử phạt giám sát (đối với công ty)	T
+業務停止	ぎょうむていし	đình chỉ nghiệp vụ	T
+従業停止	じゅうぎょうていし	đình chỉ hành nghề	T
+従業禁止	じゅうぎょうきんし	cấm hành nghề	T
+許可の取消し	きょかのとりけし	thu hồi giấy phép	T
+欠格事由	けっかくじゆう	lý do bị loại tư cách	T
+合格証書	ごうかくしょうしょ	giấy chứng nhận thi đỗ	T
+正当な理由	せいとうなりゆう	lý do chính đáng	T
+適正かつ迅速	てきせいかつじんそく	đúng đắn và nhanh chóng	T
+業として	ぎょうとして	như một nghề, lặp lại liên tục	T
+取引先	とりひきさき	đối tác, khách hàng	T
+倉庫会社	そうこがいしゃ	công ty kho	T
+倉庫業者	そうこぎょうしゃ	doanh nghiệp kho	T
+製造業者	せいぞうぎょうしゃ	nhà sản xuất	T
+運送業者	うんそうぎょうしゃ	công ty vận tải	T
+手数料	てすうりょう	phí, hoa hồng	T
+注意書き	ちゅういがき	lời lưu ý	T
+検査場	けんさじょう	nơi kiểm hóa	T
+会議室	かいぎしつ	phòng họp	T
+運送費	うんそうひ	chi phí vận chuyển	T
+保険料	ほけんりょう	phí bảo hiểm	T
+国内	こくない	trong nước	T
+国境	こっきょう	biên giới	T
+内国消費税	ないこくしょうひぜい	thuế tiêu dùng nội địa	T
+この限りでない	このかぎりでない	không áp dụng trong trường hợp này	T
+本牧ふ頭	ほんもくふとう	bến cảng Honmoku (Yokohama)	T
+一月	いちがつ	tháng 1 (trong điều luật đọc いちげつ: 1 tháng)	T
+二月	にがつ	tháng 2 (trong điều luật đọc にげつ: 2 tháng)	T
+三月	さんがつ	tháng 3 (trong điều luật đọc さんげつ: 3 tháng)	T
+四月	しがつ	tháng 4	T
+六月	ろくがつ	tháng 6 (trong điều luật đọc ろくげつ: 6 tháng)	T
+十月	じゅうがつ	tháng 10	T
+十一月	じゅういちがつ	tháng 11	T
+十二月	じゅうにがつ	tháng 12	T
+三か月	さんかげつ	ba tháng	T
+一か月	いっかげつ	một tháng	T
+一年	いちねん	một năm	T
+二年	にねん	hai năm	T
+三年	さんねん	ba năm	T
+一日	ついたち	ngày mùng 1	T
+一人	ひとり	một người	T
+二人	ふたり	hai người	T
+二つ	ふたつ	hai cái	T
+一つ	ひとつ	một cái	T
+二十日	はつか	ngày 20	T
+十日	とおか	ngày 10	T
+十七時	じゅうしちじ	17 giờ	T
+十八時	じゅうはちじ	18 giờ	T
+九時	くじ	9 giờ	T
+一枚	いちまい	một tờ	T
+百万円	ひゃくまんえん	một triệu yên	T
+百二十九万円	ひゃくにじゅうきゅうまんえん	1.290.000 yên	T
+二十万円	にじゅうまんえん	200.000 yên	T
+八万円	はちまんえん	80.000 yên	T
+五万円	ごまんえん	50.000 yên	T
+三万円	さんまんえん	30.000 yên	T
+一万円	いちまんえん	10.000 yên	T
+にやりと	にやりと	(cười) tủm tỉm	T
+かもしれない	かもしれない	có thể là, có lẽ	T
+佐伯	さえき	Saeki (tên người)	T
+森田	もりた	Morita (tên người)	T
+田辺	たなべ	Tanabe (tên người)	T
+大野	おおの	Ono (tên người)	T
+リン	リン	Linh (tên người)	T
+ミカ	ミカ	Mika (tên người)	T
+グエン	グエン	Nguyễn (họ)	T
+みなと通商	みなとつうしょう	Minato Tsusho (tên công ty trong truyện)	T
+横浜	よこはま	Yokohama	T
+川崎	かわさき	Kawasaki	T
+通関		thông quan	
+貨物		hàng hóa	
+許可		cho phép, giấy phép	
+する		làm	
+輸入		nhập khẩu	
+業務		nghiệp vụ, công việc	
+その		đó	
+業者		doanh nghiệp, người kinh doanh	
+営業		kinh doanh	
+受ける		nhận, được	
+申告		khai báo	
+会社		công ty	
+税関		hải quan	
+ある		có	
+どれ		cái nào	
+行う		tiến hành, thực hiện	
+財務		tài chính	
+大臣		bộ trưởng	
+次		tiếp theo, sau đây	
+保税		bảo thuế (tạm hoãn thuế)	
+必要		cần thiết	
+外国		nước ngoài	
+価格		giá cả	
+できる		có thể, làm được	
+他人		người khác	
+置く		đặt, để; bố trí	
+なる		trở thành	
+検査		kiểm tra, kiểm hóa	
+秘密		bí mật	
+記述		phát biểu, mô tả	
+依頼		ủy thác, nhờ	
+守る		giữ, tuân thủ	
+関税		thuế quan	
+意見		ý kiến	
+確認		xác nhận	
+合格		thi đỗ	
+承認		chấp thuận	
+場合		trường hợp	
+当該		(cái) đó, có liên quan	
+見る		nhìn, xem	
+うち		nhà mình, bên tôi; trong số	
+それ		cái đó	
+でも		nhưng	
+正しい		đúng	
+審査		thẩm tra, xét duyệt	
+名前		tên	
+名義		danh nghĩa	
+禁止		cấm	
+捕る		bắt, đánh bắt	
+運送		vận chuyển	
+買手		bên mua	
+定める		quy định	
+すべて		tất cả	
+選ぶ		chọn	
+この		này	
+額		số tiền; khung treo	
+届出		thông báo, đăng ký (với cơ quan)	
+社長		giám đốc	
+箱		hộp, thùng	
+入れる		đưa vào	
+更正		(hải quan) điều chỉnh số thuế	
+機会		cơ hội	
+行為		hành vi	
+従事		làm, tham gia (công việc)	
+処分		xử lý, xử phạt	
+日本		Nhật Bản	
+輸出		xuất khẩu	
+費用		chi phí	
+又は		hoặc	
+ない		không có	
+朝		buổi sáng	
+営む		kinh doanh, vận hành	
+電話		điện thoại	
+鳴る		reo, vang lên	
+手続		thủ tục	
+適正		đúng đắn, hợp lệ	
+かつ		và, đồng thời	
+足りる		đủ	
+課長		trưởng phòng	
+申請		nộp đơn xin	
+試験		kỳ thi	
+述べる		trình bày	
+与える		cho, trao	
+私		tôi	
+通知		thông báo	
+規定		quy định	
+義務		nghĩa vụ	
+従業		làm việc	
+停止		đình chỉ, dừng	
+船		tàu, thuyền	
+港		cảng	
+公海		vùng biển quốc tế	
+船舶		tàu thuyền	
+運賃		cước vận chuyển	
+保険		bảo hiểm	
+足す		cộng thêm	
+課税		đánh thuế	
+使用		sử dụng	
+到着		đến nơi	
+机		bàn	
+書類		giấy tờ, chứng từ	
+何		cái gì	
+倉庫		kho	
+自分		bản thân	
+自社		công ty mình	
+作る		làm, tạo ra	
+認定		chứng nhận	
+量		lượng	
+条件		điều kiện	
+人		người	
+止まる		dừng lại	
+書		văn bản, giấy	
+計算		tính toán	
+だから		vì vậy	
+値段		giá tiền	
+じゃあ		thế thì	
+笑う		cười	
+料金		phí, cước	
+届け出る		thông báo, đăng ký (với cơ quan)	
+戒告		khiển trách	
+別		khác, riêng	
+魚		cá	
+採る		đánh bắt, hái	
+水産物		thủy sản	
+払う		trả (tiền)	
+置ける		có thể đặt, để	
+地域		khu vực	
+納付		nộp (thuế)	
+前		trước	
+期間		thời hạn, khoảng thời gian	
+係る		liên quan đến	
+仕事		công việc	
+動く		chuyển động, vận hành	
+壁		bức tường	
+書く		viết	
+取引		giao dịch	
+来月		tháng sau	
+お客		khách	
+代わり		thay thế, thay cho	
+思う		nghĩ	
+開く		mở	
+もう		đã; thêm nữa	
+目的		mục đích	
+迅速		nhanh chóng	
+実施		thực hiện	
+窓		cửa sổ	
+外		bên ngoài	
+コンテナ		container	
+汽笛		còi tàu	
+図面		bản vẽ	
+持つ		cầm, mang, có	
+新しい		mới	
+いう		nói, gọi là	
+言う		nói	
+いい		tốt, được	
+隣		bên cạnh	
+聞く		nghe, hỏi	
+いる		có, ở (người, vật sống); cần	
+応じる		tương ứng, đáp ứng	
+員数		số người	
+例外		ngoại lệ	
+扱う		xử lý, kinh doanh (hàng)	
+取り扱う		xử lý, kinh doanh (hàng)	
+一定		nhất định	
+種類		loại	
+限る		giới hạn	
+戻る		quay lại	
+送信		gửi đi (dữ liệu)	
+終わる		kết thúc	
+内容		nội dung	
+意味		ý nghĩa	
+待つ		chờ	
+品名		tên hàng	
+送る		gửi	
+使う		dùng	
+所属		sự phân loại vào nhóm (thuế); thuộc về	
+税額		số thuế	
+いいえ		không	
+誤り		sai sót	
+明らか		rõ ràng	
+資料		tài liệu	
+布		vải	
+立つ		đứng	
+居酒屋		quán nhậu kiểu Nhật	
+始める		bắt đầu (việc gì)	
+いくら		bao nhiêu (tiền)	
+数字		con số	
+知る		biết	
+正当		chính đáng	
+理由		lý do	
+辞める		nghỉ việc, bỏ	
+黙る		im lặng	
+それから		sau đó	
+頼む		nhờ, đặt	
+場所		địa điểm, chỗ	
+掲示		niêm yết, dán thông báo	
+信用		uy tín, tín nhiệm	
+証書		giấy chứng nhận	
+今日		hôm nay	
+そして		và rồi	
+初めて		lần đầu tiên	
+懲戒		kỷ luật	
+監督		giám sát	
+取消し		hủy bỏ, thu hồi	
+ヘルメット		mũ bảo hộ	
+かぶる		đội; phủ	
+下ろす		hạ xuống, dỡ xuống	
+あっち		đằng kia	
+積む		chất, xếp lên	
+あれ		cái kia	
+時計		đồng hồ	
+超える		vượt quá	
+建物		tòa nhà	
+指定		chỉ định	
+原則		nguyên tắc	
+裏側		mặt sau	
+椅子		ghế	
+着く		đến nơi	
+含む		bao gồm	
+工場		nhà máy	
+無償		miễn phí, không bồi hoàn	
+提供		cung cấp	
+買付け		việc mua hàng	
+代理		đại diện, đại lý	
+新た		mới	
+設ける		lập ra, thiết lập	
+適用		áp dụng	
+負う		gánh, chịu	
+及び		và	
+本邦		nước ta (Nhật Bản)	
+要する		cần đến	
+支払う		chi trả	
+事項		mục, vấn đề	
+その他		ngoài ra, khác	
+該当		thuộc vào, tương ứng	
+政令		nghị định của Chính phủ	
+次に		sau đây, tiếp theo	
+掲げる		nêu ra, liệt kê	
+現実		thực tế	
+支払		chi trả	
+負担		gánh chịu (chi phí)	
+看板		biển hiệu	
+部屋		căn phòng	
+フォワーダー		forwarder, công ty giao nhận	
+通商		thông thương	
+入社		vào công ty	
+山		núi, đống	
+最初		đầu tiên	
+やる		làm	
+まあ		à thì, cũng	
+もらう		nhận	
+切れる		bị ngắt, đứt	
+ノート		quyển sổ	
+そろう		có đủ, tập hợp đủ	
+速い		nhanh	
+低い		thấp, trầm	
+開ける		mở	
+後で		để sau	
+新設		mở mới	
+出す		đưa ra, mở ra	
+あちら		bên kia	
+特例		ngoại lệ đặc biệt	
+下書き		bản nháp	
+手		tay	
+止める		dừng (việc gì) lại	
+欄		ô, mục	
+空く		trống	
+十分		đủ	
+つまり		tức là	
+ため息		tiếng thở dài	
+つく		thở ra; dính	
+隅		góc	
+まず		trước hết	
+探す		tìm	
+申し込む		đăng ký	
+金曜日		thứ Sáu	
+プリンター		máy in	
+最後		cuối cùng	
+吐き出す		nhả ra	
+出かける		đi ra ngoài	
+急ぎ		gấp	
+いつも		luôn luôn, mọi khi	
+指		ngón tay	
+キーボード		bàn phím	
+記名		ghi tên	
+沈黙		im lặng	
+そこ		chỗ đó	
+息		hơi thở	
+切らす		làm hết, (thở) hổn hển	
+見せる		cho xem	
+目		mắt	
+行		dòng	
+プラスチック		nhựa	
+紡織		dệt	
+繊維		sợi	
+覆う		bao phủ	
+税率		thuế suất	
+変わる		thay đổi	
+そのまま		cứ để nguyên thế	
+間違い		lỗi sai	
+それに		hơn nữa	
+貸す		cho mượn	
+本当		thật	
+一緒		cùng nhau	
+先日		hôm trước	
+当方		phía chúng tôi	
+見解		quan điểm	
+違い		sự khác biệt	
+増やす		làm tăng	
+考える		suy nghĩ	
+真っ青		xanh mét, tái mặt	
+呼ぶ		gọi	
+大丈夫		không sao	
+こういう		như thế này	
+どんな		như thế nào	
+減る		giảm	
+転記		sao chép (số liệu)	
+対象		đối tượng	
+材質		chất liệu	
+そろえる		chuẩn bị đủ	
+窓口		quầy giao dịch	
+向かう		hướng tới, đi đến	
+拝見		xem (khiêm nhường)	
+では		vậy thì	
+現物		hàng thật, hiện vật	
+もちろん		tất nhiên	
+こうして		như thế này	
+そっと		nhẹ nhàng, khẽ	
+めくる		lật	
+立ち会う		có mặt chứng kiến	
+書き留める		ghi lại	
+どちら		cái nào, cả hai	
+大学		đại học	
+友人		bạn bè	
+入る		đi vào	
+おもちゃ		đồ chơi	
+ねえ		này	
+仕入れる		nhập hàng, mua vào	
+頭		đầu	
+昨日		hôm qua	
+浮かぶ		hiện lên	
+だいたい		đại khái, khoảng	
+ごめん		xin lỗi	
+話せる		có thể nói	
+同じ		giống nhau	
+ずっと		suốt, mãi	
+そういう		như thế	
+話		câu chuyện	
+法律		luật	
+結果		kết quả	
+残る		còn lại	
+品位		phẩm cách	
+害する		làm tổn hại	
+えっ		ơ, hả	
+事由		lý do, căn cứ	
+当たる		tương ứng, thuộc diện	
+任せる		giao phó	
+済む		xong	
+裏		mặt sau	
+注意		chú ý	
+読む		đọc	
+説明		giải thích	
+個人		cá nhân	
+よく		kỹ, tốt; thường	
+勉強		học	
+届く		đến, tới nơi	
+記す		ghi	
+また		lại, thêm nữa	
+今度		lần này	
+高い		cao	
+音		âm thanh	
+どこ		ở đâu	
+風		gió	
+冷たい		lạnh	
+岸壁		cầu cảng	
+クレーン		cần cẩu	
+質問		câu hỏi	
+あの		kia	
+地面		mặt đất	
+現場		hiện trường	
+主任		đốc công, tổ trưởng	
+陸揚げ		dỡ hàng lên bờ	
+出る		ra, đi ra	
+国		đất nước	
+機械		máy móc	
+一瞬		một thoáng	
+迷う		lưỡng lự	
+正解		đáp án đúng	
+海		biển	
+紙		giấy	
+漁船		tàu cá	
+冷凍		đông lạnh	
+内国		trong nước	
+引き取る		nhận về (nội địa)	
+軽い		nhẹ	
+叩く		gõ, đánh	
+奥		phía trong cùng	
+ほこり		bụi	
+ワイン		rượu vang	
+春		mùa xuân	
+売る		bán	
+ここ		chỗ này	
+税金		tiền thuế	
+搬入		đưa hàng vào	
+記録		ghi chép	
+はい		vâng	
+そのもの		chính cái đó	
+指さす		chỉ tay	
+安い		rẻ	
+みんな		mọi người	
+いつ		khi nào	
+見上げる		ngước nhìn	
+味		vị	
+良い		tốt	
+カレンダー		lịch	
+赤い		đỏ	
+丸		vòng tròn	
+つける		gắn, đánh dấu	
+会議		cuộc họp	
+誰		ai	
+トラック		xe tải	
+ファイル		tập hồ sơ	
+買う		mua	
+ただ		miễn phí; chỉ	
+ペン		bút	
+大事		quan trọng	
+材料		nguyên vật liệu	
+加える		cộng thêm	
+代理人		người đại diện	
+これ		cái này	
+売手		bên bán	
+仲介		trung gian, môi giới	
+中身		nội dung bên trong	
+決まる		được quyết định	
+ホワイト		trắng	
+ボード		bảng	
+並ぶ		xếp hàng	
+公正		công bằng	
+円滑		trôi chảy	
+確実		chắc chắn	
+効率		hiệu quả	
+付する		kèm theo (điều kiện)	
+弁護士		luật sư	
+弁理士		luật sư sáng chế	
+職務		chức trách	
+製造		sản xuất	
+原料		nguyên liệu	
+自ら		tự mình	
+反復		lặp lại	
+継続		liên tục	
+配送		giao hàng	
+基準		tiêu chuẩn	
+多い		nhiều	
+修正		sửa đổi	
+承諾		đồng ý	
+得る		có được	
+法人		pháp nhân	
+相違		khác biệt	
+基因		bắt nguồn từ	
+増加		tăng	
+減少		giảm	
+客観		khách quan	
+請求		yêu cầu	
+求める		yêu cầu, đề nghị	
+提出		nộp	
+命ずる		ra lệnh	
+他		khác	
+漏らす		làm lộ	
+一覧		danh sách	
+関連		liên quan	
+勧告		khuyến nghị	
+同時に		đồng thời	
+罰金		phạt tiền	
+科する		áp dụng (hình phạt)	
+全部		toàn bộ	
+若しくは		hoặc (bậc nhỏ hơn 又は)	
+並びに		và (bậc lớn hơn 及び)	
+一部		một phần	
+閉鎖		đóng cửa	
+積み込む		xếp lên (tàu)	
+展示		trưng bày	
+容器		bao bì, vật chứa	
+特許		bằng sáng chế	
+伴う		kèm theo	
+対価		tiền trả đổi lại	
+規制		quản lý, quy chế	
+設置		bố trí, thiết lập	
+運営		vận hành	
+図る		nhằm, mưu cầu	
+確保		bảo đảm	
+ただし		tuy nhiên	
+誤る		nhầm	
+聴取		nghe (ý kiến)	
+職員		nhân viên	
+見やすい		dễ thấy	
+違反		vi phạm	
+数量		số lượng	
+経る		trải qua	
+情報		thông tin	
+基づく		dựa trên	
+円		yên	
+FOB		giá giao lên tàu (Free On Board)	
+生地		vải	
+限度		giới hạn	
+算入		tính gộp vào	
+役員		thành viên ban điều hành	
+盗用		sử dụng trộm	
+者		người	
+物		vật	
+日		ngày	
+年		năm	
+月		tháng	
+等		vân vân	
+法		luật	
+条		điều	
+項		khoản	
+号		điểm, mục	
+書面		văn bản	
+記載		ghi (trong văn bản)	
+滞納		nợ quá hạn	
+遅滞		chậm trễ	
+遅滞なく		không chậm trễ	
+未満		dưới (không bao gồm)	
+以上		từ... trở lên	
+以下		từ... trở xuống	
+以内		trong vòng	
+以外		ngoài ra	
+以後		sau khi	
+刑		hình phạt	
+執行		thi hành	
+拘禁刑		hình phạt giam giữ (từ tháng 6/2025)	
+免除		miễn	
+軽減		giảm nhẹ	
+還付		hoàn trả	
+申出		đề nghị, trình báo	
+消滅		mất hiệu lực	
+失効		mất hiệu lực	
+相続		thừa kế	
+合併		sáp nhập	
+分割		chia tách	
+譲渡		chuyển nhượng	
+譲り渡す		chuyển nhượng	
+承継		kế thừa	
+地位		vị trí, tư cách	
+廃止		bãi bỏ, ngừng	
+死亡		tử vong	
+解散		giải thể	
+破産		phá sản	
+公告		công bố	
+変更		thay đổi	
+住所		địa chỉ	
+氏名		họ tên	
+名称		tên gọi	
+所在地		nơi đặt trụ sở	
+帳簿		sổ sách	
+保存		lưu giữ	
+報告		báo cáo	
+備える		trang bị, có đủ	
+経営		kinh doanh, quản lý	
+基礎		nền tảng	
+知識		kiến thức	
+経験		kinh nghiệm	
+能力		năng lực	
+社会		xã hội	
+有する		có	
+貯蔵		cất trữ	
+加工		gia công	
+改装		đóng gói lại	
+仕分		phân loại hàng	
+積卸し		xếp dỡ	
+運搬		vận chuyển	
+災害		thiên tai	
+亡失		mất mát	
+滅却		tiêu hủy	
+徴収		thu (thuế)	
+納税		nộp thuế	
+義務者		người có nghĩa vụ	
+納期限		hạn nộp thuế	
+法定		theo luật định	
+延滞税		tiền chậm nộp	
+加算税		tiền phạt tăng thêm	
+過少		thiếu	
+重加算税		phạt nặng (gian lận)	
+確定		xác định	
+成立		hình thành	
+生ずる		phát sinh	
+証明		chứng minh	
+原産地		xuất xứ	
+再輸出		tái xuất	
+再輸入		tái nhập	
+減免		miễn giảm	
+積戻し		tái xuất hàng nước ngoài	
+船卸し		dỡ hàng khỏi tàu	
+航空機		máy bay	
+旅客		hành khách	
+携帯品		hành lý mang theo	
+見本		hàng mẫu	
+仲介者		người môi giới	
+審判		xét xử	
+訴訟		kiện tụng	
+不服		không phục	
+申立て		khiếu nại	
+裁決		phán quyết	
+告発		tố giác	
+罰則		quy định xử phạt	
+偽り		gian dối	
+不正		bất chính	
+手段		thủ đoạn, phương tiện	
+対する		đối với	
+関する		liên quan đến	
+対し		đối với	
+ため		để, vì	
+もの		vật, cái	
+とき		khi	
+こと		việc	
+ところ		chỗ, điều	
+ただちに		ngay lập tức	
+直ちに		ngay lập tức	
+速やかに		nhanh chóng, sớm	
+同様		tương tự	
+同じく		cũng như	
+最も		nhất	
+適切		thích hợp	
+下		dưới	
+選択肢		phương án lựa chọn	
+番号		số thứ tự	
+マーク		tô, đánh dấu	
+語句		từ ngữ	
+番		số	
+届出	とどけで	thông báo, đăng ký với cơ quan	T
+日本	にほん	Nhật Bản	T
+二年間	にねんかん	trong hai năm	T
+品名の行	ひんめいのぎょう	dòng ghi tên hàng	T
+行って	いって	đi	T
