@@ -66,3 +66,5 @@ rt{font-size:.52em;color:var(--soft);font-weight:500;user-select:none}body:not(.
 @media(prefers-reduced-motion:no-preference){.boat{animation:b 6s ease-in-out infinite alternate}@keyframes b{to{transform:translateY(4px)}}}
 .art .p.it{padding-left:18px}.art .p.sub{padding-left:36px}.art .p .no{color:var(--coral)}mark{background:#ffe08a;color:inherit;border-radius:5px;padding:1px 2px;font-weight:700}
 @media(max-width:820px){.art .p.it{padding-left:8px}.art .p.sub{padding-left:16px}}
+
+.q .vi,.q .res{white-space:pre-line}

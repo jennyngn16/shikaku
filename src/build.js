@@ -15,7 +15,10 @@ K.builder({dicPath:path.join(__dirname,'../node_modules/kuromoji/dict')}).build(
    if(!g&&!/助詞|助動詞|非自立|接尾|数/.test(t.pos+t.pos_detail_1)&&!/^[ぁ-ん]$/.test(w))miss[b]=(miss[b]||0)+1;
    if(g)seen[g]=1;
    return [w,hasK(w)?r:'',g||(/助詞|助動詞/.test(t.pos)?'':b)]}):[]}
- function tok(s){const out=[];let i=0,buf='';while(i<s.length){const t=terms.find(t=>s.startsWith(t,i));if(t){out.push(...plain(buf));buf='';out.push([t,hasK(t)?G[t].r:'',t]);seen[t]=1;i+=t.length}else buf+=s[i++]}out.push(...plain(buf));
+ const LW={};for(const l of R('tsukangyoho.map.txt').split('\n')){const[w,r,m]=l.split('|');if(m&&w.length>1&&l[0]!='#')LW[w]={r,m}}
+ let extra=[];
+ function tok(s){const out=[];let i=0,buf='';while(i<s.length){const x=extra.find(t=>s.startsWith(t,i)),t=terms.find(t=>s.startsWith(t,i));
+   if(x&&(!t||x.length>t.length)){out.push(...plain(buf));buf='';if(!G[x])G[x]={...LW[x],t:''};out.push([x,hasK(x)?G[x].r:'',x]);seen[x]=1;i+=x.length;continue}if(t){out.push(...plain(buf));buf='';out.push([t,hasK(t)?G[t].r:'',t]);seen[t]=1;i+=t.length}else buf+=s[i++]}out.push(...plain(buf));
    const m=[];for(const x of out){if(typeof x=='string'&&typeof m[m.length-1]=='string')m[m.length-1]+=x;else m.push(x)}return m}
  const two=s=>{const i=s.indexOf('||');return i<0?[s.trim(),'']:[s.slice(0,i).trim(),s.slice(i+2).trim()]};
  // stories
@@ -24,15 +27,15 @@ K.builder({dicPath:path.join(__dirname,'../node_modules/kuromoji/dict')}).build(
   else if(l[0]=='*')ep.keys.push(l.slice(2));
   else{let who='',b=l;if(l[0]=='>')b=l.slice(1);else{const m=l.match(/^([^:]+): /);who=m[1];b=l.slice(m[0].length)}const[j,v]=two(b);ep.lines.push([who,tok(j),v])}}
  // questions
- const qs=[];let q,last;for(const f of ['questions.txt','past.txt'])for(const l of R(f).split('\n')){if(!l.trim())continue;
+ const qs=[];let q,last;for(const f of ['past.txt','questions.txt'])for(const l of R(f).split('\n')){if(!l.trim())continue;
   const h=l.slice(0,2);
-  if(h=='Q '){const p=l.slice(2).split('|').map(x=>x.trim());q={id:p[0],ep:p[1]||'',type:p[2],topic:p[3],subj:p[4]||({s1:1,s2:2,s3:2}[p[1].slice(0,2)]),src:p[5]||'',s:'',o:[],e:''};qs.push(q);last='s'}
+  if(h=='Q '){const p=l.slice(2).split('|').map(x=>x.trim());q={id:p[0],ep:p[1]||'',type:p[2],topic:p[3],subj:p[4]||({s1:1,s2:2,s3:2}[p[1].slice(0,2)]),de:p[5]||'',year:p[6]||'',s:'',o:[],e:''};qs.push(q);last='s'}
   else if(h=='S '){q.s=l.slice(2);last='s'}
-  else if(/^o[+-]? /.test(l)){const p=l.replace(/^o[+-]? /,'').split('||').map(x=>x.trim());if(l[1]=='+')(q.a=q.a||[]).push(q.o.length);q.o.push([tok(p[0]),p[1]||'',p[2]||'']);last='o'}
+  else if(/^o[+-]? /.test(l)){extra=q.de?Object.keys(LW).sort((a,b)=>b.length-a.length):[];const p=l.replace(/^o[+-]? /,'').split('||').map(x=>x.trim());if(l[1]=='+')(q.a=q.a||[]).push(q.o.length);q.o.push([tok(p[0]),p[1]||'',p[2]||'']);last='o'}
   else if(h=='A '){const a=l.slice(2).trim();if(q.type=='cloze'){q.a={};for(const x of a.split(',')){const[k,v]=x.split('=');q.a[k]=+v-1}}else if(q.type=='calc')q.a=+a;else q.a=a?a.split(',').map(x=>+x-1):[]}
-  else if(h=='E ')q.e=l.slice(2);
+  else if(h=='E ')q.e=l.slice(2).replace(/\\n/g,'\n');
   else if(last=='s')q.s+='\n'+l; else throw l}
- for(const q of qs){const[j,v]=two(q.s);q.s=tok(j);q.v=v;if(q.a===undefined)q.a=[];}
+ for(const q of qs){const[j,v]=two(q.s);extra=q.de?Object.keys(LW).sort((a,b)=>b.length-a.length):[];q.s=tok(j);q.v=v;if(q.a===undefined)q.a=[];}
  // laws
  const law=require('./laws.js')(plain);const laws=law.laws;let a;console.log('law words with a match in the translation',law.st.ok,'without',law.st.no);
 for(const l of R('laws.txt').split('\n')){if(!l.trim())continue;
