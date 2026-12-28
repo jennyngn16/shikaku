@@ -20,7 +20,7 @@ def vi(name):
     A=[];cap='';on=False
     for l in open(H+'/'+name+'.vi.txt',encoding='utf-8-sig'):
         l=l.strip()
-        if l=='CHƯƠNG 1: QUY ĐỊNH CHUNG' or (name=='sekorei' and re.match(r'^\(Thủ tục',l)):on=True
+        if l=='CHƯƠNG 1: QUY ĐỊNH CHUNG' or (name=='sekorei' and re.match(r'^\(Thủ tục',l)) or (name=='kisoku' and re.match(r'^\(Tài liệu đính kèm',l)):on=True
         if not on or not l or re.match('(CHƯƠNG|Mục) \\d',l):continue
         if l.startswith('ĐIỀU KHOẢN BỔ SUNG'):A.append(dict(no='Điều khoản bổ sung',cap='',p=[]));continue
         m=re.match(r'^\(([^()0-9]{6,})\)$',l)
@@ -29,7 +29,7 @@ def vi(name):
         if m:A.append(dict(no=m[1],cap=cap,p=[m[2]] if m[2] else []));cap='';continue
         A[-1]['p'].append(l)
     return A
-for name in ('tsukangyoho','sekorei'):
+for name in ('tsukangyoho','sekorei','kisoku'):
     J,V=ja(name),vi(name);bad=0
     if len(J)!=len(V):print('articles',len(J),len(V));bad=1
     for a,b in zip(J,V):

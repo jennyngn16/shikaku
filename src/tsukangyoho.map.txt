@@ -661,3 +661,84 @@
 二以上|にいじょう|từ hai
 申出|もうしで|trình báo
 九月一日|くがつついたち|ngày 01 tháng 9
+通関業法施行規則|つうかんぎょうほうしこうきそく|Thông tư hướng dẫn thi hành Luật Kinh doanh dịch vụ thông quan
+税関貨物取扱人法施行細則|ぜいかんかもつとりあつかいにんほうしこうさいそく|Quy tắc chi tiết thi hành Luật Người xử lý hàng hóa hải quan
+大蔵省令|おおくらしょうれい|Thông tư Bộ Đại tạng
+この省令|このしょうれい|Thông tư này
+添付書面|てんぷしょめん|Tài liệu đính kèm
+受験願書|じゅけんがんしょ|Đơn đăng ký dự thi Kỳ thi Chuyên viên thông quan|Đơn đăng ký dự thi|đơn đăng ký dự thi
+受付期間|うけつけきかん|thời hạn tiếp nhận
+受験票|じゅけんひょう|Phiếu dự thi
+受験番号|じゅけんばんごう|số báo danh
+住民票|じゅうみんひょう|phiếu cư trú
+定款|ていかん|Điều lệ công ty
+登記事項証明書|とうきじこうしょうめいしょ|Giấy chứng nhận nội dung đăng ký doanh nghiệp
+名簿|めいぼ|danh sách
+宣誓書|せんせいしょ|Bản cam kết tuyên thệ
+官公署|かんこうしょ|cơ quan nhà nước có thẩm quyền
+証明書|しょうめいしょ|Giấy chứng nhận
+代わる書面|かわるしょめん|tài liệu thay thế
+概要|がいよう|khái quát
+規模|きぼ|quy mô
+最近|さいきん|gần đây
+損益|そんえき|lãi lỗ
+状況|じょうきょう|tình hình
+算定|さんてい|tính toán
+基礎|きそ|cơ sở
+精神の機能の障害|せいしんのきのうのしょうがい|suy giảm chức năng tâm thần
+認知|にんち|nhận thức
+判断|はんだん|phán đoán
+意思疎通|いしそつう|giao tiếp ý chí
+適切|てきせつ|thích hợp
+筆記の方法|ひっきのほうほう|hình thức thi viết
+全国同時|ぜんこくどうじ|đồng thời trên toàn quốc
+方法|ほうほう|Phương thức|hình thức
+関税暫定措置法|かんぜいざんていそちほう|Luật Các biện pháp tạm thời về Hải quan
+日本国|にほんこく|Nhật Bản
+アメリカ合衆国|アメリカがっしゅうこく|Hợp chúng quốc Hoa Kỳ
+相互協力及び安全保障条約|そうごきょうりょくおよびあんぜんほしょうじょうやく|Hiệp ước Hợp tác và An ninh tương hỗ
+施設及び区域|しせつおよびくいき|cơ sở và khu vực
+合衆国軍隊|がっしゅうこくぐんたい|Lực lượng vũ trang Hoa Kỳ
+協定|きょうてい|Hiệp định
+臨時特例|りんじとくれい|Đặc lệ tạm thời
+コンテナーに関する通関条約|コンテナーにかんするつうかんじょうやく|Công ước Hải quan về Container
+国際道路運送手帳|こくさいどうろうんそうてちょう|Sổ vận tải đường bộ quốc tế
+国際運送|こくさいうんそう|Vận tải hàng hóa quốc tế
+担保|たんぽ|bảo lãnh
+通関手帳|つうかんてちょう|Sổ tạm quản hàng hóa
+通関条約|つうかんじょうやく|Công ước Hải quan
+ＴＩＲ条約|ティーアイアールじょうやく|Công ước TIR
+ＡＴＡ条約|エーティーエーじょうやく|Công ước ATA
+一時輸入|いちじゆにゅう|tạm nhập
+特例|とくれい|Đặc lệ|ngoại lệ
+輸出入等関連業務|ゆしゅつにゅうとうかんれんぎょうむ|các nghiệp vụ liên quan đến xuất nhập khẩu
+指定する|していする|chỉ định
+試験実施地|しけんじっしち|Địa điểm tổ chức thi
+日時|にちじ|ngày giờ
+官報|かんぽう|Công báo
+収入印紙|しゅうにゅういんし|tem thu lệ phí
+貼付|ちょうふ|dán
+写真|しゃしん|ảnh
+通知書|つうちしょ|văn bản thông báo
+試験科目の一部免除申請書|しけんかもくのいちぶめんじょしんせいしょ|Đơn xin miễn một phần môn thi
+結果|けっか|kết quả
+文書|ぶんしょ|văn bản
+本文|ほんぶん|phần chính văn
+ただし書|ただしがき|phần ngoại lệ
+納付情報|のうふじょうほう|thông tin nộp tiền
+金額|きんがく|số tiền
+証書|しょうしょ|giấy chứng nhận
+廃止する|はいしする|Bãi bỏ
+東京都|とうきょうと|Thủ đô Tokyo
+新潟県|にいがたけん|tỉnh Niigata
+神奈川県|かながわけん|tỉnh Kanagawa
+宮城県|みやぎけん|tỉnh Miyagi
+兵庫県|ひょうごけん|tỉnh Hyogo
+広島県|ひろしまけん|tỉnh Hiroshima
+大阪府|おおさかふ|phủ Osaka
+愛知県|あいちけん|tỉnh Aichi
+静岡県|しずおかけん|tỉnh Shizuoka
+福岡県|ふくおかけん|tỉnh Fukuoka
+熊本県|くまもとけん|tỉnh Kumamoto
+北海道|ほっかいどう|tỉnh Hokkaido
+沖縄県|おきなわけん|tỉnh Okinawa
