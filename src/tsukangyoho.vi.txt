@@ -1,22 +1,22 @@
-LUẬT KINH DOANH DỊCH VỤ HẢI QUAN (通関業法)
+LUẬT KINH DOANH DỊCH VỤ thông quan (通関業法)
 Sửa đổi toàn bộ Luật Người xử lý hàng hóa hải quan (Luật số 28 năm Minh Trị thứ 34 [1901]).
 
 MỤC LỤC
 Chương 1: Quy định chung (Điều 1 - Điều 2)
 
-Chương 2: Kinh doanh dịch vụ hải quan
+Chương 2: Kinh doanh dịch vụ thông quan
 
 Mục 1: Cấp phép (Điều 3 - Điều 12)
 
 Mục 2: Nghiệp vụ (Điều 13 - Điều 22)
 
-Chương 3: Chuyên viên hải quan
+Chương 3: Chuyên viên thông quan
 
-Mục 1: Kỳ thi Chuyên viên hải quan (Điều 23 - Điều 30)
+Mục 1: Kỳ thi Chuyên viên thông quan (Điều 23 - Điều 30)
 
-Mục 2: Tư cách hành nghề Chuyên viên hải quan (Điều 31 - Điều 33)
+Mục 2: Tư cách hành nghề Chuyên viên thông quan (Điều 31 - Điều 33)
 
-Chương 4: Trách nhiệm của Doanh nghiệp kinh doanh dịch vụ hải quan, v.v. (Điều 33-2 - Điều 38)
+Chương 4: Trách nhiệm của Doanh nghiệp kinh doanh dịch vụ thông quan, v.v. (Điều 33-2 - Điều 38)
 
 Chương 5: Các quy định khác (Điều 39 - Điều 40-3)
 
@@ -26,18 +26,18 @@ Chương 6: Chế tài xử phạt (Điều 41 - Điều 45)
 
 CHƯƠNG 1: QUY ĐỊNH CHUNG
 (Mục đích)
-Điều 1. Luật này quy định các nội dung cần thiết về quản lý nghiệp vụ, bố trí chuyên viên hải quan, v.v. đối với tổ chức, cá nhân kinh doanh dịch vụ hải quan, nhằm đảm bảo hoạt động nghiệp vụ đó được vận hành đúng đắn, qua đó bảo đảm việc thực hiện chính xác và nhanh chóng các thủ tục kê khai, nộp thuế hải quan và các thủ tục khác liên quan đến thông quan hàng hóa.
+Điều 1. Luật này quy định các nội dung cần thiết về quản lý nghiệp vụ, bố trí chuyên viên thông quan, v.v. đối với tổ chức, cá nhân kinh doanh dịch vụ thông quan, nhằm đảm bảo hoạt động nghiệp vụ đó được vận hành đúng đắn, qua đó bảo đảm việc thực hiện chính xác và nhanh chóng các thủ tục kê khai, nộp thuế hải quan và các thủ tục khác liên quan đến thông quan hàng hóa.
 
 (Giải thích từ ngữ)
 Điều 2. Trong Luật này hoặc các văn bản dưới luật ban hành căn cứ theo Luật này, các thuật ngữ nêu tại các điểm dưới đây được hiểu theo định nghĩa tương ứng tại từng điểm đó:
 
-1. "Nghiệp vụ hải quan" (通関業務) là các công việc dưới đây được thực hiện theo sự ủy thác của người khác:
+1. "Nghiệp vụ thông quan" (通関業務) là các công việc dưới đây được thực hiện theo sự ủy thác của người khác:
 
 a (イ). Đại diện hoặc thực hiện thay cho người ủy thác đối với các thủ tục hoặc hành vi sau đây:
 
 (1) Các thủ tục từ khi nộp tờ khai hoặc đơn xin phê duyệt dưới đây cho cơ quan hải quan căn cứ theo Luật Hải quan (Luật số 61 năm Chiêu Hòa thứ 29 [1954]) và các văn bản pháp luật khác về hải quan cho đến khi nhận được giấy phép hoặc sự phê duyệt tương ứng (bao gồm cả thủ tục xác định và nộp thuế hải quan; sau đây gọi là "Thủ tục thông quan"):
 
-(i) Khai xuất khẩu (bao gồm cả tái xuất từ khu ngoại quan quy định tại Điều 75 Luật Hải quan) hoặc khai nhập khẩu;
+(i) Khai xuất khẩu (bao gồm cả tái xuất hàng nước ngoài quy định tại Điều 75 Luật Hải quan) hoặc khai nhập khẩu;
 
 (ii) Đơn xin phê duyệt theo quy định tại Khoản 1 Điều 7-2 Luật Hải quan;
 
@@ -51,20 +51,20 @@ a (イ). Đại diện hoặc thực hiện thay cho người ủy thác đối 
 
 (3) Đưa ra lập luận hoặc trình bày ý kiến trước cơ quan hải quan liên quan đến thủ tục thông quan, khiếu nại hành chính nêu tại tiết (2), hoặc hoạt động điều tra, kiểm tra hay quyết định hành chính của cơ quan hải quan căn cứ theo quy định của Luật Hải quan và các văn bản pháp luật khác về hải quan.
 
-b (ロ). Lập tờ khai, đơn xin phép, đơn khiếu nại hành chính và các chứng từ tương tự khác liên quan đến thủ tục thông quan hoặc khiếu nại hành chính nêu tại tiết (2) mục a để nộp cho cơ quan hải quan hoặc Bộ trưởng Bộ Tài chính căn cứ theo quy định của Luật Hải quan, các văn bản pháp luật khác về hải quan hoặc Luật Khiếu nại hành chính (bao gồm cả bản ghi điện tử [là bản ghi được tạo lập bằng phương thức điện tử, phương thức từ tính hoặc phương thức khác mà tri giác con người không thể trực tiếp nhận biết được, dùng cho việc xử lý thông tin bằng máy tính điện tử; tại Khoản 1 Điều 38 hiểu tương tự] trong trường hợp tạo lập bản ghi điện tử thay cho việc lập văn bản giấy; sau đây gọi là "Chứng từ hải quan").
+b (ロ). Lập tờ khai, đơn xin phép, đơn khiếu nại hành chính và các chứng từ tương tự khác liên quan đến thủ tục thông quan hoặc khiếu nại hành chính nêu tại tiết (2) mục a để nộp cho cơ quan hải quan hoặc Bộ trưởng Bộ Tài chính căn cứ theo quy định của Luật Hải quan, các văn bản pháp luật khác về hải quan hoặc Luật Khiếu nại hành chính (bao gồm cả bản ghi điện tử [là bản ghi được tạo lập bằng phương thức điện tử, phương thức từ tính hoặc phương thức khác mà tri giác con người không thể trực tiếp nhận biết được, dùng cho việc xử lý thông tin bằng máy tính điện tử; tại Khoản 1 Điều 38 hiểu tương tự] trong trường hợp tạo lập bản ghi điện tử thay cho việc lập văn bản giấy; sau đây gọi là "Chứng từ thông quan").
 
-2. "Kinh doanh dịch vụ hải quan" (通関業) là việc thực hiện nghiệp vụ hải quan như một ngành nghề kinh doanh.
+2. "Kinh doanh dịch vụ thông quan" (通関業) là việc thực hiện nghiệp vụ thông quan như một ngành nghề kinh doanh.
 
-3. "Doanh nghiệp kinh doanh dịch vụ hải quan" (通関業者 - bao gồm cả tổ chức và cá nhân được cấp phép) là đối tượng đã được cấp giấy phép quy định tại Khoản 1 Điều tiếp theo.
+3. "Doanh nghiệp kinh doanh dịch vụ thông quan" (通関業者 - bao gồm cả tổ chức và cá nhân được cấp phép) là đối tượng đã được cấp giấy phép quy định tại Khoản 1 Điều tiếp theo.
 
-4. "Chuyên viên hải quan" (通関士) là người đã nhận được sự xác nhận theo quy định tại Khoản 1 Điều 31 và làm công tác nghiệp vụ hải quan cho doanh nghiệp kinh doanh dịch vụ hải quan.
+4. "Chuyên viên thông quan" (通関士) là người đã nhận được sự xác nhận theo quy định tại Khoản 1 Điều 31 và làm công tác nghiệp vụ thông quan cho doanh nghiệp kinh doanh dịch vụ thông quan.
 
-CHƯƠNG 2: KINH DOANH DỊCH VỤ HẢI QUAN
+CHƯƠNG 2: KINH DOANH DỊCH VỤ thông quan
 Mục 1: Cấp phép
-(Giấy phép kinh doanh dịch vụ hải quan)
+(Giấy phép kinh doanh dịch vụ thông quan)
 Điều 3.
 
-Tổ chức, cá nhân muốn kinh doanh dịch vụ hải quan phải được Bộ trưởng Bộ Tài chính cấp phép.
+Tổ chức, cá nhân muốn kinh doanh dịch vụ thông quan phải được Bộ trưởng Bộ Tài chính cấp phép.
 
 Bộ trưởng Bộ Tài chính có thể đính kèm điều kiện đối với giấy phép nêu tại khoản trước.
 
@@ -77,33 +77,33 @@ Quy định tại Khoản 1 không áp dụng đối với nhiệm vụ do luậ
 (Đơn xin cấp phép)
 Điều 4.
 
-Tổ chức, cá nhân muốn được cấp phép kinh doanh dịch vụ hải quan phải nộp đơn xin cấp phép ghi rõ các nội dung sau đây cho Bộ trưởng Bộ Tài chính:
+Tổ chức, cá nhân muốn được cấp phép kinh doanh dịch vụ thông quan phải nộp đơn xin cấp phép ghi rõ các nội dung sau đây cho Bộ trưởng Bộ Tài chính:
 
 1. Họ tên hoặc tên gọi và địa chỉ; trường hợp là pháp nhân thì ghi rõ họ tên và địa chỉ của các thành viên ban điều hành (役員);
 
-2. Tên gọi và địa điểm của văn phòng kinh doanh dự kiến thực hiện nghiệp vụ hải quan;
+2. Tên gọi và địa điểm của văn phòng kinh doanh dự kiến thực hiện nghiệp vụ thông quan;
 
-3. Họ tên người chịu trách nhiệm của từng văn phòng kinh doanh nêu tại điểm trước và số lượng chuyên viên hải quan dự kiến bố trí theo quy định tại Điều 13;
+3. Họ tên người chịu trách nhiệm của từng văn phòng kinh doanh nêu tại điểm trước và số lượng chuyên viên thông quan dự kiến bố trí theo quy định tại Điều 13;
 
-4. Trường hợp hàng hóa xử lý trong nghiệp vụ hải quan chỉ giới hạn ở một số chủng loại nhất định thì ghi rõ chủng loại hàng hóa đó;
+4. Trường hợp hàng hóa xử lý trong nghiệp vụ thông quan chỉ giới hạn ở một số chủng loại nhất định thì ghi rõ chủng loại hàng hóa đó;
 
-5. Khi đang kinh doanh ngành nghề khác ngoài kinh doanh dịch vụ hải quan thì ghi rõ loại hình kinh doanh đó.
+5. Khi đang kinh doanh ngành nghề khác ngoài kinh doanh dịch vụ thông quan thì ghi rõ loại hình kinh doanh đó.
 
 Đơn xin cấp phép nêu tại khoản trước phải đính kèm tài liệu thể hiện tình hình tài sản của người nộp đơn và các tài liệu khác do Thông tư của Bộ Tài chính quy định.
 
 (Tiêu chuẩn cấp phép)
-Điều 5. Khi xem xét cấp phép kinh doanh dịch vụ hải quan, Bộ trưởng Bộ Tài chính phải thẩm định xem có đáp ứng các tiêu chuẩn sau đây hay không:
+Điều 5. Khi xem xét cấp phép kinh doanh dịch vụ thông quan, Bộ trưởng Bộ Tài chính phải thẩm định xem có đáp ứng các tiêu chuẩn sau đây hay không:
 
-Nền tảng kinh doanh của hoạt động kinh doanh dịch vụ hải quan theo đơn xin cấp phép phải vững chắc;
+Nền tảng kinh doanh của hoạt động kinh doanh dịch vụ thông quan theo đơn xin cấp phép phải vững chắc;
 
-Xét trên cơ cấu nhân sự, người xin cấp phép phải có năng lực thực hiện đúng đắn nghiệp vụ hải quan dự kiến tiến hành, đồng thời có đủ uy tín xã hội;
+Xét trên cơ cấu nhân sự, người xin cấp phép phải có năng lực thực hiện đúng đắn nghiệp vụ thông quan dự kiến tiến hành, đồng thời có đủ uy tín xã hội;
 
-Đối với văn phòng kinh doanh thực hiện dịch vụ hải quan theo đơn xin cấp phép, phải đảm bảo đáp ứng các điều kiện quy định tại Điều 13.
+Đối với văn phòng kinh doanh thực hiện dịch vụ thông quan theo đơn xin cấp phép, phải đảm bảo đáp ứng các điều kiện quy định tại Điều 13.
 
 (Các trường hợp không đủ tư cách cấp phép)
-Điều 6. Bộ trưởng Bộ Tài chính không được cấp phép kinh doanh dịch vụ hải quan trong trường hợp người xin cấp phép thuộc bất kỳ điểm nào sau đây:
+Điều 6. Bộ trưởng Bộ Tài chính không được cấp phép kinh doanh dịch vụ thông quan trong trường hợp người xin cấp phép thuộc bất kỳ điểm nào sau đây:
 
-Người được Thông tư của Bộ Tài chính quy định là người không thể thực hiện đúng đắn nghiệp vụ hải quan do suy giảm thể chất hoặc tâm thần;
+Người được Thông tư của Bộ Tài chính quy định là người không thể thực hiện đúng đắn nghiệp vụ thông quan do suy giảm thể chất hoặc tâm thần;
 
 Người đã nhận quyết định mở thủ tục phá sản mà chưa được phục hồi quyền lợi;
 
@@ -121,7 +121,7 @@ Người vi phạm quy định của Luật Phòng chống hành vi bất chính
 
 Thành viên băng đảng tội phạm có tổ chức quy định tại Điểm 6 Điều 2 Luật Phòng chống hành vi bất chính của thành viên băng đảng tội phạm có tổ chức (sau đây trong điểm này gọi là "thành viên băng đảng tội phạm") hoặc người chưa qua 5 năm kể từ ngày không còn là thành viên băng đảng tội phạm (tại Điểm 11 gọi chung là "thành viên băng đảng tội phạm, v.v.");
 
-Người bị thu hồi giấy phép kinh doanh dịch vụ hải quan theo quy định tại Điểm 1 Khoản 1 Điều 11 hoặc Khoản 1 Điều 34, hoặc người bị cấm hành nghề nghiệp vụ hải quan theo quy định tại Khoản 1 Điều 35 mà chưa qua 2 năm kể từ ngày nhận quyết định xử lý đó;
+Người bị thu hồi giấy phép kinh doanh dịch vụ thông quan theo quy định tại Điểm 1 Khoản 1 Điều 11 hoặc Khoản 1 Điều 34, hoặc người bị cấm hành nghề nghiệp vụ thông quan theo quy định tại Khoản 1 Điều 35 mà chưa qua 2 năm kể từ ngày nhận quyết định xử lý đó;
 
 Công chức bị xử lý kỷ luật buộc thôi việc mà chưa qua 2 năm kể từ ngày nhận quyết định xử lý đó;
 
@@ -130,28 +130,28 @@ Pháp nhân mà trong số các thành viên ban điều hành (không phân bi�
 Tổ chức, cá nhân bị thành viên băng đảng tội phạm, v.v. chi phối hoạt động kinh doanh.
 
 (Nghiệp vụ liên quan)
-Điều 7. Ngoài nghiệp vụ hải quan, với tư cách là nghiệp vụ liên quan, doanh nghiệp kinh doanh dịch vụ hải quan có thể sử dụng danh xưng doanh nghiệp kinh doanh dịch vụ hải quan để thực hiện theo yêu cầu của người khác các công việc đi trước, nối tiếp hoặc có liên quan khác đến nghiệp vụ hải quan đó. Tuy nhiên, quy định này không áp dụng đối với những công việc bị hạn chế thực hiện theo quy định của các luật khác.
+Điều 7. Ngoài nghiệp vụ thông quan, với tư cách là nghiệp vụ liên quan, doanh nghiệp kinh doanh dịch vụ thông quan có thể sử dụng danh xưng doanh nghiệp kinh doanh dịch vụ thông quan để thực hiện theo yêu cầu của người khác các công việc đi trước, nối tiếp hoặc có liên quan khác đến nghiệp vụ thông quan đó. Tuy nhiên, quy định này không áp dụng đối với những công việc bị hạn chế thực hiện theo quy định của các luật khác.
 
 (Thành lập mới văn phòng kinh doanh)
 Điều 8.
 
-Khi doanh nghiệp kinh doanh dịch vụ hải quan muốn thành lập mới một văn phòng kinh doanh thực hiện nghiệp vụ hải quan thì phải được Bộ trưởng Bộ Tài chính cấp phép theo quy định của Nghị định Chính phủ (政令).
+Khi doanh nghiệp kinh doanh dịch vụ thông quan muốn thành lập mới một văn phòng kinh doanh thực hiện nghiệp vụ thông quan thì phải được Bộ trưởng Bộ Tài chính cấp phép theo quy định của Nghị định Chính phủ (政令).
 
 Quy định từ Khoản 2 đến Khoản 4 Điều 3 cũng như Điểm 2 và Điểm 3 Điều 5 được áp dụng tương tự đối với việc cấp phép nêu tại khoản trước.
 
 (Ngoại lệ về cấp phép đối với việc thành lập mới văn phòng kinh doanh)
 Điều 9.
 
-Doanh nghiệp kinh doanh dịch vụ hải quan là Doanh nghiệp kinh doanh dịch vụ hải quan được công nhận ưu tiên (認定通関業者 - là đối tượng đã được công nhận theo quy định tại Khoản 1 Điều 79 Luật Hải quan), khi muốn thành lập mới văn phòng kinh doanh thực hiện nghiệp vụ hải quan thì không phụ thuộc vào quy định tại Khoản 1 Điều trước, có thể thông báo (届出) về việc đó cho Bộ trưởng Bộ Tài chính theo quy định của Nghị định Chính phủ.
+Doanh nghiệp kinh doanh dịch vụ thông quan là Doanh nghiệp kinh doanh dịch vụ thông quan được công nhận ưu tiên (認定通関業者 - là đối tượng đã được công nhận theo quy định tại Khoản 1 Điều 79 Luật Hải quan), khi muốn thành lập mới văn phòng kinh doanh thực hiện nghiệp vụ thông quan thì không phụ thuộc vào quy định tại Khoản 1 Điều trước, có thể thông báo (届出) về việc đó cho Bộ trưởng Bộ Tài chính theo quy định của Nghị định Chính phủ.
 
 Đối với văn phòng kinh doanh theo thông báo nêu tại khoản trước, tại thời điểm thông báo đó được tiếp nhận, văn phòng đó được coi là đã nhận được giấy phép theo Khoản 1 Điều trước để áp dụng các quy định của Luật này.
 
 (Chấm dứt hiệu lực giấy phép)
 Điều 10.
 
-Khi doanh nghiệp kinh doanh dịch vụ hải quan thuộc bất kỳ điểm nào sau đây thì giấy phép kinh doanh dịch vụ hải quan đó đương nhiên chấm dứt hiệu lực:
+Khi doanh nghiệp kinh doanh dịch vụ thông quan thuộc bất kỳ điểm nào sau đây thì giấy phép kinh doanh dịch vụ thông quan đó đương nhiên chấm dứt hiệu lực:
 
-1. Khi chấm dứt hoạt động kinh doanh dịch vụ hải quan;
+1. Khi chấm dứt hoạt động kinh doanh dịch vụ thông quan;
 
 2. Trường hợp cá nhân qua đời mà đơn xin theo quy định tại Khoản 2 Điều 11-2 không được nộp trong thời hạn quy định tại khoản đó, hoặc khi có quyết định không phê duyệt theo quy định tại khoản đó;
 
@@ -159,143 +159,143 @@ Khi doanh nghiệp kinh doanh dịch vụ hải quan thuộc bất kỳ điểm 
 
 4. Khi nhận quyết định mở thủ tục phá sản.
 
-Khi giấy phép kinh doanh dịch vụ hải quan chấm dứt hiệu lực, Bộ trưởng Bộ Tài chính phải thông báo công khai về việc đó không chậm trễ.
+Khi giấy phép kinh doanh dịch vụ thông quan chấm dứt hiệu lực, Bộ trưởng Bộ Tài chính phải thông báo công khai về việc đó không chậm trễ.
 
-Trong trường hợp giấy phép kinh doanh dịch vụ hải quan chấm dứt hiệu lực theo quy định tại Khoản 1, nếu có thủ tục thông quan hiện đang trong quá trình thực hiện thì đối với riêng thủ tục đó, đối tượng vốn đã được cấp giấy phép đó (trường hợp cá nhân đó qua đời là người thừa kế của người đó; trường hợp pháp nhân chấm dứt tồn tại do sáp nhập là pháp nhân tồn tại sau sáp nhập hoặc pháp nhân được thành lập mới do hợp nhất) được coi là vẫn tiếp tục có giấy phép đó.
+Trong trường hợp giấy phép kinh doanh dịch vụ thông quan chấm dứt hiệu lực theo quy định tại Khoản 1, nếu có thủ tục thông quan hiện đang trong quá trình thực hiện thì đối với riêng thủ tục đó, đối tượng vốn đã được cấp giấy phép đó (trường hợp cá nhân đó qua đời là người thừa kế của người đó; trường hợp pháp nhân chấm dứt tồn tại do sáp nhập là pháp nhân tồn tại sau sáp nhập hoặc pháp nhân được thành lập mới do hợp nhất) được coi là vẫn tiếp tục có giấy phép đó.
 
 (Thu hồi giấy phép)
 Điều 11.
 
-Khi doanh nghiệp kinh doanh dịch vụ hải quan thuộc bất kỳ điểm nào sau đây, Bộ trưởng Bộ Tài chính có thể thu hồi giấy phép của doanh nghiệp đó:
+Khi doanh nghiệp kinh doanh dịch vụ thông quan thuộc bất kỳ điểm nào sau đây, Bộ trưởng Bộ Tài chính có thể thu hồi giấy phép của doanh nghiệp đó:
 
-1. Khi phát hiện đã nhận giấy phép kinh doanh dịch vụ hải quan bằng thủ đoạn gian dối hoặc bất chính khác;
+1. Khi phát hiện đã nhận giấy phép kinh doanh dịch vụ thông quan bằng thủ đoạn gian dối hoặc bất chính khác;
 
 2. Khi rơi vào bất kỳ trường hợp nào quy định tại Điểm 1, từ Điểm 3 đến Điểm 7, Điểm 10 hoặc Điểm 11 Điều 6.
 
-Khi dự định thu hồi giấy phép kinh doanh dịch vụ hải quan theo quy định tại khoản trước, Bộ trưởng Bộ Tài chính phải lấy ý kiến của Ủy viên thẩm tra quy định tại Khoản 1 Điều 39.
+Khi dự định thu hồi giấy phép kinh doanh dịch vụ thông quan theo quy định tại khoản trước, Bộ trưởng Bộ Tài chính phải lấy ý kiến của Ủy viên thẩm tra quy định tại Khoản 1 Điều 39.
 
 (Kế thừa giấy phép)
 Điều 11-2.
 
-Khi phát sinh thừa kế đối với doanh nghiệp kinh doanh dịch vụ hải quan (cá nhân), người thừa kế của người đó (trường hợp có từ 2 người thừa kế trở lên, nếu đã chọn ra một người thừa kế sẽ kế thừa địa vị pháp lý căn cứ trên giấy phép kinh doanh dịch vụ hải quan theo sự đồng thuận của toàn bộ những người thừa kế, thì là người được chọn đó) được kế thừa địa vị pháp lý căn cứ trên giấy phép đó của người để lại di sản.
+Khi phát sinh thừa kế đối với doanh nghiệp kinh doanh dịch vụ thông quan (cá nhân), người thừa kế của người đó (trường hợp có từ 2 người thừa kế trở lên, nếu đã chọn ra một người thừa kế sẽ kế thừa địa vị pháp lý căn cứ trên giấy phép kinh doanh dịch vụ thông quan theo sự đồng thuận của toàn bộ những người thừa kế, thì là người được chọn đó) được kế thừa địa vị pháp lý căn cứ trên giấy phép đó của người để lại di sản.
 
-Người đã kế thừa địa vị pháp lý căn cứ trên giấy phép kinh doanh dịch vụ hải quan theo quy định tại khoản trước (tại khoản tiếp theo gọi là "người kế thừa"), trong thời hạn 60 ngày kể từ sau khi người để lại di sản qua đời, có thể nộp đơn xin Bộ trưởng Bộ Tài chính phê duyệt việc kế thừa đó theo quy định của Nghị định Chính phủ.
+Người đã kế thừa địa vị pháp lý căn cứ trên giấy phép kinh doanh dịch vụ thông quan theo quy định tại khoản trước (tại khoản tiếp theo gọi là "người kế thừa"), trong thời hạn 60 ngày kể từ sau khi người để lại di sản qua đời, có thể nộp đơn xin Bộ trưởng Bộ Tài chính phê duyệt việc kế thừa đó theo quy định của Nghị định Chính phủ.
 
-Trường hợp người kế thừa không đáp ứng bất kỳ điểm nào của Điều 5 hoặc thuộc bất kỳ điểm nào của Điều 6, Bộ trưởng Bộ Tài chính không phê duyệt đơn nêu tại khoản trước.
+Trường hợp người kế thừa không đáp ứng một trong các điểm của Điều 5 hoặc thuộc bất kỳ điểm nào của Điều 6, Bộ trưởng Bộ Tài chính không phê duyệt đơn nêu tại khoản trước.
 
-Trường hợp doanh nghiệp kinh doanh dịch vụ hải quan thực hiện sáp nhập, hợp nhất hoặc chia, tách (chỉ giới hạn ở trường hợp có chuyển giao hoạt động kinh doanh dịch vụ hải quan) hoặc trường hợp doanh nghiệp kinh doanh dịch vụ hải quan chuyển nhượng hoạt động kinh doanh dịch vụ hải quan, nếu đã được Bộ trưởng Bộ Tài chính phê duyệt trước theo quy định của Nghị định Chính phủ, thì pháp nhân tồn tại sau sáp nhập, pháp nhân được thành lập do hợp nhất, pháp nhân kế thừa hoạt động kinh doanh dịch vụ hải quan do chia, tách hoặc đối tượng nhận chuyển nhượng hoạt động kinh doanh dịch vụ hải quan (tại khoản tiếp theo gọi là "pháp nhân sau sáp nhập, v.v."), không phụ thuộc vào quy định tại Điểm 1 hoặc Điểm 3 Khoản 1 Điều 10, được kế thừa địa vị pháp lý căn cứ trên giấy phép kinh doanh dịch vụ hải quan của pháp nhân chấm dứt tồn tại do sáp nhập/hợp nhất, pháp nhân thực hiện chia/tách hoặc đối tượng đã chuyển nhượng hoạt động kinh doanh dịch vụ hải quan đó.
+Trường hợp doanh nghiệp kinh doanh dịch vụ thông quan thực hiện sáp nhập, hợp nhất hoặc chia, tách (chỉ giới hạn ở trường hợp có chuyển giao hoạt động kinh doanh dịch vụ thông quan) hoặc trường hợp doanh nghiệp kinh doanh dịch vụ thông quan chuyển nhượng hoạt động kinh doanh dịch vụ thông quan, nếu đã được Bộ trưởng Bộ Tài chính phê duyệt trước theo quy định của Nghị định Chính phủ, thì pháp nhân tồn tại sau sáp nhập, pháp nhân được thành lập do hợp nhất, pháp nhân kế thừa hoạt động kinh doanh dịch vụ thông quan do chia, tách hoặc đối tượng nhận chuyển nhượng hoạt động kinh doanh dịch vụ thông quan (tại khoản tiếp theo gọi là "pháp nhân sau sáp nhập, v.v."), không phụ thuộc vào quy định tại Điểm 1 hoặc Điểm 3 Khoản 1 Điều 10, được kế thừa địa vị pháp lý căn cứ trên giấy phép kinh doanh dịch vụ thông quan của pháp nhân chấm dứt tồn tại do sáp nhập/hợp nhất, pháp nhân thực hiện chia/tách hoặc đối tượng đã chuyển nhượng hoạt động kinh doanh dịch vụ thông quan đó.
 
-Trường hợp pháp nhân sau sáp nhập, v.v. không đáp ứng bất kỳ điểm nào của Điều 5 hoặc thuộc bất kỳ điểm nào của Điều 6, Bộ trưởng Bộ Tài chính không phê duyệt theo khoản trước.
+Trường hợp pháp nhân sau sáp nhập, v.v. không đáp ứng một trong các điểm của Điều 5 hoặc thuộc bất kỳ điểm nào của Điều 6, Bộ trưởng Bộ Tài chính không phê duyệt theo khoản trước.
 
-Khi thực hiện phê duyệt theo quy định tại Khoản 2 hoặc Khoản 4, đối với giấy phép kinh doanh dịch vụ hải quan liên quan đến việc kế thừa dự kiến phê duyệt đó, Bộ trưởng Bộ Tài chính có thể hủy bỏ, thay đổi các điều kiện đã đính kèm căn cứ theo quy định tại Khoản 2 Điều 3 (bao gồm cả trường hợp áp dụng tương tự tại Khoản 2 Điều 8) (bao gồm cả điều kiện đã được thay đổi hoặc đính kèm mới căn cứ theo quy định của khoản này), hoặc đính kèm điều kiện mới. Trong trường hợp này, quy định tại Khoản 3 Điều 3 được áp dụng tương tự.
+Khi thực hiện phê duyệt theo quy định tại Khoản 2 hoặc Khoản 4, đối với giấy phép kinh doanh dịch vụ thông quan liên quan đến việc kế thừa dự kiến phê duyệt đó, Bộ trưởng Bộ Tài chính có thể hủy bỏ, thay đổi các điều kiện đã đính kèm căn cứ theo quy định tại Khoản 2 Điều 3 (bao gồm cả trường hợp áp dụng tương tự tại Khoản 2 Điều 8) (bao gồm cả điều kiện đã được thay đổi hoặc đính kèm mới căn cứ theo quy định của khoản này), hoặc đính kèm điều kiện mới. Trong trường hợp này, quy định tại Khoản 3 Điều 3 được áp dụng tương tự.
 
 Khi đã phê duyệt theo Khoản 2 hoặc Khoản 4, Bộ trưởng Bộ Tài chính phải lập tức thông báo công khai về việc đó.
 
 (Thông báo thay đổi, v.v.)
-Điều 12. Trường hợp doanh nghiệp kinh doanh dịch vụ hải quan rơi vào bất kỳ điểm nào sau đây thì đối tượng đó (đối với trường hợp nêu tại Điểm 3 là người do Nghị định Chính phủ quy định) phải thông báo không chậm trễ về việc đó cho Bộ trưởng Bộ Tài chính:
+Điều 12. Trường hợp doanh nghiệp kinh doanh dịch vụ thông quan rơi vào bất kỳ điểm nào sau đây thì đối tượng đó (đối với trường hợp nêu tại Điểm 3 là người do Nghị định Chính phủ quy định) phải thông báo không chậm trễ về việc đó cho Bộ trưởng Bộ Tài chính:
 
 Khi có sự thay đổi về các nội dung nêu tại Điểm 1 đến Điểm 3 hoặc Điểm 5 Khoản 1 Điều 4;
 
 Khi rơi vào bất kỳ trường hợp nào nêu tại Điểm 1, từ Điểm 3 đến Điểm 7, Điểm 10 hoặc Điểm 11 Điều 6;
 
-Khi giấy phép kinh doanh dịch vụ hải quan chấm dứt hiệu lực theo quy định tại Khoản 1 Điều 10.
+Khi giấy phép kinh doanh dịch vụ thông quan chấm dứt hiệu lực theo quy định tại Khoản 1 Điều 10.
 
 Mục 2: Nghiệp vụ
-(Bố trí chuyên viên hải quan)
-Điều 13. Để thực hiện đúng đắn nghiệp vụ hải quan, doanh nghiệp kinh doanh dịch vụ hải quan phải bố trí chuyên viên hải quan tại từng văn phòng kinh doanh thực hiện nghiệp vụ hải quan của mình theo quy định của Nghị định Chính phủ. Tuy nhiên, quy định này không áp dụng trong trường hợp hàng hóa thuộc nghiệp vụ hải quan xử lý tại văn phòng kinh doanh đó chỉ giới hạn ở một số chủng loại hàng hóa nhất định theo quy định tại Khoản 2 Điều 3 (bao gồm cả trường hợp áp dụng tương tự tại Khoản 2 Điều 8).
+(Bố trí chuyên viên thông quan)
+Điều 13. Để thực hiện đúng đắn nghiệp vụ thông quan, doanh nghiệp kinh doanh dịch vụ thông quan phải bố trí chuyên viên thông quan tại từng văn phòng kinh doanh thực hiện nghiệp vụ thông quan của mình theo quy định của Nghị định Chính phủ. Tuy nhiên, quy định này không áp dụng trong trường hợp hàng hóa thuộc nghiệp vụ thông quan xử lý tại văn phòng kinh doanh đó chỉ giới hạn ở một số chủng loại hàng hóa nhất định theo quy định tại Khoản 2 Điều 3 (bao gồm cả trường hợp áp dụng tương tự tại Khoản 2 Điều 8).
 
-(Thẩm định, v.v. của chuyên viên hải quan)
-Điều 14. Đối với các chứng từ hải quan do Nghị định Chính phủ quy định trong số các chứng từ hải quan nộp cho cơ quan hải quan theo sự ủy thác của người khác (chỉ giới hạn ở các chứng từ liên quan đến nghiệp vụ hải quan tại văn phòng kinh doanh có chuyên viên hải quan đang làm công tác nghiệp vụ hải quan), doanh nghiệp kinh doanh dịch vụ hải quan phải để chuyên viên hải quan thẩm định nội dung và ký tên (記名) vào chứng từ đó.
+(Thẩm định, v.v. của chuyên viên thông quan)
+Điều 14. Đối với các chứng từ thông quan do Nghị định Chính phủ quy định trong số các chứng từ thông quan nộp cho cơ quan hải quan theo sự ủy thác của người khác (chỉ giới hạn ở các chứng từ liên quan đến nghiệp vụ thông quan tại văn phòng kinh doanh có chuyên viên thông quan đang làm công tác nghiệp vụ thông quan), doanh nghiệp kinh doanh dịch vụ thông quan phải để chuyên viên thông quan thẩm định nội dung và ghi tên (記名) vào chứng từ đó.
 
-(Lấy ý kiến liên quan đến việc ấn định điều chỉnh thuế)
-Điều 15. Đối với tờ khai nộp thuế mà doanh nghiệp kinh doanh dịch vụ hải quan đã nộp cho cơ quan hải quan theo sự ủy thác của người khác, trong trường hợp cần thực hiện ấn định điều chỉnh thuế (更正) theo quy định tại Khoản 1 hoặc Khoản 3 Điều 7-16 Luật Hải quan, nếu việc ấn định điều chỉnh đó làm tăng số thuế hải quan phải nộp do sự khác biệt về mã số phân loại áp dụng theo Biểu thuế hải quan hoặc trị giá tính thuế của hàng hóa theo tờ khai đó, hay sự khác biệt khác về cách giải thích trong việc áp dụng văn bản pháp luật về hải quan, thì Cục trưởng Hải quan phải trao cho doanh nghiệp kinh doanh dịch vụ hải quan đó cơ hội trình bày ý kiến về sự khác biệt nói trên. Tuy nhiên, quy định này không áp dụng trong trường hợp việc tăng số thuế hải quan đó xuất phát từ lỗi tính toán, lỗi sao chép hoặc lỗi rõ ràng về mặt khách quan tương tự khác.
+(Lấy ý kiến liên quan đến việc điều chỉnh thuế)
+Điều 15. Đối với tờ khai nộp thuế mà doanh nghiệp kinh doanh dịch vụ thông quan đã nộp cho cơ quan hải quan theo sự ủy thác của người khác, trong trường hợp cần thực hiện điều chỉnh thuế (更正) theo quy định tại Khoản 1 hoặc Khoản 3 Điều 7-16 Luật Hải quan, nếu việc điều chỉnh đó làm tăng số thuế hải quan phải nộp do sự khác biệt về mã số phân loại áp dụng theo Biểu thuế hải quan hoặc trị giá tính thuế của hàng hóa theo tờ khai đó, hay sự khác biệt khác về cách giải thích trong việc áp dụng văn bản pháp luật về hải quan, thì Cục trưởng Hải quan phải trao cho doanh nghiệp kinh doanh dịch vụ thông quan đó cơ hội trình bày ý kiến về sự khác biệt nói trên. Tuy nhiên, quy định này không áp dụng trong trường hợp việc tăng số thuế hải quan đó xuất phát từ lỗi tính toán, lỗi sao chép hoặc lỗi rõ ràng về mặt khách quan tương tự khác.
 
 (Thông báo kiểm tra)
-Điều 16. Liên quan đến thủ tục thông quan do doanh nghiệp kinh doanh dịch vụ hải quan thực hiện, khi Cục trưởng Hải quan giao cho công chức hải quan tiến hành kiểm tra theo Điều 67 Luật Hải quan hoặc hoạt động kiểm tra tương tự khác căn cứ theo quy định của pháp luật về hải quan do Nghị định Chính phủ quy định, Cục trưởng Hải quan phải thông báo việc đó cho doanh nghiệp kinh doanh dịch vụ hải quan đó nhằm yêu cầu doanh nghiệp kinh doanh dịch vụ hải quan hoặc nhân viên của doanh nghiệp đó có mặt chứng kiến.
+Điều 16. Liên quan đến thủ tục thông quan do doanh nghiệp kinh doanh dịch vụ thông quan thực hiện, khi Cục trưởng Hải quan giao cho công chức hải quan tiến hành kiểm tra theo Điều 67 Luật Hải quan hoặc hoạt động kiểm tra tương tự khác căn cứ theo quy định của pháp luật về hải quan do Nghị định Chính phủ quy định, Cục trưởng Hải quan phải thông báo việc đó cho doanh nghiệp kinh doanh dịch vụ thông quan đó nhằm yêu cầu doanh nghiệp kinh doanh dịch vụ thông quan hoặc nhân viên của doanh nghiệp đó có mặt chứng kiến.
 
 (Cấm cho mượn danh nghĩa)
-Điều 17. Doanh nghiệp kinh doanh dịch vụ hải quan không được để người khác sử dụng danh nghĩa của mình để kinh doanh dịch vụ hải quan.
+Điều 17. Doanh nghiệp kinh doanh dịch vụ thông quan không được để người khác sử dụng danh nghĩa của mình để kinh doanh dịch vụ thông quan.
 
 (Niêm yết mức phí)
-Điều 18. Doanh nghiệp kinh doanh dịch vụ hải quan phải niêm yết mức phí của nghiệp vụ hải quan (bao gồm cả nghiệp vụ liên quan quy định tại Điều 7) tại văn phòng kinh doanh ở vị trí dễ nhìn thấy đối với khách hàng ủy thác.
+Điều 18. Doanh nghiệp kinh doanh dịch vụ thông quan phải niêm yết mức phí của nghiệp vụ thông quan (bao gồm cả nghiệp vụ liên quan quy định tại Điều 7) tại văn phòng kinh doanh ở vị trí dễ nhìn thấy đối với khách hàng ủy thác.
 
 (Nghĩa vụ giữ bí mật)
-Điều 19. Doanh nghiệp kinh doanh dịch vụ hải quan (trường hợp là pháp nhân thì là thành viên ban điều hành của pháp nhân đó), chuyên viên hải quan và các nhân viên khác làm công tác nghiệp vụ hải quan, nếu không có lý do chính đáng, không được tiết lộ cho người khác hoặc sử dụng trái phép bí mật biết được trong quá trình thực hiện nghiệp vụ hải quan. Quy định này vẫn áp dụng tương tự ngay cả sau khi những người này không còn giữ tư cách đó nữa.
+Điều 19. Doanh nghiệp kinh doanh dịch vụ thông quan (trường hợp là pháp nhân thì là thành viên ban điều hành của pháp nhân đó), chuyên viên thông quan và các nhân viên khác làm công tác nghiệp vụ thông quan, nếu không có lý do chính đáng, không được tiết lộ cho người khác hoặc sử dụng trái phép bí mật biết được trong quá trình thực hiện nghiệp vụ thông quan. Quy định này vẫn áp dụng tương tự ngay cả sau khi những người này không còn giữ tư cách đó nữa.
 
 (Cấm hành vi làm mất uy tín)
-Điều 20. Doanh nghiệp kinh doanh dịch vụ hải quan (trường hợp là pháp nhân thì là thành viên ban điều hành của pháp nhân đó) và chuyên viên hải quan không được thực hiện hành vi gây tổn hại đến uy tín hoặc phẩm giá của doanh nghiệp kinh doanh dịch vụ hải quan hoặc chuyên viên hải quan.
+Điều 20. Doanh nghiệp kinh doanh dịch vụ thông quan (trường hợp là pháp nhân thì là thành viên ban điều hành của pháp nhân đó) và chuyên viên thông quan không được thực hiện hành vi gây tổn hại đến uy tín hoặc phẩm giá của doanh nghiệp kinh doanh dịch vụ thông quan hoặc chuyên viên thông quan.
 
-(Hiệu lực pháp lý của việc ký tên, v.v.)
-Điều 21. Việc có hay không chữ ký tên của chuyên viên hải quan theo quy định tại Điều 14 hoặc biện pháp của Cục trưởng Hải quan theo quy định tại Điều 15 hoặc Điều 16 không được hiểu là làm ảnh hưởng đến hiệu lực pháp lý của chứng từ hải quan quy định tại các điều này hoặc hiệu lực của quyết định hành chính liên quan đến việc ấn định điều chỉnh thuế hay kiểm tra.
+(Hiệu lực pháp lý của việc ghi tên, v.v.)
+Điều 21. Việc có hay không phần ghi tên của chuyên viên thông quan theo quy định tại Điều 14 hoặc biện pháp của Cục trưởng Hải quan theo quy định tại Điều 15 hoặc Điều 16 không được hiểu là làm ảnh hưởng đến hiệu lực pháp lý của chứng từ thông quan quy định tại các điều này hoặc hiệu lực của quyết định hành chính liên quan đến việc điều chỉnh thuế hay kiểm tra.
 
 (Ghi sổ, thông báo, báo cáo, v.v.)
 Điều 22.
 
-Theo quy định của Nghị định Chính phủ, doanh nghiệp kinh doanh dịch vụ hải quan phải lập sổ sách về nghiệp vụ hải quan (bao gồm cả nghiệp vụ liên quan quy định tại Điều 7; sau đây trong khoản này và Khoản 3 hiểu tương tự), ghi chép các nội dung liên quan đến doanh thu từ hoạt động đó, đồng thời phải lưu trữ các chứng từ liên quan đến nghiệp vụ hải quan do mình xử lý trong một thời hạn nhất định.
+Theo quy định của Nghị định Chính phủ, doanh nghiệp kinh doanh dịch vụ thông quan phải lập sổ sách về nghiệp vụ thông quan (bao gồm cả nghiệp vụ liên quan quy định tại Điều 7; sau đây trong khoản này và Khoản 3 hiểu tương tự), ghi chép các nội dung liên quan đến doanh thu từ hoạt động đó, đồng thời phải lưu trữ các chứng từ liên quan đến nghiệp vụ thông quan do mình xử lý trong một thời hạn nhất định.
 
-Theo quy định của Nghị định Chính phủ, doanh nghiệp kinh doanh dịch vụ hải quan phải thông báo cho Bộ trưởng Bộ Tài chính họ tên và sự biến động nhân sự đối với chuyên viên hải quan và các nhân viên khác làm công tác nghiệp vụ hải quan (trường hợp doanh nghiệp kinh doanh dịch vụ hải quan đó là pháp nhân thì bao gồm thành viên ban điều hành phụ trách nghiệp vụ hải quan, chuyên viên hải quan và các nhân viên khác làm công tác nghiệp vụ hải quan).
+Theo quy định của Nghị định Chính phủ, doanh nghiệp kinh doanh dịch vụ thông quan phải thông báo cho Bộ trưởng Bộ Tài chính họ tên và sự biến động nhân sự đối với chuyên viên thông quan và các nhân viên khác làm công tác nghiệp vụ thông quan (trường hợp doanh nghiệp kinh doanh dịch vụ thông quan đó là pháp nhân thì bao gồm thành viên ban điều hành phụ trách nghiệp vụ thông quan, chuyên viên thông quan và các nhân viên khác làm công tác nghiệp vụ thông quan).
 
-Theo quy định của Nghị định Chính phủ, mỗi năm một lần, doanh nghiệp kinh doanh dịch vụ hải quan phải nộp cho Bộ trưởng Bộ Tài chính báo cáo ghi rõ số lượng vụ việc nghiệp vụ hải quan đã xử lý, mức phí đã nhận đối với các vụ việc đó và các nội dung khác liên quan đến nghiệp vụ hải quan.
+Theo quy định của Nghị định Chính phủ, mỗi năm một lần, doanh nghiệp kinh doanh dịch vụ thông quan phải nộp cho Bộ trưởng Bộ Tài chính báo cáo ghi rõ số lượng vụ việc nghiệp vụ thông quan đã xử lý, mức phí đã nhận đối với các vụ việc đó và các nội dung khác liên quan đến nghiệp vụ thông quan.
 
-CHƯƠNG 3: CHUYÊN VIÊN HẢI QUAN
-Mục 1: Kỳ thi Chuyên viên hải quan
-(Kỳ thi Chuyên viên hải quan)
+CHƯƠNG 3: CHUYÊN VIÊN thông quan
+Mục 1: Kỳ thi Chuyên viên thông quan
+(Kỳ thi Chuyên viên thông quan)
 Điều 23.
 
-Người muốn trở thành chuyên viên hải quan phải thi đỗ Kỳ thi Chuyên viên hải quan.
+Người muốn trở thành chuyên viên thông quan phải thi đỗ Kỳ thi Chuyên viên thông quan.
 
-Kỳ thi Chuyên viên hải quan được tổ chức đối với các môn thi sau đây nhằm đánh giá xem thí sinh có đủ kiến thức và năng lực cần thiết để trở thành chuyên viên hải quan hay không:
+Kỳ thi Chuyên viên thông quan được tổ chức đối với các môn thi sau đây nhằm đánh giá xem thí sinh có đủ kiến thức và năng lực cần thiết để trở thành chuyên viên thông quan hay không:
 
 1. Luật Hải quan, Luật Thuế suất Hải quan, các luật khác về hải quan và Luật Ngoại hối và Ngoại thương (chỉ giới hạn ở phần liên quan đến Chương 6 của Luật đó);
 
-2. Phương pháp lập chứng từ hải quan và thực hành thủ tục thông quan khác;
+2. Phương pháp lập chứng từ thông quan và thực hành thủ tục thông quan khác;
 
-3. Luật Kinh doanh dịch vụ hải quan.
+3. Luật Kinh doanh dịch vụ thông quan.
 
 (Miễn một phần môn thi)
-Điều 24. Đối với người thuộc một trong các điểm sau đây, căn cứ theo đơn đề nghị của người đó, sẽ được miễn thi các môn thi nêu tương ứng tại từng điểm đó trong Kỳ thi Chuyên viên hải quan:
+Điều 24. Đối với người thuộc một trong các điểm sau đây, căn cứ theo đơn đề nghị của người đó, sẽ được miễn thi các môn thi nêu tương ứng tại từng điểm đó trong Kỳ thi Chuyên viên thông quan:
 
-Người có tổng thời gian cộng dồn từ 15 năm trở lên làm công tác nghiệp vụ hải quan tại doanh nghiệp kinh doanh dịch vụ hải quan hoặc làm công việc hành chính liên quan đến thuế hải quan và thông quan khác tại cơ quan nhà nước theo quy định của Nghị định Chính phủ: Các môn thi nêu tại Điểm 1 và Điểm 2 Khoản 2 Điều trước;
+Người có tổng thời gian cộng dồn từ 15 năm trở lên làm công tác nghiệp vụ thông quan tại doanh nghiệp kinh doanh dịch vụ thông quan hoặc làm công việc hành chính liên quan đến thuế hải quan và thông quan khác tại cơ quan nhà nước theo quy định của Nghị định Chính phủ: Các môn thi nêu tại Điểm 1 và Điểm 2 Khoản 2 Điều trước;
 
-Người có tổng thời gian cộng dồn từ 5 năm trở lên làm công tác nghiệp vụ hải quan tại doanh nghiệp kinh doanh dịch vụ hải quan hoặc làm công việc thông quan tại cơ quan nhà nước theo quy định của Nghị định Chính phủ: Môn thi nêu tại Điểm 2 Khoản 2 Điều trước.
+Người có tổng thời gian cộng dồn từ 5 năm trở lên làm công tác nghiệp vụ thông quan tại doanh nghiệp kinh doanh dịch vụ thông quan hoặc làm công việc thông quan tại cơ quan nhà nước theo quy định của Nghị định Chính phủ: Môn thi nêu tại Điểm 2 Khoản 2 Điều trước.
 
-(Tư cách trở thành chuyên viên hải quan)
-Điều 25. Người đã thi đỗ Kỳ thi Chuyên viên hải quan có tư cách trở thành chuyên viên hải quan trong phạm vi quản hạt của bất kỳ Cục Hải quan nào.
+(Tư cách trở thành chuyên viên thông quan)
+Điều 25. Người đã thi đỗ Kỳ thi Chuyên viên thông quan có tư cách trở thành chuyên viên thông quan trong phạm vi quản hạt của bất kỳ Cục Hải quan nào.
 
 (Lệ phí dự thi)
 Điều 26.
 
-Người muốn dự thi Kỳ thi Chuyên viên hải quan phải nộp lệ phí dự thi theo mức do Nghị định Chính phủ quy định trên cơ sở cân nhắc chi phí thực tế.
+Người muốn dự thi Kỳ thi Chuyên viên thông quan phải nộp lệ phí dự thi theo mức do Nghị định Chính phủ quy định trên cơ sở cân nhắc chi phí thực tế.
 
-Lệ phí dự thi đã nộp theo quy định tại khoản trước sẽ không được hoàn trả ngay cả trong trường hợp không tham dự Kỳ thi Chuyên viên hải quan.
+Lệ phí dự thi đã nộp theo quy định tại khoản trước sẽ không được hoàn trả ngay cả trong trường hợp không tham dự Kỳ thi Chuyên viên thông quan.
 
 (Tổ chức thực hiện kỳ thi, v.v.)
-Điều 27. Kỳ thi Chuyên viên hải quan được các Cục trưởng Hải quan tổ chức mỗi năm ít nhất một lần căn cứ theo đề thi do Bộ trưởng Bộ Tài chính quyết định. Tuy nhiên, việc chấm thi do Ủy viên hội đồng thi quy định tại Khoản 1 Điều tiếp theo thực hiện.
+Điều 27. Kỳ thi Chuyên viên thông quan được các Cục trưởng Hải quan tổ chức mỗi năm ít nhất một lần căn cứ theo đề thi do Bộ trưởng Bộ Tài chính quyết định. Tuy nhiên, việc chấm thi do Ủy viên hội đồng thi quy định tại Khoản 1 Điều tiếp theo thực hiện.
 
 (Ủy viên hội đồng thi)
 Điều 28.
 
-Bộ trưởng Bộ Tài chính ủy nhiệm không quá 15 Ủy viên hội đồng thi để thực hiện việc ra đề thi và chấm thi cho mỗi kỳ thi Chuyên viên hải quan.
+Bộ trưởng Bộ Tài chính ủy nhiệm không quá 15 Ủy viên hội đồng thi để thực hiện việc ra đề thi và chấm thi cho mỗi kỳ thi Chuyên viên thông quan.
 
-Ủy viên hội đồng thi được ủy nhiệm từ những người có học thức và kinh nghiệm chuyên môn về nghiệp vụ hải quan.
+Ủy viên hội đồng thi được ủy nhiệm từ những người có học thức và kinh nghiệm chuyên môn về nghiệp vụ thông quan.
 
 (Hủy kết quả đỗ, v.v.)
 Điều 29.
 
-Đối với người đã dự thi hoặc tìm cách dự thi Kỳ thi Chuyên viên hải quan, hoặc đã được miễn hay tìm cách được miễn môn thi bằng thủ đoạn bất chính, Cục trưởng Hải quan có thể hủy quyết định công nhận đỗ hoặc cấm người đó dự thi kỳ thi đó.
+Đối với người đã dự thi hoặc tìm cách dự thi Kỳ thi Chuyên viên thông quan, hoặc đã được miễn hay tìm cách được miễn môn thi bằng thủ đoạn bất chính, Cục trưởng Hải quan có thể hủy quyết định công nhận đỗ hoặc cấm người đó dự thi kỳ thi đó.
 
-Đối với người bị xử lý theo quy định tại khoản trước, tùy theo tình tiết vi phạm, Cục trưởng Hải quan có thể ấn định thời hạn không quá 2 năm không cho phép người đó dự thi Kỳ thi Chuyên viên hải quan.
+Đối với người bị xử lý theo quy định tại khoản trước, tùy theo tình tiết vi phạm, Cục trưởng Hải quan có thể ấn định thời hạn không quá 2 năm không cho phép người đó dự thi Kỳ thi Chuyên viên thông quan.
 
 (Ủy quyền quy định tại Thông tư)
-Điều 30. Ngoài những nội dung quy định tại Mục này, thủ tục đăng ký dự thi Kỳ thi Chuyên viên hải quan và các nội dung cần thiết khác liên quan đến Kỳ thi Chuyên viên hải quan do Thông tư của Bộ Tài chính quy định.
+Điều 30. Ngoài những nội dung quy định tại Mục này, thủ tục đăng ký dự thi Kỳ thi Chuyên viên thông quan và các nội dung cần thiết khác liên quan đến Kỳ thi Chuyên viên thông quan do Thông tư của Bộ Tài chính quy định.
 
-Mục 2: Tư cách hành nghề Chuyên viên hải quan
+Mục 2: Tư cách hành nghề Chuyên viên thông quan
 (Xác nhận)
 Điều 31.
 
-Khi doanh nghiệp kinh doanh dịch vụ hải quan muốn bố trí người đã thi đỗ Kỳ thi Chuyên viên hải quan làm công tác nghiệp vụ hải quan của mình dưới danh xưng chuyên viên hải quan, doanh nghiệp đó phải thông báo họ tên của người đó, tên văn phòng kinh doanh dự kiến bố trí làm nghiệp vụ hải quan và các nội dung khác do Nghị định Chính phủ quy định cho Bộ trưởng Bộ Tài chính, và phải nhận được sự xác nhận rằng người đó không thuộc quy định tại khoản tiếp theo.
+Khi doanh nghiệp kinh doanh dịch vụ thông quan muốn bố trí người đã thi đỗ Kỳ thi Chuyên viên thông quan làm công tác nghiệp vụ thông quan của mình dưới danh xưng chuyên viên thông quan, doanh nghiệp đó phải thông báo họ tên của người đó, tên văn phòng kinh doanh dự kiến bố trí làm nghiệp vụ thông quan và các nội dung khác do Nghị định Chính phủ quy định cho Bộ trưởng Bộ Tài chính, và phải nhận được sự xác nhận rằng người đó không thuộc quy định tại khoản tiếp theo.
 
-Người thuộc bất kỳ điểm nào sau đây không thể trở thành chuyên viên hải quan:
+Người thuộc bất kỳ điểm nào sau đây không thể trở thành chuyên viên thông quan:
 
 1. Người thuộc bất kỳ trường hợp nào từ Điểm 1 đến Điểm 9 Điều 6;
 
@@ -303,60 +303,60 @@ Người thuộc bất kỳ điểm nào sau đây không thể trở thành chu
 
 3. Người thuộc các trường hợp dưới đây mà thời hạn đình chỉ tương ứng chưa kết thúc:
 
-a (イ). Người bị xử lý đình chỉ nghiệp vụ hải quan theo quy định tại Khoản 1 Điều 34 (bao gồm cả người đã thực hiện hành vi vi phạm là nguyên nhân dẫn đến quyết định xử lý đó);
+a (イ). Người bị xử lý đình chỉ nghiệp vụ thông quan theo quy định tại Khoản 1 Điều 34 (bao gồm cả người đã thực hiện hành vi vi phạm là nguyên nhân dẫn đến quyết định xử lý đó);
 
-b (ロ). Người bị đình chỉ làm công tác nghiệp vụ hải quan theo quy định tại Khoản 1 Điều 35.
+b (ロ). Người bị đình chỉ làm công tác nghiệp vụ thông quan theo quy định tại Khoản 1 Điều 35.
 
-(Mất tư cách chuyên viên hải quan)
-Điều 32. Chuyên viên hải quan sẽ không còn là chuyên viên hải quan khi thuộc bất kỳ điểm nào sau đây:
+(Mất tư cách chuyên viên thông quan)
+Điều 32. Chuyên viên thông quan sẽ không còn là chuyên viên thông quan khi thuộc bất kỳ điểm nào sau đây:
 
-Khi không còn làm công tác nghiệp vụ hải quan tại doanh nghiệp kinh doanh dịch vụ hải quan đã nhận xác nhận theo Khoản 1 Điều trước;
+Khi không còn làm công tác nghiệp vụ thông quan tại doanh nghiệp kinh doanh dịch vụ thông quan đã nhận xác nhận theo Khoản 1 Điều trước;
 
 Khi rơi vào bất kỳ trường hợp nào từ Điểm 1 đến Điểm 9 Điều 6;
 
-Khi quyết định công nhận đỗ Kỳ thi Chuyên viên hải quan bị hủy theo quy định tại Khoản 1 Điều 29;
+Khi quyết định công nhận đỗ Kỳ thi Chuyên viên thông quan bị hủy theo quy định tại Khoản 1 Điều 29;
 
 Khi phát hiện đã nhận được sự xác nhận theo Khoản 1 Điều trước bằng thủ đoạn gian dối hoặc bất chính khác.
 
 (Cấm cho mượn danh nghĩa)
-Điều 33. Chuyên viên hải quan (bao gồm cả người thuộc quy định tại Điểm 1 Điều trước mà chưa có thông báo biến động nhân sự theo quy định tại Khoản 2 Điều 22) không được để người khác sử dụng danh nghĩa của mình cho nghiệp vụ hải quan.
+Điều 33. Chuyên viên thông quan (bao gồm cả người thuộc quy định tại Điểm 1 Điều trước mà chưa có thông báo biến động nhân sự theo quy định tại Khoản 2 Điều 22) không được để người khác sử dụng danh nghĩa của mình cho nghiệp vụ thông quan.
 
-CHƯƠNG 4: TRÁCH NHIỆM CỦA DOANH NGHIỆP KINH DOANH DỊCH VỤ HẢI QUAN, V.V.
+CHƯƠNG 4: TRÁCH NHIỆM CỦA DOANH NGHIỆP KINH DOANH DỊCH VỤ thông quan, V.V.
 (Lệnh cải thiện nghiệp vụ)
-Điều 33-2. Khi xét thấy cần thiết nhằm đảm bảo việc thực hiện đúng đắn hoạt động kinh doanh dịch vụ hải quan, trong giới hạn cần thiết đó, Bộ trưởng Bộ Tài chính có thể ra lệnh cho doanh nghiệp kinh doanh dịch vụ hải quan phải áp dụng các biện pháp cần thiết để cải thiện việc vận hành nghiệp vụ của mình.
+Điều 33-2. Khi xét thấy cần thiết nhằm đảm bảo việc thực hiện đúng đắn hoạt động kinh doanh dịch vụ thông quan, trong giới hạn cần thiết đó, Bộ trưởng Bộ Tài chính có thể ra lệnh cho doanh nghiệp kinh doanh dịch vụ thông quan phải áp dụng các biện pháp cần thiết để cải thiện việc vận hành nghiệp vụ của mình.
 
-(Quyết định xử lý giám sát đối với doanh nghiệp kinh doanh dịch vụ hải quan)
+(Quyết định xử lý giám sát đối với doanh nghiệp kinh doanh dịch vụ thông quan)
 Điều 34.
 
-Khi doanh nghiệp kinh doanh dịch vụ hải quan thuộc bất kỳ điểm nào sau đây, Bộ trưởng Bộ Tài chính có thể ra lệnh cho doanh nghiệp kinh doanh dịch vụ hải quan đó đình chỉ toàn bộ hoặc một phần nghiệp vụ hải quan trong thời hạn ấn định không quá 1 năm, hoặc thu hồi giấy phép:
+Khi doanh nghiệp kinh doanh dịch vụ thông quan thuộc bất kỳ điểm nào sau đây, Bộ trưởng Bộ Tài chính có thể ra lệnh cho doanh nghiệp kinh doanh dịch vụ thông quan đó đình chỉ toàn bộ hoặc một phần nghiệp vụ thông quan trong thời hạn ấn định không quá 1 năm, hoặc thu hồi giấy phép:
 
-1. Khi doanh nghiệp kinh doanh dịch vụ hải quan vi phạm Luật này, văn bản dưới luật ban hành căn cứ theo Luật này, quyết định hành chính căn cứ trên các văn bản đó, hoặc điều kiện đính kèm giấy phép theo quy định tại Khoản 2 Điều 3 (bao gồm cả trường hợp áp dụng tương tự tại Khoản 2 Điều 8) (bao gồm cả điều kiện được thay đổi hoặc đính kèm mới theo quy định tại Khoản 6 Điều 11-2), hoặc quy định của Luật Hải quan và các văn bản pháp luật khác về hải quan;
+1. Khi doanh nghiệp kinh doanh dịch vụ thông quan vi phạm Luật này, văn bản dưới luật ban hành căn cứ theo Luật này, quyết định hành chính căn cứ trên các văn bản đó, hoặc điều kiện đính kèm giấy phép theo quy định tại Khoản 2 Điều 3 (bao gồm cả trường hợp áp dụng tương tự tại Khoản 2 Điều 8) (bao gồm cả điều kiện được thay đổi hoặc đính kèm mới theo quy định tại Khoản 6 Điều 11-2), hoặc quy định của Luật Hải quan và các văn bản pháp luật khác về hải quan;
 
-2. Trường hợp thành viên ban điều hành hoặc người khác làm công tác nghiệp vụ hải quan của doanh nghiệp kinh doanh dịch vụ hải quan có hành vi vi phạm quy định của Luật này, văn bản dưới luật ban hành căn cứ theo Luật này, Luật Hải quan và các văn bản pháp luật khác về hải quan, hoặc có hành vi gây tổn hại đến uy tín của doanh nghiệp kinh doanh dịch vụ hải quan, mà có lý do thuộc về trách nhiệm của doanh nghiệp kinh doanh dịch vụ hải quan đó.
+2. Trường hợp thành viên ban điều hành hoặc người khác làm công tác nghiệp vụ thông quan của doanh nghiệp kinh doanh dịch vụ thông quan có hành vi vi phạm quy định của Luật này, văn bản dưới luật ban hành căn cứ theo Luật này, Luật Hải quan và các văn bản pháp luật khác về hải quan, hoặc có hành vi gây tổn hại đến uy tín của doanh nghiệp kinh doanh dịch vụ thông quan, mà có lý do thuộc về trách nhiệm của doanh nghiệp kinh doanh dịch vụ thông quan đó.
 
 Khi đã ban hành quyết định xử lý theo quy định tại khoản trước, Bộ trưởng Bộ Tài chính phải thông báo công khai về việc đó không chậm trễ.
 
-(Quyết định xử lý kỷ luật đối với chuyên viên hải quan)
+(Quyết định xử lý kỷ luật đối với chuyên viên thông quan)
 Điều 35.
 
-Khi chuyên viên hải quan vi phạm quy định của Luật này hoặc Luật Hải quan và các văn bản pháp luật khác về hải quan, Bộ trưởng Bộ Tài chính có thể xử lý đối với chuyên viên hải quan đó bằng hình thức khiển trách (戒告), đình chỉ làm công tác nghiệp vụ hải quan trong thời hạn ấn định không quá 1 năm, hoặc cấm làm công tác nghiệp vụ hải quan trong thời hạn 2 năm.
+Khi chuyên viên thông quan vi phạm quy định của Luật này hoặc Luật Hải quan và các văn bản pháp luật khác về hải quan, Bộ trưởng Bộ Tài chính có thể xử lý đối với chuyên viên thông quan đó bằng hình thức khiển trách (戒告), đình chỉ làm công tác nghiệp vụ thông quan trong thời hạn ấn định không quá 1 năm, hoặc cấm làm công tác nghiệp vụ thông quan trong thời hạn 2 năm.
 
 Quy định tại Khoản 2 Điều trước được áp dụng tương tự đối với trường hợp đã ban hành quyết định xử lý theo quy định tại khoản trước.
 
 (Kiến nghị điều tra)
-Điều 36. Bất kỳ ai, khi nhận thấy ở doanh nghiệp kinh doanh dịch vụ hải quan hoặc chuyên viên hải quan có sự việc thuộc Khoản 1 Điều 34 hoặc Khoản 1 Điều trước, đều có thể trình báo sự việc đó với Bộ trưởng Bộ Tài chính và yêu cầu áp dụng biện pháp thích hợp.
+Điều 36. Bất kỳ ai, khi nhận thấy ở doanh nghiệp kinh doanh dịch vụ thông quan hoặc chuyên viên thông quan có sự việc thuộc Khoản 1 Điều 34 hoặc Khoản 1 Điều trước, đều có thể trình báo sự việc đó với Bộ trưởng Bộ Tài chính và yêu cầu áp dụng biện pháp thích hợp.
 
 (Thủ tục ban hành quyết định xử lý)
 Điều 37.
 
-Khi dự định ban hành quyết định xử lý theo quy định tại Khoản 1 Điều 34, Bộ trưởng Bộ Tài chính phải lấy ý kiến của Ủy viên thẩm tra nêu tại Khoản 1 Điều 39; khi dự định ban hành quyết định xử lý theo quy định tại Khoản 1 Điều 35, phải lấy ý kiến của doanh nghiệp kinh doanh dịch vụ hải quan nơi chuyên viên hải quan đó đang làm nghiệp vụ.
+Khi dự định ban hành quyết định xử lý theo quy định tại Khoản 1 Điều 34, Bộ trưởng Bộ Tài chính phải lấy ý kiến của Ủy viên thẩm tra nêu tại Khoản 1 Điều 39; khi dự định ban hành quyết định xử lý theo quy định tại Khoản 1 Điều 35, phải lấy ý kiến của doanh nghiệp kinh doanh dịch vụ thông quan nơi chuyên viên thông quan đó đang làm nghiệp vụ.
 
 Khi ban hành quyết định xử lý theo quy định tại Khoản 1 Điều 34 hoặc Khoản 1 Điều 35, Bộ trưởng Bộ Tài chính phải thông báo việc đó cho người chịu quyết định xử lý bằng văn bản có ghi kèm lý do.
 
 (Yêu cầu báo cáo, v.v.)
 Điều 38.
 
-Khi xét thấy cần thiết để đảm bảo thi hành đúng đắn Luật này, Bộ trưởng Bộ Tài chính có thể yêu cầu doanh nghiệp kinh doanh dịch vụ hải quan báo cáo, hoặc cử công chức của mình chất vấn doanh nghiệp kinh doanh dịch vụ hải quan, hoặc kiểm tra sổ sách chứng từ liên quan đến nghiệp vụ của doanh nghiệp đó (bao gồm cả bản ghi điện tử trong trường hợp bản ghi điện tử được tạo lập hoặc lưu trữ thay cho việc tạo lập hoặc lưu trữ văn bản giấy).
+Khi xét thấy cần thiết để đảm bảo thi hành đúng đắn Luật này, Bộ trưởng Bộ Tài chính có thể yêu cầu doanh nghiệp kinh doanh dịch vụ thông quan báo cáo, hoặc cử công chức của mình chất vấn doanh nghiệp kinh doanh dịch vụ thông quan, hoặc kiểm tra sổ sách chứng từ liên quan đến nghiệp vụ của doanh nghiệp đó (bao gồm cả bản ghi điện tử trong trường hợp bản ghi điện tử được tạo lập hoặc lưu trữ thay cho việc tạo lập hoặc lưu trữ văn bản giấy).
 
 Công chức thực hiện chất vấn hoặc kiểm tra theo quy định tại khoản trước phải mang theo giấy chứng nhận nhân thân và phải xuất trình khi người có liên quan yêu cầu.
 
@@ -368,14 +368,14 @@ CHƯƠNG 5: CÁC QUY ĐỊNH KHÁC
 
 Khi cần thiết để lấy ý kiến về quyết định xử lý theo quy định tại Khoản 1 Điều 11 hoặc Khoản 1 Điều 34, Bộ trưởng Bộ Tài chính ủy nhiệm không quá 3 Ủy viên thẩm tra.
 
-Ủy viên thẩm tra được ủy nhiệm từ những người có học thức và kinh nghiệm chuyên môn về nghiệp vụ hải quan.
+Ủy viên thẩm tra được ủy nhiệm từ những người có học thức và kinh nghiệm chuyên môn về nghiệp vụ thông quan.
 
 (Hạn chế sử dụng danh xưng)
 Điều 40.
 
-Tổ chức, cá nhân không phải là doanh nghiệp kinh doanh dịch vụ hải quan không được sử dụng danh xưng "doanh nghiệp kinh doanh dịch vụ hải quan" (通関業者).
+Tổ chức, cá nhân không phải là doanh nghiệp kinh doanh dịch vụ thông quan không được sử dụng danh xưng "doanh nghiệp kinh doanh dịch vụ thông quan" (通関業者).
 
-Người không phải là chuyên viên hải quan không được sử dụng danh xưng "chuyên viên hải quan" (通関士).
+Người không phải là chuyên viên thông quan không được sử dụng danh xưng "chuyên viên thông quan" (通関士).
 
 (Khiếu nại hành chính)
 Điều 40-2. Quy định tại Điều 91 Luật Hải quan được áp dụng tương tự đối với trường hợp có yêu cầu thẩm tra hành chính (審査請求) đối với quyết định xử lý của Bộ trưởng Bộ Tài chính hoặc Cục trưởng Hải quan theo quy định của Luật này.
@@ -390,11 +390,11 @@ Người thuộc bất kỳ điểm nào sau đây bị phạt tù giam không q
 
 1. Người đã nhận giấy phép theo Khoản 1 Điều 3 hoặc Khoản 1 Điều 8 bằng thủ đoạn gian dối hoặc bất chính khác;
 
-2. Người kinh doanh dịch vụ hải quan vi phạm quy định tại Khoản 1 Điều 3 và người vi phạm điều kiện đính kèm theo quy định tại Khoản 2 Điều đó (bao gồm cả trường hợp áp dụng tương tự tại Khoản 2 Điều 8) (bao gồm cả điều kiện đã được thay đổi hoặc đính kèm mới theo quy định tại Khoản 6 Điều 11-2; sau đây trong điểm này hiểu tương tự) khi kinh doanh dịch vụ hải quan đối với hàng hóa ngoài những chủng loại đã bị giới hạn theo điều kiện đó;
+2. Người kinh doanh dịch vụ thông quan vi phạm quy định tại Khoản 1 Điều 3 và người vi phạm điều kiện đính kèm theo quy định tại Khoản 2 Điều đó (bao gồm cả trường hợp áp dụng tương tự tại Khoản 2 Điều 8) (bao gồm cả điều kiện đã được thay đổi hoặc đính kèm mới theo quy định tại Khoản 6 Điều 11-2; sau đây trong điểm này hiểu tương tự) khi kinh doanh dịch vụ thông quan đối với hàng hóa ngoài những chủng loại đã bị giới hạn theo điều kiện đó;
 
-3. Người vi phạm quy định tại Điều 19, tiết lộ cho người khác hoặc sử dụng trái phép bí mật biết được liên quan đến nghiệp vụ hải quan;
+3. Người vi phạm quy định tại Điều 19, tiết lộ cho người khác hoặc sử dụng trái phép bí mật biết được liên quan đến nghiệp vụ thông quan;
 
-4. Người thực hiện nghiệp vụ hải quan vi phạm quyết định đình chỉ toàn bộ hoặc một phần nghiệp vụ hải quan theo quy định tại Khoản 1 Điều 34.
+4. Người thực hiện nghiệp vụ thông quan vi phạm quyết định đình chỉ toàn bộ hoặc một phần nghiệp vụ thông quan theo quy định tại Khoản 1 Điều 34.
 
 Đối với tội danh nêu tại Điểm 3 khoản trước, không thể khởi tố công tố nếu không có đơn yêu cầu khởi tố của người bị hại (告訴).
 
@@ -402,7 +402,7 @@ Người thuộc bất kỳ điểm nào sau đây bị phạt tù giam không q
 
 Người đã nhận được sự xác nhận theo Khoản 1 Điều 31 bằng thủ đoạn gian dối hoặc bất chính khác;
 
-Người làm công tác nghiệp vụ hải quan vi phạm quyết định đình chỉ hoặc cấm làm công tác nghiệp vụ hải quan theo quy định tại Khoản 1 Điều 35.
+Người làm công tác nghiệp vụ thông quan vi phạm quyết định đình chỉ hoặc cấm làm công tác nghiệp vụ thông quan theo quy định tại Khoản 1 Điều 35.
 
 Điều 43. Người thuộc bất kỳ điểm nào sau đây bị phạt tiền không quá 500.000 yên:
 
@@ -416,7 +416,7 @@ Người vi phạm quy định tại Điều 17 để người khác sử dụng
 
 Người vi phạm quy định tại Điều 33 để người khác sử dụng danh nghĩa của mình;
 
-Người vi phạm quy định tại Điều 40 sử dụng danh xưng doanh nghiệp kinh doanh dịch vụ hải quan hoặc chuyên viên hải quan.
+Người vi phạm quy định tại Điều 40 sử dụng danh xưng doanh nghiệp kinh doanh dịch vụ thông quan hoặc chuyên viên thông quan.
 
 Điều 45. Khi người đại diện của pháp nhân hoặc người đại diện, người làm công hoặc nhân viên khác của pháp nhân hay cá nhân thực hiện hành vi vi phạm quy định tại Khoản 1 Điều 41 (trừ Điểm 3), Điểm 1 Điều 42, Điều 43, hoặc Điểm 1 hay Điểm 3 Điều trước liên quan đến nghiệp vụ của pháp nhân hoặc cá nhân đó, thì ngoài việc trừng phạt người trực tiếp thực hiện hành vi, pháp nhân hoặc cá nhân đó cũng bị áp dụng hình phạt tiền quy định tại từng điều tương ứng.
 
@@ -427,7 +427,7 @@ Người vi phạm quy định tại Điều 40 sử dụng danh xưng doanh ngh
 
 9. Về việc áp dụng quy định tại Điểm 5 và Điểm 8 Điều 6, Điểm 2 Khoản 1 Điều 11, Điểm 2 Điều 12, Điểm 1 Khoản 2 Điều 31 cũng như Điểm 2 Điều 32, người bị kết án căn cứ theo Luật cũ được coi là người bị kết án căn cứ theo Luật này.
 
-10. Về việc áp dụng quy định tại Điều 24, thời gian làm công tác nghiệp vụ của Người xử lý hàng hóa hải quan căn cứ theo Luật cũ tương đương với nghiệp vụ hải quan do Nghị định Chính phủ quy định nêu tại điều đó được coi là thời gian làm công tác nghiệp vụ hải quan đó tại doanh nghiệp kinh doanh dịch vụ hải quan.
+10. Về việc áp dụng quy định tại Điều 24, thời gian làm công tác nghiệp vụ của Người xử lý hàng hóa hải quan căn cứ theo Luật cũ tương đương với nghiệp vụ thông quan do Nghị định Chính phủ quy định nêu tại điều đó được coi là thời gian làm công tác nghiệp vụ thông quan đó tại doanh nghiệp kinh doanh dịch vụ thông quan.
 
 12. Đối với quyết định xử lý của Cục trưởng Hải quan đối với hành vi vi phạm văn bản pháp luật liên quan đến nghiệp vụ của Người xử lý hàng hóa hải quan hoặc vi phạm lệnh của Cục trưởng Hải quan căn cứ theo quy định của Luật cũ được thực hiện trước khi Luật này có hiệu lực, vẫn áp dụng theo quy định trước đây.
 

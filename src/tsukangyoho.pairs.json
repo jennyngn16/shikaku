@@ -10,7 +10,7 @@
    [
     "",
     "この法律は、通関業を営む者についてその業務の規制、通関士の設置等必要な事項を定め、その業務の適正な運営を図ることにより、関税の申告納付その他貨物の通関に関する手続の適正かつ迅速な実施を確保することを目的とする。",
-    "Luật này quy định các nội dung cần thiết về quản lý nghiệp vụ, bố trí chuyên viên hải quan, v.v. đối với tổ chức, cá nhân kinh doanh dịch vụ hải quan, nhằm đảm bảo hoạt động nghiệp vụ đó được vận hành đúng đắn, qua đó bảo đảm việc thực hiện chính xác và nhanh chóng các thủ tục kê khai, nộp thuế hải quan và các thủ tục khác liên quan đến thông quan hàng hóa."
+    "Luật này quy định các nội dung cần thiết về quản lý nghiệp vụ, bố trí chuyên viên thông quan, v.v. đối với tổ chức, cá nhân kinh doanh dịch vụ thông quan, nhằm đảm bảo hoạt động nghiệp vụ đó được vận hành đúng đắn, qua đó bảo đảm việc thực hiện chính xác và nhanh chóng các thủ tục kê khai, nộp thuế hải quan và các thủ tục khác liên quan đến thông quan hàng hóa."
    ]
   ]
  },
@@ -30,7 +30,7 @@
    [
     "一",
     "「通関業務」とは、他人の依頼によつてする次に掲げる事務をいう。",
-    "\"Nghiệp vụ hải quan\" (通関業務) là các công việc dưới đây được thực hiện theo sự ủy thác của người khác:"
+    "\"Nghiệp vụ thông quan\" (通関業務) là các công việc dưới đây được thực hiện theo sự ủy thác của người khác:"
    ],
    [
     "イ",
@@ -45,7 +45,7 @@
    [
     "（一）",
     "輸出（関税法第七十五条に規定する積戻しを含む。）又は輸入の申告",
-    "Khai xuất khẩu (bao gồm cả tái xuất từ khu ngoại quan quy định tại Điều 75 Luật Hải quan) hoặc khai nhập khẩu;"
+    "Khai xuất khẩu (bao gồm cả tái xuất hàng nước ngoài quy định tại Điều 75 Luật Hải quan) hoặc khai nhập khẩu;"
    ],
    [
     "（二）",
@@ -80,22 +80,22 @@
    [
     "ロ",
     "関税法その他関税に関する法令又は行政不服審査法の規定に基づき税関官署又は財務大臣に対して提出する通関手続又はイの（２）の不服申立てに係る申告書、申請書、不服申立書その他これらに準ずる書類（その作成に代えて電磁的記録（電子的方式、磁気的方式その他の人の知覚によつては認識することができない方式で作られる記録であつて、電子計算機による情報処理の用に供されるものをいう。第三十八条第一項において同じ。）を作成する場合における当該電磁的記録を含む。以下「通関書類」という。）を作成すること。",
-    "Lập tờ khai, đơn xin phép, đơn khiếu nại hành chính và các chứng từ tương tự khác liên quan đến thủ tục thông quan hoặc khiếu nại hành chính nêu tại tiết (2) mục a để nộp cho cơ quan hải quan hoặc Bộ trưởng Bộ Tài chính căn cứ theo quy định của Luật Hải quan, các văn bản pháp luật khác về hải quan hoặc Luật Khiếu nại hành chính (bao gồm cả bản ghi điện tử [là bản ghi được tạo lập bằng phương thức điện tử, phương thức từ tính hoặc phương thức khác mà tri giác con người không thể trực tiếp nhận biết được, dùng cho việc xử lý thông tin bằng máy tính điện tử; tại Khoản 1 Điều 38 hiểu tương tự] trong trường hợp tạo lập bản ghi điện tử thay cho việc lập văn bản giấy; sau đây gọi là \"Chứng từ hải quan\")."
+    "Lập tờ khai, đơn xin phép, đơn khiếu nại hành chính và các chứng từ tương tự khác liên quan đến thủ tục thông quan hoặc khiếu nại hành chính nêu tại tiết (2) mục a để nộp cho cơ quan hải quan hoặc Bộ trưởng Bộ Tài chính căn cứ theo quy định của Luật Hải quan, các văn bản pháp luật khác về hải quan hoặc Luật Khiếu nại hành chính (bao gồm cả bản ghi điện tử [là bản ghi được tạo lập bằng phương thức điện tử, phương thức từ tính hoặc phương thức khác mà tri giác con người không thể trực tiếp nhận biết được, dùng cho việc xử lý thông tin bằng máy tính điện tử; tại Khoản 1 Điều 38 hiểu tương tự] trong trường hợp tạo lập bản ghi điện tử thay cho việc lập văn bản giấy; sau đây gọi là \"Chứng từ thông quan\")."
    ],
    [
     "二",
     "「通関業」とは、業として通関業務を行うことをいう。",
-    "\"Kinh doanh dịch vụ hải quan\" (通関業) là việc thực hiện nghiệp vụ hải quan như một ngành nghề kinh doanh."
+    "\"Kinh doanh dịch vụ thông quan\" (通関業) là việc thực hiện nghiệp vụ thông quan như một ngành nghề kinh doanh."
    ],
    [
     "三",
     "「通関業者」とは、次条第一項の許可を受けた者をいう。",
-    "\"Doanh nghiệp kinh doanh dịch vụ hải quan\" (通関業者 - bao gồm cả tổ chức và cá nhân được cấp phép) là đối tượng đã được cấp giấy phép quy định tại Khoản 1 Điều tiếp theo."
+    "\"Doanh nghiệp kinh doanh dịch vụ thông quan\" (通関業者 - bao gồm cả tổ chức và cá nhân được cấp phép) là đối tượng đã được cấp giấy phép quy định tại Khoản 1 Điều tiếp theo."
    ],
    [
     "四",
     "「通関士」とは、第三十一条第一項の確認を受けて通関業者の通関業務に従事する者をいう。",
-    "\"Chuyên viên hải quan\" (通関士) là người đã nhận được sự xác nhận theo quy định tại Khoản 1 Điều 31 và làm công tác nghiệp vụ hải quan cho doanh nghiệp kinh doanh dịch vụ hải quan."
+    "\"Chuyên viên thông quan\" (通関士) là người đã nhận được sự xác nhận theo quy định tại Khoản 1 Điều 31 và làm công tác nghiệp vụ thông quan cho doanh nghiệp kinh doanh dịch vụ thông quan."
    ]
   ]
  },
@@ -103,14 +103,14 @@
   "no": "第三条",
   "vno": "Điều 3",
   "cap": "通関業の許可",
-  "vcap": "Giấy phép kinh doanh dịch vụ hải quan",
+  "vcap": "Giấy phép kinh doanh dịch vụ thông quan",
   "ch": "第二章　通関業",
   "sec": "第一節　許可",
   "p": [
    [
     "",
     "通関業を営もうとする者は、財務大臣の許可を受けなければならない。",
-    "Tổ chức, cá nhân muốn kinh doanh dịch vụ hải quan phải được Bộ trưởng Bộ Tài chính cấp phép."
+    "Tổ chức, cá nhân muốn kinh doanh dịch vụ thông quan phải được Bộ trưởng Bộ Tài chính cấp phép."
    ],
    [
     "２",
@@ -145,7 +145,7 @@
    [
     "",
     "通関業の許可を受けようとする者は、次に掲げる事項を記載した許可申請書を財務大臣に提出しなければならない。",
-    "Tổ chức, cá nhân muốn được cấp phép kinh doanh dịch vụ hải quan phải nộp đơn xin cấp phép ghi rõ các nội dung sau đây cho Bộ trưởng Bộ Tài chính:"
+    "Tổ chức, cá nhân muốn được cấp phép kinh doanh dịch vụ thông quan phải nộp đơn xin cấp phép ghi rõ các nội dung sau đây cho Bộ trưởng Bộ Tài chính:"
    ],
    [
     "一",
@@ -155,22 +155,22 @@
    [
     "二",
     "通関業務を行おうとする営業所の名称及び所在地",
-    "Tên gọi và địa điểm của văn phòng kinh doanh dự kiến thực hiện nghiệp vụ hải quan;"
+    "Tên gọi và địa điểm của văn phòng kinh doanh dự kiến thực hiện nghiệp vụ thông quan;"
    ],
    [
     "三",
     "前号の営業所ごとの責任者の氏名及び第十三条の規定により置こうとする通関士の数",
-    "Họ tên người chịu trách nhiệm của từng văn phòng kinh doanh nêu tại điểm trước và số lượng chuyên viên hải quan dự kiến bố trí theo quy định tại Điều 13;"
+    "Họ tên người chịu trách nhiệm của từng văn phòng kinh doanh nêu tại điểm trước và số lượng chuyên viên thông quan dự kiến bố trí theo quy định tại Điều 13;"
    ],
    [
     "四",
     "通関業務に係る取扱貨物が一定の種類のもののみに限られる場合には当該貨物の種類",
-    "Trường hợp hàng hóa xử lý trong nghiệp vụ hải quan chỉ giới hạn ở một số chủng loại nhất định thì ghi rõ chủng loại hàng hóa đó;"
+    "Trường hợp hàng hóa xử lý trong nghiệp vụ thông quan chỉ giới hạn ở một số chủng loại nhất định thì ghi rõ chủng loại hàng hóa đó;"
    ],
    [
     "五",
     "通関業以外の事業を営んでいるときは、その事業の種類",
-    "Khi đang kinh doanh ngành nghề khác ngoài kinh doanh dịch vụ hải quan thì ghi rõ loại hình kinh doanh đó."
+    "Khi đang kinh doanh ngành nghề khác ngoài kinh doanh dịch vụ thông quan thì ghi rõ loại hình kinh doanh đó."
    ],
    [
     "２",
@@ -190,22 +190,22 @@
    [
     "",
     "財務大臣は、通関業の許可をしようとするときは、次の基準に適合するかどうかを審査しなければならない。",
-    "Khi xem xét cấp phép kinh doanh dịch vụ hải quan, Bộ trưởng Bộ Tài chính phải thẩm định xem có đáp ứng các tiêu chuẩn sau đây hay không:"
+    "Khi xem xét cấp phép kinh doanh dịch vụ thông quan, Bộ trưởng Bộ Tài chính phải thẩm định xem có đáp ứng các tiêu chuẩn sau đây hay không:"
    ],
    [
     "一",
     "許可申請に係る通関業の経営の基礎が確実であること。",
-    "Nền tảng kinh doanh của hoạt động kinh doanh dịch vụ hải quan theo đơn xin cấp phép phải vững chắc;"
+    "Nền tảng kinh doanh của hoạt động kinh doanh dịch vụ thông quan theo đơn xin cấp phép phải vững chắc;"
    ],
    [
     "二",
     "許可申請者が、その人的構成に照らして、その行おうとする通関業務を適正に遂行することができる能力を有し、かつ、十分な社会的信用を有すること。",
-    "Xét trên cơ cấu nhân sự, người xin cấp phép phải có năng lực thực hiện đúng đắn nghiệp vụ hải quan dự kiến tiến hành, đồng thời có đủ uy tín xã hội;"
+    "Xét trên cơ cấu nhân sự, người xin cấp phép phải có năng lực thực hiện đúng đắn nghiệp vụ thông quan dự kiến tiến hành, đồng thời có đủ uy tín xã hội;"
    ],
    [
     "三",
     "許可申請に係る通関業を営む営業所につき、第十三条の要件を備えることとなつていること。",
-    "Đối với văn phòng kinh doanh thực hiện dịch vụ hải quan theo đơn xin cấp phép, phải đảm bảo đáp ứng các điều kiện quy định tại Điều 13."
+    "Đối với văn phòng kinh doanh thực hiện dịch vụ thông quan theo đơn xin cấp phép, phải đảm bảo đáp ứng các điều kiện quy định tại Điều 13."
    ]
   ]
  },
@@ -220,12 +220,12 @@
    [
     "",
     "財務大臣は、許可申請者が次の各号のいずれかに該当する場合には、通関業の許可をしてはならない。",
-    "Bộ trưởng Bộ Tài chính không được cấp phép kinh doanh dịch vụ hải quan trong trường hợp người xin cấp phép thuộc bất kỳ điểm nào sau đây:"
+    "Bộ trưởng Bộ Tài chính không được cấp phép kinh doanh dịch vụ thông quan trong trường hợp người xin cấp phép thuộc bất kỳ điểm nào sau đây:"
    ],
    [
     "一",
     "心身の故障により通関業務を適正に行うことができない者として財務省令で定めるもの",
-    "Người được Thông tư của Bộ Tài chính quy định là người không thể thực hiện đúng đắn nghiệp vụ hải quan do suy giảm thể chất hoặc tâm thần;"
+    "Người được Thông tư của Bộ Tài chính quy định là người không thể thực hiện đúng đắn nghiệp vụ thông quan do suy giảm thể chất hoặc tâm thần;"
    ],
    [
     "二",
@@ -270,7 +270,7 @@
    [
     "八",
     "第十一条第一項第一号若しくは第三十四条第一項の規定により通関業の許可を取り消された者又は第三十五条第一項の規定により通関業務に従事することを禁止された者であつて、これらの処分を受けた日から二年を経過しないもの",
-    "Người bị thu hồi giấy phép kinh doanh dịch vụ hải quan theo quy định tại Điểm 1 Khoản 1 Điều 11 hoặc Khoản 1 Điều 34, hoặc người bị cấm hành nghề nghiệp vụ hải quan theo quy định tại Khoản 1 Điều 35 mà chưa qua 2 năm kể từ ngày nhận quyết định xử lý đó;"
+    "Người bị thu hồi giấy phép kinh doanh dịch vụ thông quan theo quy định tại Điểm 1 Khoản 1 Điều 11 hoặc Khoản 1 Điều 34, hoặc người bị cấm hành nghề nghiệp vụ thông quan theo quy định tại Khoản 1 Điều 35 mà chưa qua 2 năm kể từ ngày nhận quyết định xử lý đó;"
    ],
    [
     "九",
@@ -300,7 +300,7 @@
    [
     "",
     "通関業者は、通関業務のほか、その関連業務として、通関業者の名称を用いて、他人の依頼に応じ、通関業務に先行し、後続し、その他当該業務に関連する業務を行なうことができる。ただし、他の法律においてその業務を行なうことが制限されている事項については、この限りでない。",
-    "Ngoài nghiệp vụ hải quan, với tư cách là nghiệp vụ liên quan, doanh nghiệp kinh doanh dịch vụ hải quan có thể sử dụng danh xưng doanh nghiệp kinh doanh dịch vụ hải quan để thực hiện theo yêu cầu của người khác các công việc đi trước, nối tiếp hoặc có liên quan khác đến nghiệp vụ hải quan đó. Tuy nhiên, quy định này không áp dụng đối với những công việc bị hạn chế thực hiện theo quy định của các luật khác."
+    "Ngoài nghiệp vụ thông quan, với tư cách là nghiệp vụ liên quan, doanh nghiệp kinh doanh dịch vụ thông quan có thể sử dụng danh xưng doanh nghiệp kinh doanh dịch vụ thông quan để thực hiện theo yêu cầu của người khác các công việc đi trước, nối tiếp hoặc có liên quan khác đến nghiệp vụ thông quan đó. Tuy nhiên, quy định này không áp dụng đối với những công việc bị hạn chế thực hiện theo quy định của các luật khác."
    ]
   ]
  },
@@ -315,7 +315,7 @@
    [
     "",
     "通関業者は、通関業務を行う営業所を新たに設けようとするときは、政令で定めるところにより、財務大臣の許可を受けなければならない。",
-    "Khi doanh nghiệp kinh doanh dịch vụ hải quan muốn thành lập mới một văn phòng kinh doanh thực hiện nghiệp vụ hải quan thì phải được Bộ trưởng Bộ Tài chính cấp phép theo quy định của Nghị định Chính phủ (政令)."
+    "Khi doanh nghiệp kinh doanh dịch vụ thông quan muốn thành lập mới một văn phòng kinh doanh thực hiện nghiệp vụ thông quan thì phải được Bộ trưởng Bộ Tài chính cấp phép theo quy định của Nghị định Chính phủ (政令)."
    ],
    [
     "２",
@@ -335,7 +335,7 @@
    [
     "",
     "認定通関業者（関税法第七十九条第一項の認定を受けた者をいう。）である通関業者は、通関業務を行う営業所を新たに設けようとする場合には、前条第一項の規定にかかわらず、政令で定めるところにより、財務大臣に、その旨を届け出ることができる。",
-    "Doanh nghiệp kinh doanh dịch vụ hải quan là Doanh nghiệp kinh doanh dịch vụ hải quan được công nhận ưu tiên (認定通関業者 - là đối tượng đã được công nhận theo quy định tại Khoản 1 Điều 79 Luật Hải quan), khi muốn thành lập mới văn phòng kinh doanh thực hiện nghiệp vụ hải quan thì không phụ thuộc vào quy định tại Khoản 1 Điều trước, có thể thông báo (届出) về việc đó cho Bộ trưởng Bộ Tài chính theo quy định của Nghị định Chính phủ."
+    "Doanh nghiệp kinh doanh dịch vụ thông quan là Doanh nghiệp kinh doanh dịch vụ thông quan được công nhận ưu tiên (認定通関業者 - là đối tượng đã được công nhận theo quy định tại Khoản 1 Điều 79 Luật Hải quan), khi muốn thành lập mới văn phòng kinh doanh thực hiện nghiệp vụ thông quan thì không phụ thuộc vào quy định tại Khoản 1 Điều trước, có thể thông báo (届出) về việc đó cho Bộ trưởng Bộ Tài chính theo quy định của Nghị định Chính phủ."
    ],
    [
     "２",
@@ -355,12 +355,12 @@
    [
     "",
     "通関業者が次の各号のいずれかに該当するときは、当該通関業の許可は、消滅する。",
-    "Khi doanh nghiệp kinh doanh dịch vụ hải quan thuộc bất kỳ điểm nào sau đây thì giấy phép kinh doanh dịch vụ hải quan đó đương nhiên chấm dứt hiệu lực:"
+    "Khi doanh nghiệp kinh doanh dịch vụ thông quan thuộc bất kỳ điểm nào sau đây thì giấy phép kinh doanh dịch vụ thông quan đó đương nhiên chấm dứt hiệu lực:"
    ],
    [
     "一",
     "通関業を廃止したとき。",
-    "Khi chấm dứt hoạt động kinh doanh dịch vụ hải quan;"
+    "Khi chấm dứt hoạt động kinh doanh dịch vụ thông quan;"
    ],
    [
     "二",
@@ -380,12 +380,12 @@
    [
     "２",
     "財務大臣は、通関業の許可が消滅したときは、遅滞なくその旨を公告しなければならない。",
-    "Khi giấy phép kinh doanh dịch vụ hải quan chấm dứt hiệu lực, Bộ trưởng Bộ Tài chính phải thông báo công khai về việc đó không chậm trễ."
+    "Khi giấy phép kinh doanh dịch vụ thông quan chấm dứt hiệu lực, Bộ trưởng Bộ Tài chính phải thông báo công khai về việc đó không chậm trễ."
    ],
    [
     "３",
     "第一項の規定により通関業の許可が消滅した場合において、現に進行中の通関手続があるときは、当該手続については、当該許可を受けていた者（その者が死亡した場合には、その相続人とし、法人が合併により消滅した場合には、合併後存続する法人又は合併により設立された法人とする。）が引き続き当該許可を受けているものとみなす。",
-    "Trong trường hợp giấy phép kinh doanh dịch vụ hải quan chấm dứt hiệu lực theo quy định tại Khoản 1, nếu có thủ tục thông quan hiện đang trong quá trình thực hiện thì đối với riêng thủ tục đó, đối tượng vốn đã được cấp giấy phép đó (trường hợp cá nhân đó qua đời là người thừa kế của người đó; trường hợp pháp nhân chấm dứt tồn tại do sáp nhập là pháp nhân tồn tại sau sáp nhập hoặc pháp nhân được thành lập mới do hợp nhất) được coi là vẫn tiếp tục có giấy phép đó."
+    "Trong trường hợp giấy phép kinh doanh dịch vụ thông quan chấm dứt hiệu lực theo quy định tại Khoản 1, nếu có thủ tục thông quan hiện đang trong quá trình thực hiện thì đối với riêng thủ tục đó, đối tượng vốn đã được cấp giấy phép đó (trường hợp cá nhân đó qua đời là người thừa kế của người đó; trường hợp pháp nhân chấm dứt tồn tại do sáp nhập là pháp nhân tồn tại sau sáp nhập hoặc pháp nhân được thành lập mới do hợp nhất) được coi là vẫn tiếp tục có giấy phép đó."
    ]
   ]
  },
@@ -400,12 +400,12 @@
    [
     "",
     "財務大臣は、通関業者が次の各号のいずれかに該当するときは、その許可を取り消すことができる。",
-    "Khi doanh nghiệp kinh doanh dịch vụ hải quan thuộc bất kỳ điểm nào sau đây, Bộ trưởng Bộ Tài chính có thể thu hồi giấy phép của doanh nghiệp đó:"
+    "Khi doanh nghiệp kinh doanh dịch vụ thông quan thuộc bất kỳ điểm nào sau đây, Bộ trưởng Bộ Tài chính có thể thu hồi giấy phép của doanh nghiệp đó:"
    ],
    [
     "一",
     "偽りその他不正の手段により通関業の許可を受けたことが判明したとき。",
-    "Khi phát hiện đã nhận giấy phép kinh doanh dịch vụ hải quan bằng thủ đoạn gian dối hoặc bất chính khác;"
+    "Khi phát hiện đã nhận giấy phép kinh doanh dịch vụ thông quan bằng thủ đoạn gian dối hoặc bất chính khác;"
    ],
    [
     "二",
@@ -415,7 +415,7 @@
    [
     "２",
     "財務大臣は、前項の規定により通関業の許可の取消しをしようとするときは、第三十九条第一項の審査委員の意見を聴かなければならない。",
-    "Khi dự định thu hồi giấy phép kinh doanh dịch vụ hải quan theo quy định tại khoản trước, Bộ trưởng Bộ Tài chính phải lấy ý kiến của Ủy viên thẩm tra quy định tại Khoản 1 Điều 39."
+    "Khi dự định thu hồi giấy phép kinh doanh dịch vụ thông quan theo quy định tại khoản trước, Bộ trưởng Bộ Tài chính phải lấy ý kiến của Ủy viên thẩm tra quy định tại Khoản 1 Điều 39."
    ]
   ]
  },
@@ -430,32 +430,32 @@
    [
     "",
     "通関業者について相続があつたときは、その相続人（相続人が二人以上ある場合において、その全員の同意により通関業の許可に基づく地位を承継すべき相続人を選定したときは、その者）は、被相続人の当該許可に基づく地位を承継する。",
-    "Khi phát sinh thừa kế đối với doanh nghiệp kinh doanh dịch vụ hải quan (cá nhân), người thừa kế của người đó (trường hợp có từ 2 người thừa kế trở lên, nếu đã chọn ra một người thừa kế sẽ kế thừa địa vị pháp lý căn cứ trên giấy phép kinh doanh dịch vụ hải quan theo sự đồng thuận của toàn bộ những người thừa kế, thì là người được chọn đó) được kế thừa địa vị pháp lý căn cứ trên giấy phép đó của người để lại di sản."
+    "Khi phát sinh thừa kế đối với doanh nghiệp kinh doanh dịch vụ thông quan (cá nhân), người thừa kế của người đó (trường hợp có từ 2 người thừa kế trở lên, nếu đã chọn ra một người thừa kế sẽ kế thừa địa vị pháp lý căn cứ trên giấy phép kinh doanh dịch vụ thông quan theo sự đồng thuận của toàn bộ những người thừa kế, thì là người được chọn đó) được kế thừa địa vị pháp lý căn cứ trên giấy phép đó của người để lại di sản."
    ],
    [
     "２",
     "前項の規定により通関業の許可に基づく地位を承継した者（次項において「承継人」という。）は、政令で定めるところにより、被相続人の死亡後六十日以内に、その承継について財務大臣に承認の申請をすることができる。",
-    "Người đã kế thừa địa vị pháp lý căn cứ trên giấy phép kinh doanh dịch vụ hải quan theo quy định tại khoản trước (tại khoản tiếp theo gọi là \"người kế thừa\"), trong thời hạn 60 ngày kể từ sau khi người để lại di sản qua đời, có thể nộp đơn xin Bộ trưởng Bộ Tài chính phê duyệt việc kế thừa đó theo quy định của Nghị định Chính phủ."
+    "Người đã kế thừa địa vị pháp lý căn cứ trên giấy phép kinh doanh dịch vụ thông quan theo quy định tại khoản trước (tại khoản tiếp theo gọi là \"người kế thừa\"), trong thời hạn 60 ngày kể từ sau khi người để lại di sản qua đời, có thể nộp đơn xin Bộ trưởng Bộ Tài chính phê duyệt việc kế thừa đó theo quy định của Nghị định Chính phủ."
    ],
    [
     "３",
     "財務大臣は、承継人について第五条各号のいずれかに適合しない場合又は第六条各号のいずれかに該当する場合には、前項の承認をしないものとする。",
-    "Trường hợp người kế thừa không đáp ứng bất kỳ điểm nào của Điều 5 hoặc thuộc bất kỳ điểm nào của Điều 6, Bộ trưởng Bộ Tài chính không phê duyệt đơn nêu tại khoản trước."
+    "Trường hợp người kế thừa không đáp ứng một trong các điểm của Điều 5 hoặc thuộc bất kỳ điểm nào của Điều 6, Bộ trưởng Bộ Tài chính không phê duyệt đơn nêu tại khoản trước."
    ],
    [
     "４",
     "通関業者について合併若しくは分割（通関業を承継させるものに限る。）があつた場合又は通関業者が通関業を譲り渡した場合において、政令で定めるところによりあらかじめ財務大臣の承認を受けたときは、合併後存続する法人若しくは合併により設立された法人若しくは分割により通関業を承継した法人又は通関業を譲り受けた者（次項において「合併後の法人等」という。）は、第十条第一項第一号又は第三号の規定にかかわらず、当該合併により消滅した法人若しくは当該分割をした法人又は当該通関業を譲り渡した者の当該通関業の許可に基づく地位を承継することができる。",
-    "Trường hợp doanh nghiệp kinh doanh dịch vụ hải quan thực hiện sáp nhập, hợp nhất hoặc chia, tách (chỉ giới hạn ở trường hợp có chuyển giao hoạt động kinh doanh dịch vụ hải quan) hoặc trường hợp doanh nghiệp kinh doanh dịch vụ hải quan chuyển nhượng hoạt động kinh doanh dịch vụ hải quan, nếu đã được Bộ trưởng Bộ Tài chính phê duyệt trước theo quy định của Nghị định Chính phủ, thì pháp nhân tồn tại sau sáp nhập, pháp nhân được thành lập do hợp nhất, pháp nhân kế thừa hoạt động kinh doanh dịch vụ hải quan do chia, tách hoặc đối tượng nhận chuyển nhượng hoạt động kinh doanh dịch vụ hải quan (tại khoản tiếp theo gọi là \"pháp nhân sau sáp nhập, v.v.\"), không phụ thuộc vào quy định tại Điểm 1 hoặc Điểm 3 Khoản 1 Điều 10, được kế thừa địa vị pháp lý căn cứ trên giấy phép kinh doanh dịch vụ hải quan của pháp nhân chấm dứt tồn tại do sáp nhập/hợp nhất, pháp nhân thực hiện chia/tách hoặc đối tượng đã chuyển nhượng hoạt động kinh doanh dịch vụ hải quan đó."
+    "Trường hợp doanh nghiệp kinh doanh dịch vụ thông quan thực hiện sáp nhập, hợp nhất hoặc chia, tách (chỉ giới hạn ở trường hợp có chuyển giao hoạt động kinh doanh dịch vụ thông quan) hoặc trường hợp doanh nghiệp kinh doanh dịch vụ thông quan chuyển nhượng hoạt động kinh doanh dịch vụ thông quan, nếu đã được Bộ trưởng Bộ Tài chính phê duyệt trước theo quy định của Nghị định Chính phủ, thì pháp nhân tồn tại sau sáp nhập, pháp nhân được thành lập do hợp nhất, pháp nhân kế thừa hoạt động kinh doanh dịch vụ thông quan do chia, tách hoặc đối tượng nhận chuyển nhượng hoạt động kinh doanh dịch vụ thông quan (tại khoản tiếp theo gọi là \"pháp nhân sau sáp nhập, v.v.\"), không phụ thuộc vào quy định tại Điểm 1 hoặc Điểm 3 Khoản 1 Điều 10, được kế thừa địa vị pháp lý căn cứ trên giấy phép kinh doanh dịch vụ thông quan của pháp nhân chấm dứt tồn tại do sáp nhập/hợp nhất, pháp nhân thực hiện chia/tách hoặc đối tượng đã chuyển nhượng hoạt động kinh doanh dịch vụ thông quan đó."
    ],
    [
     "５",
     "財務大臣は、合併後の法人等について第五条各号のいずれかに適合しない場合又は第六条各号のいずれかに該当する場合には、前項の承認をしないものとする。",
-    "Trường hợp pháp nhân sau sáp nhập, v.v. không đáp ứng bất kỳ điểm nào của Điều 5 hoặc thuộc bất kỳ điểm nào của Điều 6, Bộ trưởng Bộ Tài chính không phê duyệt theo khoản trước."
+    "Trường hợp pháp nhân sau sáp nhập, v.v. không đáp ứng một trong các điểm của Điều 5 hoặc thuộc bất kỳ điểm nào của Điều 6, Bộ trưởng Bộ Tài chính không phê duyệt theo khoản trước."
    ],
    [
     "６",
     "財務大臣は、第二項又は第四項の規定により承認をするに際しては、当該承認をしようとする承継に係る通関業の許可について第三条第二項（第八条第二項において準用する場合を含む。）の規定に基づき付された条件（この項の規定に基づき変更され、又は新たに付された条件を含む。）を取り消し、変更し、又は新たに条件を付することができる。この場合においては、第三条第三項の規定を準用する。",
-    "Khi thực hiện phê duyệt theo quy định tại Khoản 2 hoặc Khoản 4, đối với giấy phép kinh doanh dịch vụ hải quan liên quan đến việc kế thừa dự kiến phê duyệt đó, Bộ trưởng Bộ Tài chính có thể hủy bỏ, thay đổi các điều kiện đã đính kèm căn cứ theo quy định tại Khoản 2 Điều 3 (bao gồm cả trường hợp áp dụng tương tự tại Khoản 2 Điều 8) (bao gồm cả điều kiện đã được thay đổi hoặc đính kèm mới căn cứ theo quy định của khoản này), hoặc đính kèm điều kiện mới. Trong trường hợp này, quy định tại Khoản 3 Điều 3 được áp dụng tương tự."
+    "Khi thực hiện phê duyệt theo quy định tại Khoản 2 hoặc Khoản 4, đối với giấy phép kinh doanh dịch vụ thông quan liên quan đến việc kế thừa dự kiến phê duyệt đó, Bộ trưởng Bộ Tài chính có thể hủy bỏ, thay đổi các điều kiện đã đính kèm căn cứ theo quy định tại Khoản 2 Điều 3 (bao gồm cả trường hợp áp dụng tương tự tại Khoản 2 Điều 8) (bao gồm cả điều kiện đã được thay đổi hoặc đính kèm mới căn cứ theo quy định của khoản này), hoặc đính kèm điều kiện mới. Trong trường hợp này, quy định tại Khoản 3 Điều 3 được áp dụng tương tự."
    ],
    [
     "７",
@@ -475,7 +475,7 @@
    [
     "",
     "通関業者が次の各号のいずれかに該当することとなつた場合には、その者（第三号の場合にあつては、政令で定める者）は、遅滞なくその旨を財務大臣に届け出なければならない。",
-    "Trường hợp doanh nghiệp kinh doanh dịch vụ hải quan rơi vào bất kỳ điểm nào sau đây thì đối tượng đó (đối với trường hợp nêu tại Điểm 3 là người do Nghị định Chính phủ quy định) phải thông báo không chậm trễ về việc đó cho Bộ trưởng Bộ Tài chính:"
+    "Trường hợp doanh nghiệp kinh doanh dịch vụ thông quan rơi vào bất kỳ điểm nào sau đây thì đối tượng đó (đối với trường hợp nêu tại Điểm 3 là người do Nghị định Chính phủ quy định) phải thông báo không chậm trễ về việc đó cho Bộ trưởng Bộ Tài chính:"
    ],
    [
     "一",
@@ -490,7 +490,7 @@
    [
     "三",
     "第十条第一項の規定により通関業の許可が消滅したとき。",
-    "Khi giấy phép kinh doanh dịch vụ hải quan chấm dứt hiệu lực theo quy định tại Khoản 1 Điều 10."
+    "Khi giấy phép kinh doanh dịch vụ thông quan chấm dứt hiệu lực theo quy định tại Khoản 1 Điều 10."
    ]
   ]
  },
@@ -498,14 +498,14 @@
   "no": "第十三条",
   "vno": "Điều 13",
   "cap": "通関士の設置",
-  "vcap": "Bố trí chuyên viên hải quan",
+  "vcap": "Bố trí chuyên viên thông quan",
   "ch": "第二章　通関業",
   "sec": "第二節　業務",
   "p": [
    [
     "",
     "通関業者は、通関業務を適正に行うため、その通関業務を行う営業所ごとに、政令で定めるところにより、通関士を置かなければならない。ただし、当該営業所において取り扱う通関業務に係る貨物が第三条第二項（第八条第二項において準用する場合を含む。）の規定により一定の種類の貨物のみに限られている場合は、この限りでない。",
-    "Để thực hiện đúng đắn nghiệp vụ hải quan, doanh nghiệp kinh doanh dịch vụ hải quan phải bố trí chuyên viên hải quan tại từng văn phòng kinh doanh thực hiện nghiệp vụ hải quan của mình theo quy định của Nghị định Chính phủ. Tuy nhiên, quy định này không áp dụng trong trường hợp hàng hóa thuộc nghiệp vụ hải quan xử lý tại văn phòng kinh doanh đó chỉ giới hạn ở một số chủng loại hàng hóa nhất định theo quy định tại Khoản 2 Điều 3 (bao gồm cả trường hợp áp dụng tương tự tại Khoản 2 Điều 8)."
+    "Để thực hiện đúng đắn nghiệp vụ thông quan, doanh nghiệp kinh doanh dịch vụ thông quan phải bố trí chuyên viên thông quan tại từng văn phòng kinh doanh thực hiện nghiệp vụ thông quan của mình theo quy định của Nghị định Chính phủ. Tuy nhiên, quy định này không áp dụng trong trường hợp hàng hóa thuộc nghiệp vụ thông quan xử lý tại văn phòng kinh doanh đó chỉ giới hạn ở một số chủng loại hàng hóa nhất định theo quy định tại Khoản 2 Điều 3 (bao gồm cả trường hợp áp dụng tương tự tại Khoản 2 Điều 8)."
    ]
   ]
  },
@@ -513,14 +513,14 @@
   "no": "第十四条",
   "vno": "Điều 14",
   "cap": "通関士の審査等",
-  "vcap": "Thẩm định, v.v. của chuyên viên hải quan",
+  "vcap": "Thẩm định, v.v. của chuyên viên thông quan",
   "ch": "第二章　通関業",
   "sec": "第二節　業務",
   "p": [
    [
     "",
     "通関業者は、他人の依頼に応じて税関官署に提出する通関書類のうち政令で定めるもの（通関士が通関業務に従事している営業所における通関業務に係るものに限る。）については、通関士にその内容を審査させ、かつ、これに記名させなければならない。",
-    "Đối với các chứng từ hải quan do Nghị định Chính phủ quy định trong số các chứng từ hải quan nộp cho cơ quan hải quan theo sự ủy thác của người khác (chỉ giới hạn ở các chứng từ liên quan đến nghiệp vụ hải quan tại văn phòng kinh doanh có chuyên viên hải quan đang làm công tác nghiệp vụ hải quan), doanh nghiệp kinh doanh dịch vụ hải quan phải để chuyên viên hải quan thẩm định nội dung và ký tên (記名) vào chứng từ đó."
+    "Đối với các chứng từ thông quan do Nghị định Chính phủ quy định trong số các chứng từ thông quan nộp cho cơ quan hải quan theo sự ủy thác của người khác (chỉ giới hạn ở các chứng từ liên quan đến nghiệp vụ thông quan tại văn phòng kinh doanh có chuyên viên thông quan đang làm công tác nghiệp vụ thông quan), doanh nghiệp kinh doanh dịch vụ thông quan phải để chuyên viên thông quan thẩm định nội dung và ghi tên (記名) vào chứng từ đó."
    ]
   ]
  },
@@ -528,14 +528,14 @@
   "no": "第十五条",
   "vno": "Điều 15",
   "cap": "更正に関する意見の聴取",
-  "vcap": "Lấy ý kiến liên quan đến việc ấn định điều chỉnh thuế",
+  "vcap": "Lấy ý kiến liên quan đến việc điều chỉnh thuế",
   "ch": "第二章　通関業",
   "sec": "第二節　業務",
   "p": [
    [
     "",
     "通関業者が他人の依頼に応じて税関官署に対してした納税の申告について、関税法第七条の十六第一項又は第三項の規定による更正をすべき場合において、当該更正が、当該申告に係る貨物の関税率表の適用上の所属又は課税価格の相違その他関税に関する法令の適用上の解釈の相違に基因して、納付すべき関税の額を増加するものであるときは、税関長は、当該通関業者に対し、当該相違に関し意見を述べる機会を与えなければならない。ただし、当該関税の額の増加が計算又は転記の誤りその他これに類する客観的に明らかな誤りに基因するものである場合は、この限りでない。",
-    "Đối với tờ khai nộp thuế mà doanh nghiệp kinh doanh dịch vụ hải quan đã nộp cho cơ quan hải quan theo sự ủy thác của người khác, trong trường hợp cần thực hiện ấn định điều chỉnh thuế (更正) theo quy định tại Khoản 1 hoặc Khoản 3 Điều 7-16 Luật Hải quan, nếu việc ấn định điều chỉnh đó làm tăng số thuế hải quan phải nộp do sự khác biệt về mã số phân loại áp dụng theo Biểu thuế hải quan hoặc trị giá tính thuế của hàng hóa theo tờ khai đó, hay sự khác biệt khác về cách giải thích trong việc áp dụng văn bản pháp luật về hải quan, thì Cục trưởng Hải quan phải trao cho doanh nghiệp kinh doanh dịch vụ hải quan đó cơ hội trình bày ý kiến về sự khác biệt nói trên. Tuy nhiên, quy định này không áp dụng trong trường hợp việc tăng số thuế hải quan đó xuất phát từ lỗi tính toán, lỗi sao chép hoặc lỗi rõ ràng về mặt khách quan tương tự khác."
+    "Đối với tờ khai nộp thuế mà doanh nghiệp kinh doanh dịch vụ thông quan đã nộp cho cơ quan hải quan theo sự ủy thác của người khác, trong trường hợp cần thực hiện điều chỉnh thuế (更正) theo quy định tại Khoản 1 hoặc Khoản 3 Điều 7-16 Luật Hải quan, nếu việc điều chỉnh đó làm tăng số thuế hải quan phải nộp do sự khác biệt về mã số phân loại áp dụng theo Biểu thuế hải quan hoặc trị giá tính thuế của hàng hóa theo tờ khai đó, hay sự khác biệt khác về cách giải thích trong việc áp dụng văn bản pháp luật về hải quan, thì Cục trưởng Hải quan phải trao cho doanh nghiệp kinh doanh dịch vụ thông quan đó cơ hội trình bày ý kiến về sự khác biệt nói trên. Tuy nhiên, quy định này không áp dụng trong trường hợp việc tăng số thuế hải quan đó xuất phát từ lỗi tính toán, lỗi sao chép hoặc lỗi rõ ràng về mặt khách quan tương tự khác."
    ]
   ]
  },
@@ -550,7 +550,7 @@
    [
     "",
     "税関長は、通関業者の行なう通関手続に関し、税関職員に関税法第六十七条の検査その他これに準ずる関税に関する法律の規定に基づく検査で政令で定めるものをさせるときは、当該通関業者又はその従業者の立会いを求めるため、その旨を当該通関業者に通知しなければならない。",
-    "Liên quan đến thủ tục thông quan do doanh nghiệp kinh doanh dịch vụ hải quan thực hiện, khi Cục trưởng Hải quan giao cho công chức hải quan tiến hành kiểm tra theo Điều 67 Luật Hải quan hoặc hoạt động kiểm tra tương tự khác căn cứ theo quy định của pháp luật về hải quan do Nghị định Chính phủ quy định, Cục trưởng Hải quan phải thông báo việc đó cho doanh nghiệp kinh doanh dịch vụ hải quan đó nhằm yêu cầu doanh nghiệp kinh doanh dịch vụ hải quan hoặc nhân viên của doanh nghiệp đó có mặt chứng kiến."
+    "Liên quan đến thủ tục thông quan do doanh nghiệp kinh doanh dịch vụ thông quan thực hiện, khi Cục trưởng Hải quan giao cho công chức hải quan tiến hành kiểm tra theo Điều 67 Luật Hải quan hoặc hoạt động kiểm tra tương tự khác căn cứ theo quy định của pháp luật về hải quan do Nghị định Chính phủ quy định, Cục trưởng Hải quan phải thông báo việc đó cho doanh nghiệp kinh doanh dịch vụ thông quan đó nhằm yêu cầu doanh nghiệp kinh doanh dịch vụ thông quan hoặc nhân viên của doanh nghiệp đó có mặt chứng kiến."
    ]
   ]
  },
@@ -565,7 +565,7 @@
    [
     "",
     "通関業者は、その名義を他人に通関業のため使用させてはならない。",
-    "Doanh nghiệp kinh doanh dịch vụ hải quan không được để người khác sử dụng danh nghĩa của mình để kinh doanh dịch vụ hải quan."
+    "Doanh nghiệp kinh doanh dịch vụ thông quan không được để người khác sử dụng danh nghĩa của mình để kinh doanh dịch vụ thông quan."
    ]
   ]
  },
@@ -580,7 +580,7 @@
    [
     "",
     "通関業者は、通関業務（第七条に規定する関連業務を含む。）の料金の額を営業所において依頼者の見やすいように掲示しなければならない。",
-    "Doanh nghiệp kinh doanh dịch vụ hải quan phải niêm yết mức phí của nghiệp vụ hải quan (bao gồm cả nghiệp vụ liên quan quy định tại Điều 7) tại văn phòng kinh doanh ở vị trí dễ nhìn thấy đối với khách hàng ủy thác."
+    "Doanh nghiệp kinh doanh dịch vụ thông quan phải niêm yết mức phí của nghiệp vụ thông quan (bao gồm cả nghiệp vụ liên quan quy định tại Điều 7) tại văn phòng kinh doanh ở vị trí dễ nhìn thấy đối với khách hàng ủy thác."
    ]
   ]
  },
@@ -595,7 +595,7 @@
    [
     "",
     "通関業者（法人である場合には、その役員）及び通関士その他の通関業務の従業者は、正当な理由がなくて、通関業務に関して知り得た秘密を他に漏らし、又は盗用してはならない。これらの者がこれらの者でなくなつた後も、同様とする。",
-    "Doanh nghiệp kinh doanh dịch vụ hải quan (trường hợp là pháp nhân thì là thành viên ban điều hành của pháp nhân đó), chuyên viên hải quan và các nhân viên khác làm công tác nghiệp vụ hải quan, nếu không có lý do chính đáng, không được tiết lộ cho người khác hoặc sử dụng trái phép bí mật biết được trong quá trình thực hiện nghiệp vụ hải quan. Quy định này vẫn áp dụng tương tự ngay cả sau khi những người này không còn giữ tư cách đó nữa."
+    "Doanh nghiệp kinh doanh dịch vụ thông quan (trường hợp là pháp nhân thì là thành viên ban điều hành của pháp nhân đó), chuyên viên thông quan và các nhân viên khác làm công tác nghiệp vụ thông quan, nếu không có lý do chính đáng, không được tiết lộ cho người khác hoặc sử dụng trái phép bí mật biết được trong quá trình thực hiện nghiệp vụ thông quan. Quy định này vẫn áp dụng tương tự ngay cả sau khi những người này không còn giữ tư cách đó nữa."
    ]
   ]
  },
@@ -610,7 +610,7 @@
    [
     "",
     "通関業者（法人である場合には、その役員）及び通関士は、通関業者又は通関士の信用又は品位を害するような行為をしてはならない。",
-    "Doanh nghiệp kinh doanh dịch vụ hải quan (trường hợp là pháp nhân thì là thành viên ban điều hành của pháp nhân đó) và chuyên viên hải quan không được thực hiện hành vi gây tổn hại đến uy tín hoặc phẩm giá của doanh nghiệp kinh doanh dịch vụ hải quan hoặc chuyên viên hải quan."
+    "Doanh nghiệp kinh doanh dịch vụ thông quan (trường hợp là pháp nhân thì là thành viên ban điều hành của pháp nhân đó) và chuyên viên thông quan không được thực hiện hành vi gây tổn hại đến uy tín hoặc phẩm giá của doanh nghiệp kinh doanh dịch vụ thông quan hoặc chuyên viên thông quan."
    ]
   ]
  },
@@ -618,14 +618,14 @@
   "no": "第二十一条",
   "vno": "Điều 21",
   "cap": "記名等の効力",
-  "vcap": "Hiệu lực pháp lý của việc ký tên, v.v.",
+  "vcap": "Hiệu lực pháp lý của việc ghi tên, v.v.",
   "ch": "第二章　通関業",
   "sec": "第二節　業務",
   "p": [
    [
     "",
     "第十四条の規定による通関士の記名又は第十五条若しくは第十六条の規定による税関長の措置の有無は、これらの条に規定する通関書類又は更正若しくは検査に係る処分の効力に影響を及ぼすものと解してはならない。",
-    "Việc có hay không chữ ký tên của chuyên viên hải quan theo quy định tại Điều 14 hoặc biện pháp của Cục trưởng Hải quan theo quy định tại Điều 15 hoặc Điều 16 không được hiểu là làm ảnh hưởng đến hiệu lực pháp lý của chứng từ hải quan quy định tại các điều này hoặc hiệu lực của quyết định hành chính liên quan đến việc ấn định điều chỉnh thuế hay kiểm tra."
+    "Việc có hay không phần ghi tên của chuyên viên thông quan theo quy định tại Điều 14 hoặc biện pháp của Cục trưởng Hải quan theo quy định tại Điều 15 hoặc Điều 16 không được hiểu là làm ảnh hưởng đến hiệu lực pháp lý của chứng từ thông quan quy định tại các điều này hoặc hiệu lực của quyết định hành chính liên quan đến việc điều chỉnh thuế hay kiểm tra."
    ]
   ]
  },
@@ -640,17 +640,17 @@
    [
     "",
     "通関業者は、政令で定めるところにより、通関業務（第七条に規定する関連業務を含む。以下この項及び第三項において同じ。）に関して帳簿を設け、その収入に関する事項を記載するとともに、その取扱いに係る通関業務に関する書類を一定期間保存しなければならない。",
-    "Theo quy định của Nghị định Chính phủ, doanh nghiệp kinh doanh dịch vụ hải quan phải lập sổ sách về nghiệp vụ hải quan (bao gồm cả nghiệp vụ liên quan quy định tại Điều 7; sau đây trong khoản này và Khoản 3 hiểu tương tự), ghi chép các nội dung liên quan đến doanh thu từ hoạt động đó, đồng thời phải lưu trữ các chứng từ liên quan đến nghiệp vụ hải quan do mình xử lý trong một thời hạn nhất định."
+    "Theo quy định của Nghị định Chính phủ, doanh nghiệp kinh doanh dịch vụ thông quan phải lập sổ sách về nghiệp vụ thông quan (bao gồm cả nghiệp vụ liên quan quy định tại Điều 7; sau đây trong khoản này và Khoản 3 hiểu tương tự), ghi chép các nội dung liên quan đến doanh thu từ hoạt động đó, đồng thời phải lưu trữ các chứng từ liên quan đến nghiệp vụ thông quan do mình xử lý trong một thời hạn nhất định."
    ],
    [
     "２",
     "通関業者は、政令で定めるところにより、通関士その他の通関業務の従業者（当該通関業者が法人である場合には、通関業務を担当する役員及び通関士その他の通関業務の従業者）の氏名及びその異動を財務大臣に届け出なければならない。",
-    "Theo quy định của Nghị định Chính phủ, doanh nghiệp kinh doanh dịch vụ hải quan phải thông báo cho Bộ trưởng Bộ Tài chính họ tên và sự biến động nhân sự đối với chuyên viên hải quan và các nhân viên khác làm công tác nghiệp vụ hải quan (trường hợp doanh nghiệp kinh doanh dịch vụ hải quan đó là pháp nhân thì bao gồm thành viên ban điều hành phụ trách nghiệp vụ hải quan, chuyên viên hải quan và các nhân viên khác làm công tác nghiệp vụ hải quan)."
+    "Theo quy định của Nghị định Chính phủ, doanh nghiệp kinh doanh dịch vụ thông quan phải thông báo cho Bộ trưởng Bộ Tài chính họ tên và sự biến động nhân sự đối với chuyên viên thông quan và các nhân viên khác làm công tác nghiệp vụ thông quan (trường hợp doanh nghiệp kinh doanh dịch vụ thông quan đó là pháp nhân thì bao gồm thành viên ban điều hành phụ trách nghiệp vụ thông quan, chuyên viên thông quan và các nhân viên khác làm công tác nghiệp vụ thông quan)."
    ],
    [
     "３",
     "通関業者は、政令で定めるところにより、その取扱いに係る通関業務の件数、これらについて受けた料金の額その他通関業務に係る事項を記載した報告書を毎年一回財務大臣に提出しなければならない。",
-    "Theo quy định của Nghị định Chính phủ, mỗi năm một lần, doanh nghiệp kinh doanh dịch vụ hải quan phải nộp cho Bộ trưởng Bộ Tài chính báo cáo ghi rõ số lượng vụ việc nghiệp vụ hải quan đã xử lý, mức phí đã nhận đối với các vụ việc đó và các nội dung khác liên quan đến nghiệp vụ hải quan."
+    "Theo quy định của Nghị định Chính phủ, mỗi năm một lần, doanh nghiệp kinh doanh dịch vụ thông quan phải nộp cho Bộ trưởng Bộ Tài chính báo cáo ghi rõ số lượng vụ việc nghiệp vụ thông quan đã xử lý, mức phí đã nhận đối với các vụ việc đó và các nội dung khác liên quan đến nghiệp vụ thông quan."
    ]
   ]
  },
@@ -658,19 +658,19 @@
   "no": "第二十三条",
   "vno": "Điều 23",
   "cap": "通関士試験",
-  "vcap": "Kỳ thi Chuyên viên hải quan",
+  "vcap": "Kỳ thi Chuyên viên thông quan",
   "ch": "第三章　通関士",
   "sec": "第一節　通関士試験",
   "p": [
    [
     "",
     "通関士になろうとする者は、通関士試験に合格しなければならない。",
-    "Người muốn trở thành chuyên viên hải quan phải thi đỗ Kỳ thi Chuyên viên hải quan."
+    "Người muốn trở thành chuyên viên thông quan phải thi đỗ Kỳ thi Chuyên viên thông quan."
    ],
    [
     "２",
     "通関士試験は、通関士となるのに必要な知識及び能力を有するかどうかを判定するため、次に掲げる科目について行なう。",
-    "Kỳ thi Chuyên viên hải quan được tổ chức đối với các môn thi sau đây nhằm đánh giá xem thí sinh có đủ kiến thức và năng lực cần thiết để trở thành chuyên viên hải quan hay không:"
+    "Kỳ thi Chuyên viên thông quan được tổ chức đối với các môn thi sau đây nhằm đánh giá xem thí sinh có đủ kiến thức và năng lực cần thiết để trở thành chuyên viên thông quan hay không:"
    ],
    [
     "一",
@@ -680,12 +680,12 @@
    [
     "二",
     "通関書類の作成要領その他通関手続の実務",
-    "Phương pháp lập chứng từ hải quan và thực hành thủ tục thông quan khác;"
+    "Phương pháp lập chứng từ thông quan và thực hành thủ tục thông quan khác;"
    ],
    [
     "三",
     "通関業法",
-    "Luật Kinh doanh dịch vụ hải quan."
+    "Luật Kinh doanh dịch vụ thông quan."
    ]
   ]
  },
@@ -700,17 +700,17 @@
    [
     "",
     "次の各号の一に該当する者に対しては、その申請により、通関士試験において当該各号に掲げる科目の試験を免除する。",
-    "Đối với người thuộc một trong các điểm sau đây, căn cứ theo đơn đề nghị của người đó, sẽ được miễn thi các môn thi nêu tương ứng tại từng điểm đó trong Kỳ thi Chuyên viên hải quan:"
+    "Đối với người thuộc một trong các điểm sau đây, căn cứ theo đơn đề nghị của người đó, sẽ được miễn thi các môn thi nêu tương ứng tại từng điểm đó trong Kỳ thi Chuyên viên thông quan:"
    ],
    [
     "一",
     "通関業者の通関業務又は官庁における関税その他通関に関する事務で政令で定めるものに従事した期間が通算して十五年以上になる者　前条第二項第一号及び第二号に掲げる科目",
-    "Người có tổng thời gian cộng dồn từ 15 năm trở lên làm công tác nghiệp vụ hải quan tại doanh nghiệp kinh doanh dịch vụ hải quan hoặc làm công việc hành chính liên quan đến thuế hải quan và thông quan khác tại cơ quan nhà nước theo quy định của Nghị định Chính phủ: Các môn thi nêu tại Điểm 1 và Điểm 2 Khoản 2 Điều trước;"
+    "Người có tổng thời gian cộng dồn từ 15 năm trở lên làm công tác nghiệp vụ thông quan tại doanh nghiệp kinh doanh dịch vụ thông quan hoặc làm công việc hành chính liên quan đến thuế hải quan và thông quan khác tại cơ quan nhà nước theo quy định của Nghị định Chính phủ: Các môn thi nêu tại Điểm 1 và Điểm 2 Khoản 2 Điều trước;"
    ],
    [
     "二",
     "通関業者の通関業務又は官庁における通関事務で政令で定めるものに従事した期間が通算して五年以上になる者　前条第二項第二号に掲げる科目",
-    "Người có tổng thời gian cộng dồn từ 5 năm trở lên làm công tác nghiệp vụ hải quan tại doanh nghiệp kinh doanh dịch vụ hải quan hoặc làm công việc thông quan tại cơ quan nhà nước theo quy định của Nghị định Chính phủ: Môn thi nêu tại Điểm 2 Khoản 2 Điều trước."
+    "Người có tổng thời gian cộng dồn từ 5 năm trở lên làm công tác nghiệp vụ thông quan tại doanh nghiệp kinh doanh dịch vụ thông quan hoặc làm công việc thông quan tại cơ quan nhà nước theo quy định của Nghị định Chính phủ: Môn thi nêu tại Điểm 2 Khoản 2 Điều trước."
    ]
   ]
  },
@@ -718,14 +718,14 @@
   "no": "第二十五条",
   "vno": "Điều 25",
   "cap": "通関士となる資格",
-  "vcap": "Tư cách trở thành chuyên viên hải quan",
+  "vcap": "Tư cách trở thành chuyên viên thông quan",
   "ch": "第三章　通関士",
   "sec": "第一節　通関士試験",
   "p": [
    [
     "",
     "通関士試験に合格した者は、どの税関の管轄区域内においても、通関士となる資格を有する。",
-    "Người đã thi đỗ Kỳ thi Chuyên viên hải quan có tư cách trở thành chuyên viên hải quan trong phạm vi quản hạt của bất kỳ Cục Hải quan nào."
+    "Người đã thi đỗ Kỳ thi Chuyên viên thông quan có tư cách trở thành chuyên viên thông quan trong phạm vi quản hạt của bất kỳ Cục Hải quan nào."
    ]
   ]
  },
@@ -740,12 +740,12 @@
    [
     "",
     "通関士試験を受けようとする者は、実費を勘案して政令で定める額の受験手数料を納めなければならない。",
-    "Người muốn dự thi Kỳ thi Chuyên viên hải quan phải nộp lệ phí dự thi theo mức do Nghị định Chính phủ quy định trên cơ sở cân nhắc chi phí thực tế."
+    "Người muốn dự thi Kỳ thi Chuyên viên thông quan phải nộp lệ phí dự thi theo mức do Nghị định Chính phủ quy định trên cơ sở cân nhắc chi phí thực tế."
    ],
    [
     "２",
     "前項の規定により納付した受験手数料は、通関士試験を受けなかつた場合においても、還付しない。",
-    "Lệ phí dự thi đã nộp theo quy định tại khoản trước sẽ không được hoàn trả ngay cả trong trường hợp không tham dự Kỳ thi Chuyên viên hải quan."
+    "Lệ phí dự thi đã nộp theo quy định tại khoản trước sẽ không được hoàn trả ngay cả trong trường hợp không tham dự Kỳ thi Chuyên viên thông quan."
    ]
   ]
  },
@@ -760,7 +760,7 @@
    [
     "",
     "通関士試験は、毎年一回以上、財務大臣が決定する問題により、各税関長が行なう。ただし、試験の採点は、次条第一項の試験委員が行なう。",
-    "Kỳ thi Chuyên viên hải quan được các Cục trưởng Hải quan tổ chức mỗi năm ít nhất một lần căn cứ theo đề thi do Bộ trưởng Bộ Tài chính quyết định. Tuy nhiên, việc chấm thi do Ủy viên hội đồng thi quy định tại Khoản 1 Điều tiếp theo thực hiện."
+    "Kỳ thi Chuyên viên thông quan được các Cục trưởng Hải quan tổ chức mỗi năm ít nhất một lần căn cứ theo đề thi do Bộ trưởng Bộ Tài chính quyết định. Tuy nhiên, việc chấm thi do Ủy viên hội đồng thi quy định tại Khoản 1 Điều tiếp theo thực hiện."
    ]
   ]
  },
@@ -775,12 +775,12 @@
    [
     "",
     "財務大臣は、毎回の通関士試験の問題の作成及び採点を行なわせるため、十五人以内の試験委員を委嘱するものとする。",
-    "Bộ trưởng Bộ Tài chính ủy nhiệm không quá 15 Ủy viên hội đồng thi để thực hiện việc ra đề thi và chấm thi cho mỗi kỳ thi Chuyên viên hải quan."
+    "Bộ trưởng Bộ Tài chính ủy nhiệm không quá 15 Ủy viên hội đồng thi để thực hiện việc ra đề thi và chấm thi cho mỗi kỳ thi Chuyên viên thông quan."
    ],
    [
     "２",
     "試験委員は、通関業務に関し学識経験のある者のうちから委嘱する。",
-    "Ủy viên hội đồng thi được ủy nhiệm từ những người có học thức và kinh nghiệm chuyên môn về nghiệp vụ hải quan."
+    "Ủy viên hội đồng thi được ủy nhiệm từ những người có học thức và kinh nghiệm chuyên môn về nghiệp vụ thông quan."
    ]
   ]
  },
@@ -795,12 +795,12 @@
    [
     "",
     "税関長は、不正の手段によつて通関士試験を受け、若しくは受けようとし、又は試験科目の免除を受け、若しくは受けようとした者に対しては、合格の決定を取り消し、又はその試験を受けることを禁止することができる。",
-    "Đối với người đã dự thi hoặc tìm cách dự thi Kỳ thi Chuyên viên hải quan, hoặc đã được miễn hay tìm cách được miễn môn thi bằng thủ đoạn bất chính, Cục trưởng Hải quan có thể hủy quyết định công nhận đỗ hoặc cấm người đó dự thi kỳ thi đó."
+    "Đối với người đã dự thi hoặc tìm cách dự thi Kỳ thi Chuyên viên thông quan, hoặc đã được miễn hay tìm cách được miễn môn thi bằng thủ đoạn bất chính, Cục trưởng Hải quan có thể hủy quyết định công nhận đỗ hoặc cấm người đó dự thi kỳ thi đó."
    ],
    [
     "２",
     "税関長は、前項の規定による処分を受けた者に対し、情状により二年以内の期間を定めて通関士試験を受けることができないものとすることができる。",
-    "Đối với người bị xử lý theo quy định tại khoản trước, tùy theo tình tiết vi phạm, Cục trưởng Hải quan có thể ấn định thời hạn không quá 2 năm không cho phép người đó dự thi Kỳ thi Chuyên viên hải quan."
+    "Đối với người bị xử lý theo quy định tại khoản trước, tùy theo tình tiết vi phạm, Cục trưởng Hải quan có thể ấn định thời hạn không quá 2 năm không cho phép người đó dự thi Kỳ thi Chuyên viên thông quan."
    ]
   ]
  },
@@ -815,7 +815,7 @@
    [
     "",
     "この節に定めるもののほか、通関士試験の受験の手続その他通関士試験に関し必要な事項は、財務省令で定める。",
-    "Ngoài những nội dung quy định tại Mục này, thủ tục đăng ký dự thi Kỳ thi Chuyên viên hải quan và các nội dung cần thiết khác liên quan đến Kỳ thi Chuyên viên hải quan do Thông tư của Bộ Tài chính quy định."
+    "Ngoài những nội dung quy định tại Mục này, thủ tục đăng ký dự thi Kỳ thi Chuyên viên thông quan và các nội dung cần thiết khác liên quan đến Kỳ thi Chuyên viên thông quan do Thông tư của Bộ Tài chính quy định."
    ]
   ]
  },
@@ -830,12 +830,12 @@
    [
     "",
     "通関業者は、通関士試験に合格した者を通関士という名称を用いてその通関業務に従事させようとするときは、その者の氏名、通関業務に従事させようとする営業所の名称その他政令で定める事項を財務大臣に届け出て、その者が次項の規定に該当しないことの確認を受けなければならない。",
-    "Khi doanh nghiệp kinh doanh dịch vụ hải quan muốn bố trí người đã thi đỗ Kỳ thi Chuyên viên hải quan làm công tác nghiệp vụ hải quan của mình dưới danh xưng chuyên viên hải quan, doanh nghiệp đó phải thông báo họ tên của người đó, tên văn phòng kinh doanh dự kiến bố trí làm nghiệp vụ hải quan và các nội dung khác do Nghị định Chính phủ quy định cho Bộ trưởng Bộ Tài chính, và phải nhận được sự xác nhận rằng người đó không thuộc quy định tại khoản tiếp theo."
+    "Khi doanh nghiệp kinh doanh dịch vụ thông quan muốn bố trí người đã thi đỗ Kỳ thi Chuyên viên thông quan làm công tác nghiệp vụ thông quan của mình dưới danh xưng chuyên viên thông quan, doanh nghiệp đó phải thông báo họ tên của người đó, tên văn phòng kinh doanh dự kiến bố trí làm nghiệp vụ thông quan và các nội dung khác do Nghị định Chính phủ quy định cho Bộ trưởng Bộ Tài chính, và phải nhận được sự xác nhận rằng người đó không thuộc quy định tại khoản tiếp theo."
    ],
    [
     "２",
     "次の各号のいずれかに該当する者は、通関士となることができない。",
-    "Người thuộc bất kỳ điểm nào sau đây không thể trở thành chuyên viên hải quan:"
+    "Người thuộc bất kỳ điểm nào sau đây không thể trở thành chuyên viên thông quan:"
    ],
    [
     "一",
@@ -855,12 +855,12 @@
    [
     "イ",
     "第三十四条第一項の規定により通関業務の停止の処分を受けた者（当該処分の基因となつた違反行為をした者を含む。）",
-    "Người bị xử lý đình chỉ nghiệp vụ hải quan theo quy định tại Khoản 1 Điều 34 (bao gồm cả người đã thực hiện hành vi vi phạm là nguyên nhân dẫn đến quyết định xử lý đó);"
+    "Người bị xử lý đình chỉ nghiệp vụ thông quan theo quy định tại Khoản 1 Điều 34 (bao gồm cả người đã thực hiện hành vi vi phạm là nguyên nhân dẫn đến quyết định xử lý đó);"
    ],
    [
     "ロ",
     "第三十五条第一項の規定により通関業務に従事することを停止された者",
-    "Người bị đình chỉ làm công tác nghiệp vụ hải quan theo quy định tại Khoản 1 Điều 35."
+    "Người bị đình chỉ làm công tác nghiệp vụ thông quan theo quy định tại Khoản 1 Điều 35."
    ]
   ]
  },
@@ -868,19 +868,19 @@
   "no": "第三十二条",
   "vno": "Điều 32",
   "cap": "通関士の資格の喪失",
-  "vcap": "Mất tư cách chuyên viên hải quan",
+  "vcap": "Mất tư cách chuyên viên thông quan",
   "ch": "第三章　通関士",
   "sec": "第二節　通関士の資格",
   "p": [
    [
     "",
     "通関士は、次の各号のいずれかに該当するときは、通関士でなくなるものとする。",
-    "Chuyên viên hải quan sẽ không còn là chuyên viên hải quan khi thuộc bất kỳ điểm nào sau đây:"
+    "Chuyên viên thông quan sẽ không còn là chuyên viên thông quan khi thuộc bất kỳ điểm nào sau đây:"
    ],
    [
     "一",
     "前条第一項の確認を受けた通関業者の通関業務に従事しないこととなつたとき。",
-    "Khi không còn làm công tác nghiệp vụ hải quan tại doanh nghiệp kinh doanh dịch vụ hải quan đã nhận xác nhận theo Khoản 1 Điều trước;"
+    "Khi không còn làm công tác nghiệp vụ thông quan tại doanh nghiệp kinh doanh dịch vụ thông quan đã nhận xác nhận theo Khoản 1 Điều trước;"
    ],
    [
     "二",
@@ -890,7 +890,7 @@
    [
     "三",
     "第二十九条第一項の規定により通関士試験の合格の決定が取り消されたとき。",
-    "Khi quyết định công nhận đỗ Kỳ thi Chuyên viên hải quan bị hủy theo quy định tại Khoản 1 Điều 29;"
+    "Khi quyết định công nhận đỗ Kỳ thi Chuyên viên thông quan bị hủy theo quy định tại Khoản 1 Điều 29;"
    ],
    [
     "四",
@@ -910,7 +910,7 @@
    [
     "",
     "通関士（前条第一号の規定に該当し、第二十二条第二項の規定による異動の届出がない者を含む。）は、その名義を他人に通関業務のため使用させてはならない。",
-    "Chuyên viên hải quan (bao gồm cả người thuộc quy định tại Điểm 1 Điều trước mà chưa có thông báo biến động nhân sự theo quy định tại Khoản 2 Điều 22) không được để người khác sử dụng danh nghĩa của mình cho nghiệp vụ hải quan."
+    "Chuyên viên thông quan (bao gồm cả người thuộc quy định tại Điểm 1 Điều trước mà chưa có thông báo biến động nhân sự theo quy định tại Khoản 2 Điều 22) không được để người khác sử dụng danh nghĩa của mình cho nghiệp vụ thông quan."
    ]
   ]
  },
@@ -925,7 +925,7 @@
    [
     "",
     "財務大臣は、通関業の適正な遂行のために必要があると認めるときは、その必要の限度において、通関業者に対し、その業務の運営の改善に必要な措置をとるべきことを命ずることができる。",
-    "Khi xét thấy cần thiết nhằm đảm bảo việc thực hiện đúng đắn hoạt động kinh doanh dịch vụ hải quan, trong giới hạn cần thiết đó, Bộ trưởng Bộ Tài chính có thể ra lệnh cho doanh nghiệp kinh doanh dịch vụ hải quan phải áp dụng các biện pháp cần thiết để cải thiện việc vận hành nghiệp vụ của mình."
+    "Khi xét thấy cần thiết nhằm đảm bảo việc thực hiện đúng đắn hoạt động kinh doanh dịch vụ thông quan, trong giới hạn cần thiết đó, Bộ trưởng Bộ Tài chính có thể ra lệnh cho doanh nghiệp kinh doanh dịch vụ thông quan phải áp dụng các biện pháp cần thiết để cải thiện việc vận hành nghiệp vụ của mình."
    ]
   ]
  },
@@ -933,24 +933,24 @@
   "no": "第三十四条",
   "vno": "Điều 34",
   "cap": "通関業者に対する監督処分",
-  "vcap": "Quyết định xử lý giám sát đối với doanh nghiệp kinh doanh dịch vụ hải quan",
+  "vcap": "Quyết định xử lý giám sát đối với doanh nghiệp kinh doanh dịch vụ thông quan",
   "ch": "第四章　通関業者等の責任",
   "sec": "",
   "p": [
    [
     "",
     "財務大臣は、通関業者が次の各号のいずれかに該当するときは、その通関業者に対し、一年以内の期間を定めて通関業務の全部若しくは一部の停止を命じ、又は許可の取消しをすることができる。",
-    "Khi doanh nghiệp kinh doanh dịch vụ hải quan thuộc bất kỳ điểm nào sau đây, Bộ trưởng Bộ Tài chính có thể ra lệnh cho doanh nghiệp kinh doanh dịch vụ hải quan đó đình chỉ toàn bộ hoặc một phần nghiệp vụ hải quan trong thời hạn ấn định không quá 1 năm, hoặc thu hồi giấy phép:"
+    "Khi doanh nghiệp kinh doanh dịch vụ thông quan thuộc bất kỳ điểm nào sau đây, Bộ trưởng Bộ Tài chính có thể ra lệnh cho doanh nghiệp kinh doanh dịch vụ thông quan đó đình chỉ toàn bộ hoặc một phần nghiệp vụ thông quan trong thời hạn ấn định không quá 1 năm, hoặc thu hồi giấy phép:"
    ],
    [
     "一",
     "通関業者が、この法律若しくはこの法律に基づく命令若しくはこれらに基づく処分若しくは第三条第二項（第八条第二項において準用する場合を含む。）の規定により許可に付された条件（第十一条の二第六項の規定により変更され、又は新たに付されたものを含む。）又は関税法その他関税に関する法令の規定に違反したとき。",
-    "Khi doanh nghiệp kinh doanh dịch vụ hải quan vi phạm Luật này, văn bản dưới luật ban hành căn cứ theo Luật này, quyết định hành chính căn cứ trên các văn bản đó, hoặc điều kiện đính kèm giấy phép theo quy định tại Khoản 2 Điều 3 (bao gồm cả trường hợp áp dụng tương tự tại Khoản 2 Điều 8) (bao gồm cả điều kiện được thay đổi hoặc đính kèm mới theo quy định tại Khoản 6 Điều 11-2), hoặc quy định của Luật Hải quan và các văn bản pháp luật khác về hải quan;"
+    "Khi doanh nghiệp kinh doanh dịch vụ thông quan vi phạm Luật này, văn bản dưới luật ban hành căn cứ theo Luật này, quyết định hành chính căn cứ trên các văn bản đó, hoặc điều kiện đính kèm giấy phép theo quy định tại Khoản 2 Điều 3 (bao gồm cả trường hợp áp dụng tương tự tại Khoản 2 Điều 8) (bao gồm cả điều kiện được thay đổi hoặc đính kèm mới theo quy định tại Khoản 6 Điều 11-2), hoặc quy định của Luật Hải quan và các văn bản pháp luật khác về hải quan;"
    ],
    [
     "二",
     "通関業者の役員その他通関業務に従事する者につき、この法律、この法律に基づく命令若しくは関税法その他関税に関する法令の規定に違反する行為があつた場合又は通関業者の信用を害するような行為があつた場合において、その通関業者の責めに帰すべき理由があるとき。",
-    "Trường hợp thành viên ban điều hành hoặc người khác làm công tác nghiệp vụ hải quan của doanh nghiệp kinh doanh dịch vụ hải quan có hành vi vi phạm quy định của Luật này, văn bản dưới luật ban hành căn cứ theo Luật này, Luật Hải quan và các văn bản pháp luật khác về hải quan, hoặc có hành vi gây tổn hại đến uy tín của doanh nghiệp kinh doanh dịch vụ hải quan, mà có lý do thuộc về trách nhiệm của doanh nghiệp kinh doanh dịch vụ hải quan đó."
+    "Trường hợp thành viên ban điều hành hoặc người khác làm công tác nghiệp vụ thông quan của doanh nghiệp kinh doanh dịch vụ thông quan có hành vi vi phạm quy định của Luật này, văn bản dưới luật ban hành căn cứ theo Luật này, Luật Hải quan và các văn bản pháp luật khác về hải quan, hoặc có hành vi gây tổn hại đến uy tín của doanh nghiệp kinh doanh dịch vụ thông quan, mà có lý do thuộc về trách nhiệm của doanh nghiệp kinh doanh dịch vụ thông quan đó."
    ],
    [
     "２",
@@ -963,14 +963,14 @@
   "no": "第三十五条",
   "vno": "Điều 35",
   "cap": "通関士に対する懲戒処分",
-  "vcap": "Quyết định xử lý kỷ luật đối với chuyên viên hải quan",
+  "vcap": "Quyết định xử lý kỷ luật đối với chuyên viên thông quan",
   "ch": "第四章　通関業者等の責任",
   "sec": "",
   "p": [
    [
     "",
     "財務大臣は、通関士がこの法律又は関税法その他関税に関する法令の規定に違反したときは、その通関士に対し、戒告し、一年以内の期間を定めてその者が通関業務に従事することを停止し、又は二年間その者が通関業務に従事することを禁止することができる。",
-    "Khi chuyên viên hải quan vi phạm quy định của Luật này hoặc Luật Hải quan và các văn bản pháp luật khác về hải quan, Bộ trưởng Bộ Tài chính có thể xử lý đối với chuyên viên hải quan đó bằng hình thức khiển trách (戒告), đình chỉ làm công tác nghiệp vụ hải quan trong thời hạn ấn định không quá 1 năm, hoặc cấm làm công tác nghiệp vụ hải quan trong thời hạn 2 năm."
+    "Khi chuyên viên thông quan vi phạm quy định của Luật này hoặc Luật Hải quan và các văn bản pháp luật khác về hải quan, Bộ trưởng Bộ Tài chính có thể xử lý đối với chuyên viên thông quan đó bằng hình thức khiển trách (戒告), đình chỉ làm công tác nghiệp vụ thông quan trong thời hạn ấn định không quá 1 năm, hoặc cấm làm công tác nghiệp vụ thông quan trong thời hạn 2 năm."
    ],
    [
     "２",
@@ -990,7 +990,7 @@
    [
     "",
     "何人も、通関業者又は通関士に第三十四条第一項又は前条第一項に該当する事実があると認めたときは、財務大臣に対し、その事実を申し出て、適当な措置をとるべきことを求めることができる。",
-    "Bất kỳ ai, khi nhận thấy ở doanh nghiệp kinh doanh dịch vụ hải quan hoặc chuyên viên hải quan có sự việc thuộc Khoản 1 Điều 34 hoặc Khoản 1 Điều trước, đều có thể trình báo sự việc đó với Bộ trưởng Bộ Tài chính và yêu cầu áp dụng biện pháp thích hợp."
+    "Bất kỳ ai, khi nhận thấy ở doanh nghiệp kinh doanh dịch vụ thông quan hoặc chuyên viên thông quan có sự việc thuộc Khoản 1 Điều 34 hoặc Khoản 1 Điều trước, đều có thể trình báo sự việc đó với Bộ trưởng Bộ Tài chính và yêu cầu áp dụng biện pháp thích hợp."
    ]
   ]
  },
@@ -1005,7 +1005,7 @@
    [
     "",
     "財務大臣は、第三十四条第一項の規定による処分をしようとするときは、第三十九条第一項の審査委員の意見を、第三十五条第一項の規定による処分をしようとするときは、当該通関士がその業務に従事する通関業者の意見を、それぞれ聴かなければならない。",
-    "Khi dự định ban hành quyết định xử lý theo quy định tại Khoản 1 Điều 34, Bộ trưởng Bộ Tài chính phải lấy ý kiến của Ủy viên thẩm tra nêu tại Khoản 1 Điều 39; khi dự định ban hành quyết định xử lý theo quy định tại Khoản 1 Điều 35, phải lấy ý kiến của doanh nghiệp kinh doanh dịch vụ hải quan nơi chuyên viên hải quan đó đang làm nghiệp vụ."
+    "Khi dự định ban hành quyết định xử lý theo quy định tại Khoản 1 Điều 34, Bộ trưởng Bộ Tài chính phải lấy ý kiến của Ủy viên thẩm tra nêu tại Khoản 1 Điều 39; khi dự định ban hành quyết định xử lý theo quy định tại Khoản 1 Điều 35, phải lấy ý kiến của doanh nghiệp kinh doanh dịch vụ thông quan nơi chuyên viên thông quan đó đang làm nghiệp vụ."
    ],
    [
     "２",
@@ -1025,7 +1025,7 @@
    [
     "",
     "財務大臣は、この法律の適正な実施を確保するため必要があると認めるときは、通関業者から報告を徴し、又はその職員に、通関業者に質問させ、若しくはその業務に関する帳簿書類（その作成又は保存に代えて電磁的記録の作成又は保存がされている場合における当該電磁的記録を含む。）を検査させることができる。",
-    "Khi xét thấy cần thiết để đảm bảo thi hành đúng đắn Luật này, Bộ trưởng Bộ Tài chính có thể yêu cầu doanh nghiệp kinh doanh dịch vụ hải quan báo cáo, hoặc cử công chức của mình chất vấn doanh nghiệp kinh doanh dịch vụ hải quan, hoặc kiểm tra sổ sách chứng từ liên quan đến nghiệp vụ của doanh nghiệp đó (bao gồm cả bản ghi điện tử trong trường hợp bản ghi điện tử được tạo lập hoặc lưu trữ thay cho việc tạo lập hoặc lưu trữ văn bản giấy)."
+    "Khi xét thấy cần thiết để đảm bảo thi hành đúng đắn Luật này, Bộ trưởng Bộ Tài chính có thể yêu cầu doanh nghiệp kinh doanh dịch vụ thông quan báo cáo, hoặc cử công chức của mình chất vấn doanh nghiệp kinh doanh dịch vụ thông quan, hoặc kiểm tra sổ sách chứng từ liên quan đến nghiệp vụ của doanh nghiệp đó (bao gồm cả bản ghi điện tử trong trường hợp bản ghi điện tử được tạo lập hoặc lưu trữ thay cho việc tạo lập hoặc lưu trữ văn bản giấy)."
    ],
    [
     "２",
@@ -1055,7 +1055,7 @@
    [
     "２",
     "審査委員は、通関業務に関し学識経験のある者のうちから委嘱する。",
-    "Ủy viên thẩm tra được ủy nhiệm từ những người có học thức và kinh nghiệm chuyên môn về nghiệp vụ hải quan."
+    "Ủy viên thẩm tra được ủy nhiệm từ những người có học thức và kinh nghiệm chuyên môn về nghiệp vụ thông quan."
    ]
   ]
  },
@@ -1070,12 +1070,12 @@
    [
     "",
     "通関業者でない者は、通関業者という名称を使用してはならない。",
-    "Tổ chức, cá nhân không phải là doanh nghiệp kinh doanh dịch vụ hải quan không được sử dụng danh xưng \"doanh nghiệp kinh doanh dịch vụ hải quan\" (通関業者)."
+    "Tổ chức, cá nhân không phải là doanh nghiệp kinh doanh dịch vụ thông quan không được sử dụng danh xưng \"doanh nghiệp kinh doanh dịch vụ thông quan\" (通関業者)."
    ],
    [
     "２",
     "通関士でない者は、通関士という名称を使用してはならない。",
-    "Người không phải là chuyên viên hải quan không được sử dụng danh xưng \"chuyên viên hải quan\" (通関士)."
+    "Người không phải là chuyên viên thông quan không được sử dụng danh xưng \"chuyên viên thông quan\" (通関士)."
    ]
   ]
  },
@@ -1130,17 +1130,17 @@
    [
     "二",
     "第三条第一項の規定に違反して通関業を営んだ者及び同条第二項（第八条第二項において準用する場合を含む。）の規定により付された条件（第十一条の二第六項の規定により変更され、又は新たに付されたものを含む。以下この号において同じ。）に違反して、当該条件により限定された種類以外の貨物につき、通関業を営んだ者",
-    "Người kinh doanh dịch vụ hải quan vi phạm quy định tại Khoản 1 Điều 3 và người vi phạm điều kiện đính kèm theo quy định tại Khoản 2 Điều đó (bao gồm cả trường hợp áp dụng tương tự tại Khoản 2 Điều 8) (bao gồm cả điều kiện đã được thay đổi hoặc đính kèm mới theo quy định tại Khoản 6 Điều 11-2; sau đây trong điểm này hiểu tương tự) khi kinh doanh dịch vụ hải quan đối với hàng hóa ngoài những chủng loại đã bị giới hạn theo điều kiện đó;"
+    "Người kinh doanh dịch vụ thông quan vi phạm quy định tại Khoản 1 Điều 3 và người vi phạm điều kiện đính kèm theo quy định tại Khoản 2 Điều đó (bao gồm cả trường hợp áp dụng tương tự tại Khoản 2 Điều 8) (bao gồm cả điều kiện đã được thay đổi hoặc đính kèm mới theo quy định tại Khoản 6 Điều 11-2; sau đây trong điểm này hiểu tương tự) khi kinh doanh dịch vụ thông quan đối với hàng hóa ngoài những chủng loại đã bị giới hạn theo điều kiện đó;"
    ],
    [
     "三",
     "第十九条の規定に違反して、通関業務に関して知り得た秘密を他に漏らし、又は盗用した者",
-    "Người vi phạm quy định tại Điều 19, tiết lộ cho người khác hoặc sử dụng trái phép bí mật biết được liên quan đến nghiệp vụ hải quan;"
+    "Người vi phạm quy định tại Điều 19, tiết lộ cho người khác hoặc sử dụng trái phép bí mật biết được liên quan đến nghiệp vụ thông quan;"
    ],
    [
     "四",
     "第三十四条第一項の規定による通関業務の全部又は一部の停止の処分に違反して通関業務を行つた者",
-    "Người thực hiện nghiệp vụ hải quan vi phạm quyết định đình chỉ toàn bộ hoặc một phần nghiệp vụ hải quan theo quy định tại Khoản 1 Điều 34."
+    "Người thực hiện nghiệp vụ thông quan vi phạm quyết định đình chỉ toàn bộ hoặc một phần nghiệp vụ thông quan theo quy định tại Khoản 1 Điều 34."
    ],
    [
     "２",
@@ -1170,7 +1170,7 @@
    [
     "二",
     "第三十五条第一項の規定による通関業務に従事することの停止又は禁止の処分に違反して通関業務に従事した者",
-    "Người làm công tác nghiệp vụ hải quan vi phạm quyết định đình chỉ hoặc cấm làm công tác nghiệp vụ hải quan theo quy định tại Khoản 1 Điều 35."
+    "Người làm công tác nghiệp vụ thông quan vi phạm quyết định đình chỉ hoặc cấm làm công tác nghiệp vụ thông quan theo quy định tại Khoản 1 Điều 35."
    ]
   ]
  },
@@ -1225,7 +1225,7 @@
    [
     "三",
     "第四十条の規定に違反して通関業者又は通関士という名称を使用した者",
-    "Người vi phạm quy định tại Điều 40 sử dụng danh xưng doanh nghiệp kinh doanh dịch vụ hải quan hoặc chuyên viên hải quan."
+    "Người vi phạm quy định tại Điều 40 sử dụng danh xưng doanh nghiệp kinh doanh dịch vụ thông quan hoặc chuyên viên thông quan."
    ]
   ]
  },
@@ -1270,7 +1270,7 @@
    [
     "１０",
     "第二十四条の規定の適用については、旧法に基づく税関貨物取扱人の業務で同条に規定する政令で定める通関業務に相当するものに従事した期間は、通関業者の当該通関業務に従事した期間とみなす。",
-    "Về việc áp dụng quy định tại Điều 24, thời gian làm công tác nghiệp vụ của Người xử lý hàng hóa hải quan căn cứ theo Luật cũ tương đương với nghiệp vụ hải quan do Nghị định Chính phủ quy định nêu tại điều đó được coi là thời gian làm công tác nghiệp vụ hải quan đó tại doanh nghiệp kinh doanh dịch vụ hải quan."
+    "Về việc áp dụng quy định tại Điều 24, thời gian làm công tác nghiệp vụ của Người xử lý hàng hóa hải quan căn cứ theo Luật cũ tương đương với nghiệp vụ thông quan do Nghị định Chính phủ quy định nêu tại điều đó được coi là thời gian làm công tác nghiệp vụ thông quan đó tại doanh nghiệp kinh doanh dịch vụ thông quan."
    ],
    [
     "１２",

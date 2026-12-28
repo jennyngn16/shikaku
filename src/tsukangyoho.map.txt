@@ -1,13 +1,13 @@
 # Từ Nhật | cách đọc (để trống nếu tự đọc được) | các cách dịch trong bản tiếng Việt, ưu tiên từ trái sang
-通関業法|つうかんぎょうほう|Luật Kinh doanh dịch vụ hải quan
-認定通関業者|にんていつうかんぎょうしゃ|Doanh nghiệp kinh doanh dịch vụ hải quan được công nhận ưu tiên
-通関業者|つうかんぎょうしゃ|doanh nghiệp kinh doanh dịch vụ hải quan
-通関業務|つうかんぎょうむ|nghiệp vụ hải quan|hoạt động đó
-通関業|つうかんぎょう|kinh doanh dịch vụ hải quan|dịch vụ hải quan
+通関業法|つうかんぎょうほう|Luật Kinh doanh dịch vụ thông quan
+認定通関業者|にんていつうかんぎょうしゃ|Doanh nghiệp kinh doanh dịch vụ thông quan được công nhận ưu tiên
+通関業者|つうかんぎょうしゃ|doanh nghiệp kinh doanh dịch vụ thông quan
+通関業務|つうかんぎょうむ|nghiệp vụ thông quan|hoạt động đó
+通関業|つうかんぎょう|kinh doanh dịch vụ thông quan|dịch vụ thông quan
 通関手続|つうかんてつづき|thủ tục thông quan
-通関書類|つうかんしょるい|chứng từ hải quan
-通関士試験|つうかんししけん|Kỳ thi Chuyên viên hải quan
-通関士|つうかんし|chuyên viên hải quan
+通関書類|つうかんしょるい|chứng từ thông quan
+通関士試験|つうかんししけん|Kỳ thi Chuyên viên thông quan
+通関士|つうかんし|chuyên viên thông quan
 通関事務|つうかんじむ|công việc thông quan
 通関に関する手続|つうかんにかんするてつづき|thủ tục khác liên quan đến thông quan
 通関に関する事務|つうかんにかんするじむ|công việc hành chính liên quan đến thuế hải quan và thông quan
@@ -50,7 +50,7 @@
 認定|にんてい|công nhận
 輸出|ゆしゅつ|xuất khẩu
 輸入|ゆにゅう|nhập khẩu
-積戻し|つみもどし|tái xuất từ khu ngoại quan
+積戻し|つみもどし|tái xuất hàng nước ngoài
 積込み|つみこみ|bốc xếp
 船用品|せんようひん|vật dụng tàu biển
 機用品|きようひん|vật dụng tàu bay
@@ -257,8 +257,8 @@
 依頼をした者|いらいをしたもの|người ủy thác
 依頼|いらい|ủy thác|yêu cầu
 他人|たにん|người khác
-記名|きめい|ký tên
-更正|こうせい|ấn định điều chỉnh thuế
+記名|きめい|ghi tên
+更正|こうせい|điều chỉnh thuế
 相違|そうい|sự khác biệt
 基因|きいん|xuất phát từ|nguyên nhân dẫn đến|do
 増加|ぞうか|tăng
@@ -358,7 +358,7 @@
 適当な|てきとうな|thích hợp
 付記|ふき|ghi kèm
 徴取|ちょうしゅ|yêu cầu
-報告を徴し|ほうこくをちょうし|yêu cầu doanh nghiệp kinh doanh dịch vụ hải quan báo cáo
+報告を徴し|ほうこくをちょうし|yêu cầu doanh nghiệp kinh doanh dịch vụ thông quan báo cáo
 職員|しょくいん|công chức
 質問|しつもん|chất vấn
 身分を示す証票|みぶんをしめすしょうひょう|giấy chứng nhận nhân thân
@@ -496,6 +496,7 @@
 これら|これら|này|đó
 これに|これに|vào chứng từ đó|đó
 含む|ふくむ|bao gồm
+いずれかに適合しない|いずれかにてきごうしない|không đáp ứng một trong các điểm
 いずれかに|いずれかに|bất kỳ điểm nào|bất kỳ trường hợp nào
 いずれか|いずれか|bất kỳ điểm nào|bất kỳ trường hợp nào
 に係る|にかかる|liên quan đến|đối với|theo|thuộc
