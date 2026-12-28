@@ -582,3 +582,82 @@
 により|により|theo|do|bằng
 よつて|よって|theo|bằng|mà
 してする|してする|gửi|trước|cho
+通関業法施行令|つうかんぎょうほうしこうれい|Nghị định quy định chi tiết thi hành Luật Kinh doanh dịch vụ thông quan
+関税法施行令|かんぜいほうしこうれい|Nghị định quy định chi tiết thi hành Luật Hải quan
+この政令|このせいれい|Nghị định này
+同令|どうれい|Nghị định đó
+許可申請書|きょかしんせいしょ|đơn xin cấp phép
+届出書|とどけでしょ|văn bản thông báo
+届出義務者|とどけでぎむしゃ|Người có nghĩa vụ thông báo
+明細|めいさい|bảng kê chi tiết|chi tiết
+見込み|みこみ|dự kiến
+量|りょう|khối lượng|số lượng
+算出の基礎|さんしゅつのきそ|cơ sở tính toán
+参考となるべき書面|さんこうとなるべきしょめん|tài liệu tham khảo
+参考となるべき事項|さんこうとなるべきじこう|nội dung tham khảo
+年月日|ねんがっぴ|Ngày, tháng, năm|ngày tháng năm
+譲り渡そう|ゆずりわたそう|chuyển nhượng
+譲渡し|ゆずりわたし|chuyển nhượng
+譲り受ける|ゆずりうける|nhận chuyển nhượng
+予定されて|よていされて|dự kiến
+資力|しりょく|năng lực tài chính
+事情|じじょう|tình tiết
+省略|しょうりゃく|lược bỏ
+区分|くぶん|phân loại|phân theo
+個人|こじん|Cá nhân
+代表する|だいひょうする|đại diện
+破産管財人|はさんかんざいにん|Quản tài viên phá sản
+清算人|せいさんにん|Người thanh lý tài sản
+員数|いんずう|số lượng
+数量|すうりょう|số lượng
+特例申告書|とくれいしんこくしょ|Tờ khai đặc lệ
+修正申告書|しゅうせいしんこくしょ|Tờ khai sửa đổi, bổ sung
+更正請求書|こうせいせいきゅうしょ|Đơn yêu cầu điều chỉnh giảm thuế
+範囲|はんい|phạm vi
+品名|ひんめい|tên mặt hàng
+受理番号|じゅりばんごう|số tiếp nhận
+番号|ばんごう|số
+写し|うつし|Bản sao
+受領|じゅりょう|thu nhận
+証する|しょうする|chứng minh
+閉鎖の日|へいさのひ|ngày khóa sổ
+作成の日|さくせいのひ|ngày lập
+三年間|さんねんかん|3 năm
+保管|ほかん|lưu giữ
+追記|ついき|ghi bổ sung
+所要の事項|しょようのじこう|các nội dung cần thiết
+履歴書|りれきしょ|sơ yếu lý lịch
+定期報告書|ていきほうこくしょ|Báo cáo định kỳ
+毎年四月一日|まいとししがつついたち|ngày 01 tháng 4 hằng năm
+翌年三月三十一日|よくねんさんがつさんじゅういちにち|ngày 31 tháng 3 năm sau
+翌年六月三十日|よくねんろくがつさんじゅうにち|ngày 30 tháng 6 năm sau
+翌年|よくねん|năm sau
+事業年度|じぎょうねんど|năm tài chính
+報告期間|ほうこくきかん|kỳ báo cáo
+年度|ねんど|năm tài khóa
+歴年|れきねん|năm dương lịch
+終了する|しゅうりょうする|kết thúc
+支出の総額|ししゅつのそうがく|Tổng chi phí|tổng chi phí
+支出|ししゅつ|khoản chi|chi phí
+内訳|うちわけ|chi tiết
+分別経理|ぶんべつけいり|hạch toán tách biệt
+合理的推定|ごうりてきすいてい|ước tính hợp lý
+末日|まつじつ|ngày cuối cùng
+貸借対照表|たいしゃくたいしょうひょう|bảng cân đối kế toán
+損益計算書|そんえきけいさんしょ|báo cáo kết quả hoạt động kinh doanh
+監督|かんとく|giám sát
+特別の判断|とくべつのはんだん|phán đoán chuyên môn đặc biệt
+機械的事務|きかいてきじむ|công việc mang tính máy móc
+三千円|さんぜんえん|3.000 yên
+二千九百円|にせんきゅうひゃくえん|2.900 yên
+電子情報処理組織|でんしじょうほうしょりそしき|hệ thống xử lý thông tin điện tử
+願書|がんしょ|đơn đăng ký dự thi
+合格証書|ごうかくしょうしょ|giấy chứng nhận thi đỗ
+主たるもの|しゅたるもの|chính
+管轄する|かんかつする|có thẩm quyền quản hạt đối với
+所属する|しょぞくする|trực thuộc
+行使|こうし|thực thi
+対象|たいしょう|đối tượng
+二以上|にいじょう|từ hai
+申出|もうしで|trình báo
+九月一日|くがつついたち|ngày 01 tháng 9

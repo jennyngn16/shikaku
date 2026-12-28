@@ -8,7 +8,7 @@ const yomi=(n,u)=>{const h=Math.floor(n/100),t=Math.floor(n/10)%10,o=n%10;let s=
  if(u=='項'){if(o==1)s=s.replace(/いち$/,'いっ');if(o==8)s=s.replace(/はち$/,'はっ');if(!o&&t)s=s.replace(/じゅう$/,'じゅっ');if(o==6)s=s.replace(/ろく$/,'ろっ')}
  return s+{条:'じょう',項:'こう',号:'ごう','':''}[u]};
 module.exports=(plain,terms)=>{const R=f=>fs.readFileSync(path.join(__dirname,f),'utf8');
- const P=JSON.parse(R('tsukangyoho.pairs.json')),N=JSON.parse(R('tsukangyoho.notes.json'));
+ const LAWS=[['tsukangyoho','通関業法','tsu'],['sekorei','通関業法施行令','rei']],N=JSON.parse(R('tsukangyoho.notes.json'));
  const map={};for(const l of R('tsukangyoho.map.txt').split('\n')){if(!l||l[0]=='#')continue;const[w,r,...v]=l.split('|');map[w]={r,v}}
  const keys=Object.keys(map).sort((a,b)=>b.length-a.length);
  const find=(vi,list)=>{const low=vi.toLowerCase().normalize('NFC');for(const v of list){const n=v.toLowerCase().normalize('NFC');let i=low.indexOf(n);while(i>=0){if(!/\p{L}/u.test(low[i-1]||' ')&&!/[\p{L}\d]/u.test(low[i+n.length]||' '))return vi.normalize('NFC').substr(i,n.length);i=low.indexOf(n,i+1)}}return''};
@@ -21,10 +21,11 @@ module.exports=(plain,terms)=>{const R=f=>fs.readFileSync(path.join(__dirname,f)
    if(m=rest.match(new RegExp(`^第(${K})(条|項|号)(の[二三四五六七八九十]+)?`))){flush();const n=num(m[1]),sub=m[3]?num(m[3].slice(1)):0,law=m[2]=='号'&&/年法律$/.test(s.slice(0,i));
      const v=find(vi,law?[`Luật số ${n}`]:[`${{条:'Điều',項:'Khoản',号:'Điểm'}[m[2]]} ${n}${sub?'-'+sub:''}`]);
      out.push([m[0],'だい'+yomi(n,m[2])+(sub?'の'+yomi(sub,''):''),m[0],v]);v?st.ok++:(st.no++,st.miss[m[0]]=(st.miss[m[0]]||0)+1);i+=m[0].length;continue}
+   if(rest[0]=='法'&&/^法(第|（|施行の日)/.test(rest)&&!/[一-龠]/.test(s[i-1]||'')){flush();const v=find(vi,['Luật']);out.push(['法','ほう','法',v]);v?st.ok++:st.no++;i++;continue}
    const k=keys.find(k=>s.startsWith(k,i));
    if(k){flush();const v=find(vi,map[k].v);if(v)st.ok++;else{st.no++;st.miss[k]=(st.miss[k]||0)+1}out.push([k,/[一-龠々]/.test(k)?map[k].r:'',k,v||'']);i+=k.length;continue}
    buf+=s[i++]}
   flush();const r=[];for(const x of out)if(typeof x=='string'&&typeof r[r.length-1]=='string')r[r.length-1]+=x;else r.push(x);return r};
- const id=no=>no=='附則'?'tsufu':'tsu'+num(no.replace(/第|条.*/g,''))+(/の/.test(no)?'-'+num(no.split('の')[1]):'');
- const laws=P.map(a=>{const i=id(a.no);return{id:i,law:'通関業法',no:a.no,vno:a.vno,jp:a.cap?tok(a.cap,a.vcap):[],t:a.cap,vi:a.vcap||(a.no=='附則'?'Trích lược':'Chế tài xử phạt'),ch:[a.ch,a.sec].filter(Boolean).join('　'),tip:N.tips[i]||'',p:a.p.map(p=>[tok(p[1],p[2]),p[2],p[1],p[0]])}});
+ const id=(pre,no)=>no=='附則'?pre+'fu':pre+num(no.replace(/第|条.*/g,''))+(/の/.test(no)?'-'+num(no.split('の')[1]):'');
+ const laws=LAWS.flatMap(([file,law,pre])=>JSON.parse(R(file+'.pairs.json')).map(a=>{const i=id(pre,a.no);return{id:i,law,no:a.no,vno:a.vno,jp:a.cap?tok(a.cap,a.vcap):[],t:a.cap,vi:a.vcap||(a.no=='附則'?'Trích lược':'Chế tài xử phạt'),ch:[a.ch,a.sec].filter(Boolean).join('　'),tip:N.tips[i]||'',p:a.p.map(p=>[tok(p[1],p[2]),p[2],p[1],p[0]])}}));
  return{laws,map,st}};

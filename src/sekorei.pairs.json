@@ -1,0 +1,477 @@
+[
+ {
+  "no": "第一条",
+  "vno": "Điều 1",
+  "cap": "営業所の新設の許可の申請手続",
+  "vcap": "Thủ tục nộp đơn xin cấp phép thành lập mới văn phòng kinh doanh",
+  "ch": "",
+  "sec": "",
+  "p": [
+   [
+    "",
+    "通関業法（以下「法」という。）第八条第一項の規定による許可を受けようとする通関業者は、次に掲げる事項を記載した許可申請書を財務大臣に提出しなければならない。",
+    "Doanh nghiệp kinh doanh dịch vụ thông quan muốn được cấp phép theo quy định tại Khoản 1 Điều 8 Luật Kinh doanh dịch vụ thông quan (sau đây gọi là \"Luật\") phải nộp đơn xin cấp phép ghi rõ các nội dung sau đây cho Bộ trưởng Bộ Tài chính:"
+   ],
+   [
+    "一",
+    "当該営業所の名称及び所在地",
+    "Tên gọi và địa điểm của văn phòng kinh doanh đó;"
+   ],
+   [
+    "二",
+    "当該営業所の責任者の氏名及び法第十三条の規定により置こうとする通関士の数",
+    "Họ tên người chịu trách nhiệm của văn phòng kinh doanh đó và số lượng chuyên viên thông quan dự kiến bố trí theo quy định tại Điều 13 của Luật;"
+   ],
+   [
+    "三",
+    "当該営業所における通関業務に係る取扱貨物が一定の種類のもののみに限られる場合には当該貨物の種類",
+    "Trường hợp hàng hóa xử lý thuộc nghiệp vụ thông quan tại văn phòng kinh doanh đó chỉ giới hạn ở một số chủng loại nhất định thì ghi rõ chủng loại hàng hóa đó."
+   ],
+   [
+    "２",
+    "前項の許可申請書には、許可を受けようとする営業所において通関業務に従事させようとする者の氏名、その通関業務の用に供される資産の明細並びに当該営業所において行われる見込みの通関業務の量及びその算出の基礎を記載した書面その他参考となるべき書面を添付しなければならない。",
+    "Đơn xin cấp phép nêu tại khoản trước phải đính kèm văn bản ghi rõ họ tên của những người dự kiến được bố trí làm công tác nghiệp vụ thông quan tại văn phòng kinh doanh xin cấp phép, bảng kê chi tiết tài sản được đưa vào phục vụ cho nghiệp vụ thông quan đó, khối lượng nghiệp vụ thông quan dự kiến thực hiện tại văn phòng kinh doanh đó và cơ sở tính toán khối lượng này, cùng các tài liệu tham khảo khác."
+   ]
+  ]
+ },
+ {
+  "no": "第二条",
+  "vno": "Điều 2",
+  "cap": "営業所の届出の手続",
+  "vcap": "Thủ tục thông báo về văn phòng kinh doanh",
+  "ch": "",
+  "sec": "",
+  "p": [
+   [
+    "",
+    "法第九条第一項の規定による届出は、次に掲げる事項を記載した届出書を財務大臣に提出することにより行うものとする。",
+    "Việc thông báo theo quy định tại Khoản 1 Điều 9 của Luật được thực hiện bằng cách nộp văn bản thông báo ghi rõ các nội dung sau đây cho Bộ trưởng Bộ Tài chính:"
+   ],
+   [
+    "一",
+    "当該営業所の名称及び所在地",
+    "Tên gọi và địa điểm của văn phòng kinh doanh đó;"
+   ],
+   [
+    "二",
+    "当該営業所の責任者の氏名及び法第十三条の規定により置こうとする通関士の数",
+    "Họ tên người chịu trách nhiệm của văn phòng kinh doanh đó và số lượng chuyên viên thông quan dự kiến bố trí theo quy định tại Điều 13 của Luật;"
+   ],
+   [
+    "三",
+    "当該営業所における通関業務に係る取扱貨物が一定の種類のもののみに限られる場合には当該貨物の種類",
+    "Trường hợp hàng hóa xử lý thuộc nghiệp vụ thông quan tại văn phòng kinh doanh đó chỉ giới hạn ở một số chủng loại nhất định thì ghi rõ chủng loại hàng hóa đó."
+   ],
+   [
+    "２",
+    "前項の届出書には、届出に係る営業所において通関業務に従事させようとする者の氏名を記載した書面その他参考となるべき書面を添付しなければならない。",
+    "Văn bản thông báo nêu tại khoản trước phải đính kèm văn bản ghi rõ họ tên của những người dự kiến được bố trí làm công tác nghiệp vụ thông quan tại văn phòng kinh doanh theo thông báo và các tài liệu tham khảo khác."
+   ]
+  ]
+ },
+ {
+  "no": "第三条",
+  "vno": "Điều 3",
+  "cap": "通関業の許可を承継することの承認の手続",
+  "vcap": "Thủ tục phê duyệt việc kế thừa giấy phép kinh doanh dịch vụ thông quan",
+  "ch": "",
+  "sec": "",
+  "p": [
+   [
+    "",
+    "法第十一条の二第二項の規定による承認を受けようとする者は、次に掲げる事項を記載した申請書を財務大臣に提出しなければならない。",
+    "Người muốn nhận sự phê duyệt theo quy định tại Khoản 2 Điều 11-2 của Luật phải nộp đơn xin phê duyệt ghi rõ các nội dung sau đây cho Bộ trưởng Bộ Tài chính:"
+   ],
+   [
+    "一",
+    "被相続人である通関業者の氏名及び住所",
+    "Họ tên và địa chỉ của doanh nghiệp kinh doanh dịch vụ thông quan (cá nhân) là người để lại di sản;"
+   ],
+   [
+    "二",
+    "相続があつた年月日",
+    "Ngày, tháng, năm phát sinh thừa kế;"
+   ],
+   [
+    "三",
+    "その他参考となるべき事項",
+    "Các nội dung tham khảo khác."
+   ],
+   [
+    "２",
+    "法第十一条の二第四項の規定による承認を受けようとする者は、次に掲げる事項を記載した申請書を財務大臣に提出しなければならない。",
+    "Đối tượng muốn nhận sự phê duyệt theo quy định tại Khoản 4 Điều 11-2 của Luật phải nộp đơn xin phê duyệt ghi rõ các nội dung sau đây cho Bộ trưởng Bộ Tài chính:"
+   ],
+   [
+    "一",
+    "合併若しくは分割をしようとする通関業者又は当該通関業を譲り渡そうとする通関業者の名称又は氏名及び住所",
+    "Tên gọi hoặc họ tên và địa chỉ của doanh nghiệp kinh doanh dịch vụ thông quan dự kiến thực hiện sáp nhập, hợp nhất hoặc chia, tách, hoặc doanh nghiệp kinh doanh dịch vụ thông quan dự kiến chuyển nhượng hoạt động kinh doanh dịch vụ thông quan đó;"
+   ],
+   [
+    "二",
+    "合併後存続する法人若しくは合併により設立される法人若しくは分割により前号の通関業者の通関業を承継する法人又は当該通関業を譲り受ける者の名称又は氏名及び住所",
+    "Tên gọi hoặc họ tên và địa chỉ của pháp nhân tồn tại sau sáp nhập, pháp nhân được thành lập do hợp nhất, pháp nhân kế thừa hoạt động kinh doanh dịch vụ thông quan của doanh nghiệp kinh doanh dịch vụ thông quan nêu tại điểm trước do chia, tách, hoặc đối tượng nhận chuyển nhượng hoạt động kinh doanh dịch vụ thông quan đó;"
+   ],
+   [
+    "三",
+    "合併若しくは分割又は第一号の通関業者の通関業の譲渡しが予定されている年月日",
+    "Ngày, tháng, năm dự kiến thực hiện việc sáp nhập, hợp nhất, chia, tách hoặc chuyển nhượng hoạt động kinh doanh dịch vụ thông quan của doanh nghiệp kinh doanh dịch vụ thông quan nêu tại Điểm 1;"
+   ],
+   [
+    "四",
+    "その他参考となるべき事項",
+    "Các nội dung tham khảo khác."
+   ],
+   [
+    "３",
+    "前二項に規定する申請書には、当該申請書を提出する者（以下この項において「申請者」という。）の資産の状況を示す書面その他財務省令で定める書面を添付しなければならない。ただし、財務大臣は、申請者の資力その他の事情を勘案してその添付の必要がないと認めるときは、その必要がないと認める書面の添付を省略させることができる。",
+    "Đơn xin phê duyệt quy định tại hai khoản trước phải đính kèm tài liệu thể hiện tình hình tài sản của đối tượng nộp đơn xin phê duyệt đó (sau đây trong khoản này gọi là \"người nộp đơn\") và các tài liệu khác do Thông tư của Bộ Tài chính quy định. Tuy nhiên, khi Bộ trưởng Bộ Tài chính cân nhắc năng lực tài chính và các tình tiết khác của người nộp đơn và xét thấy không cần thiết phải đính kèm, thì có thể cho phép lược bỏ việc đính kèm các tài liệu xét thấy không cần thiết đó."
+   ]
+  ]
+ },
+ {
+  "no": "第四条",
+  "vno": "Điều 4",
+  "cap": "許可の消滅に関する届出義務者",
+  "vcap": "Người có nghĩa vụ thông báo về việc chấm dứt hiệu lực giấy phép",
+  "ch": "",
+  "sec": "",
+  "p": [
+   [
+    "",
+    "法第十二条に規定する政令で定める者は、次の各号に掲げる場合の区分に応じ当該各号に掲げる者とする。",
+    "Người do Nghị định Chính phủ quy định nêu tại Điều 12 của Luật, tùy theo từng trường hợp phân loại tại các điểm sau đây, là người được nêu tương ứng tại từng điểm đó:"
+   ],
+   [
+    "一",
+    "通関業者が通関業を廃止した場合　通関業者であつた個人又は通関業者であつた法人を代表する役員",
+    "Trường hợp doanh nghiệp kinh doanh dịch vụ thông quan chấm dứt hoạt động kinh doanh dịch vụ thông quan: Cá nhân từng là doanh nghiệp kinh doanh dịch vụ thông quan hoặc thành viên ban điều hành đại diện cho pháp nhân từng là doanh nghiệp kinh doanh dịch vụ thông quan;"
+   ],
+   [
+    "二",
+    "通関業者が死亡した場合　相続人",
+    "Trường hợp doanh nghiệp kinh doanh dịch vụ thông quan (cá nhân) qua đời: Người thừa kế;"
+   ],
+   [
+    "三",
+    "通関業者が破産手続開始の決定を受けた場合　破産管財人",
+    "Trường hợp doanh nghiệp kinh doanh dịch vụ thông quan nhận quyết định mở thủ tục phá sản: Quản tài viên phá sản (破産管財人);"
+   ],
+   [
+    "四",
+    "通関業者である法人が合併により解散した場合　通関業者であつた法人を代表する役員であつた者",
+    "Trường hợp pháp nhân là doanh nghiệp kinh doanh dịch vụ thông quan giải thể do sáp nhập hoặc hợp nhất: Người từng là thành viên ban điều hành đại diện cho pháp nhân từng là doanh nghiệp kinh doanh dịch vụ thông quan;"
+   ],
+   [
+    "五",
+    "通関業者である法人が合併又は破産手続開始の決定以外の理由により解散した場合　清算人",
+    "Trường hợp pháp nhân là doanh nghiệp kinh doanh dịch vụ thông quan giải thể vì lý do khác ngoài sáp nhập, hợp nhất hoặc quyết định mở thủ tục phá sản: Người thanh lý tài sản (清算人)."
+   ]
+  ]
+ },
+ {
+  "no": "第五条",
+  "vno": "Điều 5",
+  "cap": "通関士の設置",
+  "vcap": "Bố trí chuyên viên thông quan",
+  "ch": "",
+  "sec": "",
+  "p": [
+   [
+    "",
+    "通関業者は、法第十三条の規定により通関士を置かなければならないこととされる営業所ごとに、通関業務に係る貨物の数量及び種類並びに次条に規定する通関書類の数、種類及び内容に応じて必要な員数の通関士を置かなければならない。",
+    "Tại từng văn phòng kinh doanh bắt buộc phải bố trí chuyên viên thông quan theo quy định tại Điều 13 của Luật, doanh nghiệp kinh doanh dịch vụ thông quan phải bố trí đủ số lượng chuyên viên thông quan cần thiết tương ứng với số lượng và chủng loại hàng hóa thuộc nghiệp vụ thông quan, cũng như số lượng, chủng loại và nội dung của các chứng từ thông quan quy định tại Điều tiếp theo."
+   ]
+  ]
+ },
+ {
+  "no": "第六条",
+  "vno": "Điều 6",
+  "cap": "通関士の審査を要する通関書類等",
+  "vcap": "Chứng từ thông quan, v.v. cần có sự thẩm định của chuyên viên thông quan",
+  "ch": "",
+  "sec": "",
+  "p": [
+   [
+    "",
+    "法第十四条に規定する政令で定める通関書類は、次に掲げる書類とする。",
+    "Các chứng từ thông quan do Nghị định Chính phủ quy định nêu tại Điều 14 của Luật là các chứng từ dưới đây:"
+   ],
+   [
+    "一",
+    "法第二条第一号イの（１）の（一）から（五）までに掲げる申告又は申請に係る申告書及び申請書",
+    "Tờ khai và đơn xin phép liên quan đến việc khai báo hoặc xin phép nêu từ tiểu mục (i) [（一）] đến tiểu mục (v) [（五）] tiết (1) mục a Điểm 1 Điều 2 của Luật;"
+   ],
+   [
+    "二",
+    "法第二条第一号イの（２）に掲げる不服申立てに係る不服申立書",
+    "Đơn khiếu nại hành chính liên quan đến việc khiếu nại hành chính nêu tại tiết (2) mục a Điểm 1 Điều 2 của Luật;"
+   ],
+   [
+    "三",
+    "関税法（昭和二十九年法律第六十一号）第七条の二第一項に規定する特例申告書",
+    "Tờ khai đặc lệ (特例申告書) quy định tại Khoản 1 Điều 7-2 Luật Hải quan (Luật số 61 năm Chiêu Hòa thứ 29 [1954]);"
+   ],
+   [
+    "四",
+    "関税法施行令（昭和二十九年政令第百五十号）第四条の十六第一項に規定する修正申告書及び同令第四条の十七第一項に規定する更正請求書",
+    "Tờ khai sửa đổi, bổ sung (修正申告書) quy định tại Khoản 1 Điều 4-16 Nghị định quy định chi tiết thi hành Luật Hải quan (Nghị định số 150 năm Chiêu Hòa thứ 29 [1954]) và Đơn yêu cầu điều chỉnh giảm thuế (更正請求書) quy định tại Khoản 1 Điều 4-17 Nghị định đó."
+   ]
+  ]
+ },
+ {
+  "no": "第七条",
+  "vno": "Điều 7",
+  "cap": "通知を要する検査の範囲",
+  "vcap": "Phạm vi kiểm tra cần phải thông báo",
+  "ch": "",
+  "sec": "",
+  "p": [
+   [
+    "",
+    "法第十六条に規定する政令で定める検査は、次に掲げる検査とする。",
+    "Các hoạt động kiểm tra do Nghị định Chính phủ quy định nêu tại Điều 16 của Luật là các hoạt động kiểm tra dưới đây:"
+   ],
+   [
+    "一",
+    "関税法第七十五条において準用する同法第六十七条の検査",
+    "Kiểm tra theo Điều 67 Luật Hải quan được áp dụng tương tự tại Điều 75 Luật đó;"
+   ],
+   [
+    "二",
+    "関税法第四十三条の四第一項（同法第六十一条の四及び第六十二条の十五において準用する場合を含む。）の検査",
+    "Kiểm tra theo Khoản 1 Điều 43-4 Luật Hải quan (bao gồm cả trường hợp áp dụng tương tự tại Điều 61-4 và Điều 62-15 Luật đó);"
+   ],
+   [
+    "三",
+    "関税法第六十二条の三第二項の検査",
+    "Kiểm tra theo Khoản 2 Điều 62-3 Luật Hải quan."
+   ]
+  ]
+ },
+ {
+  "no": "第八条",
+  "vno": "Điều 8",
+  "cap": "記帳及び書類の保存",
+  "vcap": "Ghi sổ và lưu trữ chứng từ",
+  "ch": "",
+  "sec": "",
+  "p": [
+   [
+    "",
+    "法第二十二条第一項に規定する帳簿には、通関業者の通関業務を行う営業所ごとに、その営業所において取り扱つた通関業務（法第七条に規定する関連業務を含む。以下この条及び第十条において同じ。）の種類に応じ、その取り扱つた件数及び受ける料金を記載するとともに、その一件ごとに、依頼者の氏名又は名称、貨物の品名及び数量、通関業務に係る申告書、申請書、不服申立書その他これらに準ずる書類の税関官署又は財務大臣への提出年月日、その受理番号、通関業務につき受ける料金の額その他参考となるべき事項を記載しなければならない。",
+    "Trong sổ sách quy định tại Khoản 1 Điều 22 của Luật, theo từng văn phòng kinh doanh thực hiện nghiệp vụ thông quan của doanh nghiệp kinh doanh dịch vụ thông quan, phải ghi chép số lượng vụ việc đã xử lý và mức phí được nhận tương ứng với từng loại hình nghiệp vụ thông quan đã xử lý tại văn phòng kinh doanh đó (bao gồm cả nghiệp vụ liên quan quy định tại Điều 7 của Luật; sau đây trong Điều này và Điều 10 hiểu tương tự); đồng thời, đối với từng vụ việc cụ thể, phải ghi rõ họ tên hoặc tên gọi của khách hàng ủy thác, tên mặt hàng và số lượng hàng hóa, ngày tháng năm nộp tờ khai, đơn xin phép, đơn khiếu nại hành chính và các chứng từ tương tự khác liên quan đến nghiệp vụ thông quan cho cơ quan hải quan hoặc Bộ trưởng Bộ Tài chính, số tiếp nhận của chứng từ đó, mức phí được nhận đối với nghiệp vụ thông quan và các nội dung tham khảo khác."
+   ],
+   [
+    "２",
+    "法第二十二条第一項に規定する通関業務に関する書類は、次に掲げる書類とする。",
+    "Các chứng từ liên quan đến nghiệp vụ thông quan quy định tại Khoản 1 Điều 22 của Luật là các chứng từ dưới đây:"
+   ],
+   [
+    "一",
+    "通関業務に関し税関官署又は財務大臣に提出した申告書、申請書、不服申立書その他これらに準ずる書類の写し",
+    "Bản sao của tờ khai, đơn xin phép, đơn khiếu nại hành chính và các chứng từ tương tự khác đã nộp cho cơ quan hải quan hoặc Bộ trưởng Bộ Tài chính liên quan đến nghiệp vụ thông quan;"
+   ],
+   [
+    "二",
+    "通関業務に関し、依頼者から依頼を受けたことを証する書類",
+    "Chứng từ chứng minh việc đã nhận ủy thác từ khách hàng liên quan đến nghiệp vụ thông quan;"
+   ],
+   [
+    "三",
+    "通関業務に関する料金の受領を証する書類の写し",
+    "Bản sao của chứng từ chứng minh việc đã thu nhận phí liên quan đến nghiệp vụ thông quan."
+   ],
+   [
+    "３",
+    "前二項に規定する帳簿及び書類は、それぞれその閉鎖の日又は作成の日後三年間保存しなければならない。",
+    "Sổ sách và chứng từ quy định tại hai khoản trước phải được lưu trữ trong thời hạn 3 năm kể từ sau ngày khóa sổ hoặc ngày lập chứng từ tương ứng."
+   ],
+   [
+    "４",
+    "第一項の規定による通関業務一件ごとの明細の記載は、通関業者が保管する第二項第一号に掲げる書類に所要の事項を追記することによつてすることができる。",
+    "Việc ghi chép chi tiết từng vụ việc nghiệp vụ thông quan theo quy định tại Khoản 1 có thể được thực hiện bằng cách ghi bổ sung các nội dung cần thiết vào các chứng từ nêu tại Điểm 1 Khoản 2 do doanh nghiệp kinh doanh dịch vụ thông quan lưu giữ."
+   ]
+  ]
+ },
+ {
+  "no": "第九条",
+  "vno": "Điều 9",
+  "cap": "従業者等に関する届出",
+  "vcap": "Thông báo liên quan đến nhân viên, v.v.",
+  "ch": "",
+  "sec": "",
+  "p": [
+   [
+    "",
+    "法第二十二条第二項の規定による届出（法第十二条第一号の規定による営業所の責任者の変更に係る届出を含む。）は、通関業務を担当する役員（通関業者が法人である場合に限る。）、通関業務を行なう営業所の責任者、通関士及びその他の通関業務の従業者に区分し、かつ、当該役員以外の者にあつては各営業所ごとに、新たにこれらの者が置かれた場合又はその後これらの者でなくなつた場合その他これらの者の区分の間に異動があつた場合に、そのつど、これらの者の氏名及びその異動の内容その他参考となるべき事項を記載した届出書を提出することによつてしなければならない。",
+    "Việc thông báo theo quy định tại Khoản 2 Điều 22 của Luật (bao gồm cả thông báo về việc thay đổi người chịu trách nhiệm của văn phòng kinh doanh theo quy định tại Điểm 1 Điều 12 của Luật) phải được phân loại thành: thành viên ban điều hành phụ trách nghiệp vụ thông quan (chỉ giới hạn ở trường hợp doanh nghiệp kinh doanh dịch vụ thông quan là pháp nhân), người chịu trách nhiệm của văn phòng kinh doanh thực hiện nghiệp vụ thông quan, chuyên viên thông quan và các nhân viên khác làm công tác nghiệp vụ thông quan; đồng thời, đối với những người không phải là thành viên ban điều hành nói trên thì phân theo từng văn phòng kinh doanh; mỗi khi có người mới được bố trí vào các vị trí này, hoặc sau đó không còn giữ các vị trí này nữa, hoặc có sự biến động khác giữa các nhóm phân loại của những người này, thì ngay tại từng lần phát sinh đều phải thực hiện bằng cách nộp văn bản thông báo ghi rõ họ tên của những người này, nội dung biến động và các nội dung tham khảo khác."
+   ],
+   [
+    "２",
+    "前項の者が新たに置かれた場合に提出する同項の届出書には、その者の履歴書その他参考となるべき書面を添附しなければならない。",
+    "Văn bản thông báo nêu tại khoản trước được nộp trong trường hợp có người nêu tại khoản trước mới được bố trí phải đính kèm sơ yếu lý lịch của người đó và các tài liệu tham khảo khác."
+   ]
+  ]
+ },
+ {
+  "no": "第十条",
+  "vno": "Điều 10",
+  "cap": "定期報告書",
+  "vcap": "Báo cáo định kỳ",
+  "ch": "",
+  "sec": "",
+  "p": [
+   [
+    "",
+    "法第二十二条第三項に規定する報告書には、毎年四月一日から翌年三月三十一日までの間に終了する通関業者の事業年度（当該期間内に二以上の事業年度が終了するときは、これらを通じた期間とし、個人である通関業者については、歴年とする。以下この条において「報告期間」という。）ごとに、次に掲げる事項を記載し、翌年六月三十日までにこれを提出しなければならない。",
+    "Trong báo cáo quy định tại Khoản 3 Điều 22 của Luật, theo từng năm tài chính của doanh nghiệp kinh doanh dịch vụ thông quan kết thúc trong khoảng thời gian từ ngày 01 tháng 4 hằng năm đến ngày 31 tháng 3 năm sau (khi có từ hai năm tài chính trở lên kết thúc trong khoảng thời gian đó thì tính gộp chung suốt các kỳ đó; đối với doanh nghiệp kinh doanh dịch vụ thông quan là cá nhân thì tính theo năm dương lịch; sau đây trong Điều này gọi là \"kỳ báo cáo\"), phải ghi rõ các nội dung dưới đây và nộp chậm nhất vào ngày 30 tháng 6 năm sau:"
+   ],
+   [
+    "一",
+    "報告期間中に取り扱つた通関業務についての種類別の件数及び受ける料金の額",
+    "Số lượng vụ việc theo từng loại hình và mức phí được nhận đối với nghiệp vụ thông quan đã xử lý trong kỳ báo cáo;"
+   ],
+   [
+    "二",
+    "報告期間中における通関業務に関する支出の総額及びその内訳（帳簿上当該支出を分別経理していないときは、合理的推定を加えて計算した支出の総額及びその内訳並びにその計算の基礎）",
+    "Tổng chi phí liên quan đến nghiệp vụ thông quan trong kỳ báo cáo và chi tiết các khoản chi đó (khi trên sổ sách kế toán không hạch toán tách biệt các khoản chi phí đó thì ghi tổng chi phí và chi tiết các khoản chi được tính toán có kèm theo ước tính hợp lý, cùng với cơ sở tính toán đó);"
+   ],
+   [
+    "三",
+    "報告期間の末日における通関業務の用に供される資産の明細",
+    "Bảng kê chi tiết tài sản được đưa vào phục vụ cho nghiệp vụ thông quan tại ngày cuối cùng của kỳ báo cáo;"
+   ],
+   [
+    "四",
+    "その他参考となるべき事項",
+    "Các nội dung tham khảo khác."
+   ],
+   [
+    "２",
+    "法人である通関業者が提出する前項の報告書には、報告期間に係る事業年度の貸借対照表及び損益計算書を添附しなければならない。",
+    "Báo cáo nêu tại khoản trước do doanh nghiệp kinh doanh dịch vụ thông quan là pháp nhân nộp phải đính kèm bảng cân đối kế toán và báo cáo kết quả hoạt động kinh doanh của năm tài chính tương ứng với kỳ báo cáo."
+   ]
+  ]
+ },
+ {
+  "no": "第十一条",
+  "vno": "Điều 11",
+  "cap": "試験科目の一部免除に係る業務等の範囲",
+  "vcap": "Phạm vi nghiệp vụ, v.v. liên quan đến việc miễn một phần môn thi",
+  "ch": "",
+  "sec": "",
+  "p": [
+   [
+    "",
+    "法第二十四条第一号に規定する政令で定める業務又は事務は、通関業者の通関業務又は税関の事務及びその監督に係る事務で、特別の判断を要しない機械的事務以外のものとする。",
+    "Nghiệp vụ hoặc công việc hành chính do Nghị định Chính phủ quy định nêu tại Điểm 1 Điều 24 của Luật là nghiệp vụ thông quan tại doanh nghiệp kinh doanh dịch vụ thông quan hoặc công việc hành chính của cơ quan hải quan và công việc liên quan đến giám sát hoạt động đó, không phải là các công việc mang tính máy móc không đòi hỏi sự phán đoán chuyên môn đặc biệt."
+   ],
+   [
+    "２",
+    "法第二十四条第二号に規定する政令で定める業務又は事務は、通関業者の通関業務又は税関における貨物の通関事務（その監督に係る事務を含む。）で、特別の判断を要しない機械的事務以外のものとする。",
+    "Nghiệp vụ hoặc công việc hành chính do Nghị định Chính phủ quy định nêu tại Điểm 2 Điều 24 của Luật là nghiệp vụ thông quan tại doanh nghiệp kinh doanh dịch vụ thông quan hoặc công việc thông quan hàng hóa tại cơ quan hải quan (bao gồm cả công việc liên quan đến giám sát hoạt động đó), không phải là các công việc mang tính máy móc không đòi hỏi sự phán đoán chuyên môn đặc biệt."
+   ]
+  ]
+ },
+ {
+  "no": "第十二条",
+  "vno": "Điều 12",
+  "cap": "受験手数料の額",
+  "vcap": "Mức lệ phí dự thi",
+  "ch": "",
+  "sec": "",
+  "p": [
+   [
+    "",
+    "法第二十六条第一項に規定する政令で定める額は、三千円とする。ただし、電子情報処理組織による輸出入等関連業務の処理等に関する法律（昭和五十二年法律第五十四号）第二条第一号（定義）に規定する電子情報処理組織を使用して通関士試験を受けるための願書を提出する場合にあつては、二千九百円とする。",
+    "Mức lệ phí do Nghị định Chính phủ quy định nêu tại Khoản 1 Điều 26 của Luật là 3.000 yên. Tuy nhiên, đối với trường hợp nộp đơn đăng ký dự thi Kỳ thi Chuyên viên thông quan bằng cách sử dụng hệ thống xử lý thông tin điện tử quy định tại Điểm 1 Điều 2 (Giải thích từ ngữ) của Luật về Xử lý các nghiệp vụ liên quan đến xuất nhập khẩu, v.v. bằng hệ thống xử lý thông tin điện tử (Luật số 54 năm Chiêu Hòa thứ 52 [1977]), mức lệ phí là 2.900 yên."
+   ]
+  ]
+ },
+ {
+  "no": "第十三条",
+  "vno": "Điều 13",
+  "cap": "通関士の確認に係る届出事項",
+  "vcap": "Nội dung thông báo liên quan đến việc xác nhận chuyên viên thông quan",
+  "ch": "",
+  "sec": "",
+  "p": [
+   [
+    "",
+    "法第三十一条第一項に規定する政令で定める事項は、通関士として通関業務に従事させようとする者の通関士試験合格の年度及びその合格証書の番号その他参考となるべき事項とする。",
+    "Các nội dung do Nghị định Chính phủ quy định nêu tại Khoản 1 Điều 31 của Luật là năm tài khóa thi đỗ Kỳ thi Chuyên viên thông quan, số giấy chứng nhận thi đỗ của người dự kiến được bố trí làm công tác nghiệp vụ thông quan với tư cách chuyên viên thông quan và các nội dung tham khảo khác."
+   ],
+   [
+    "２",
+    "法第三十一条第一項の規定による届出に関する書面には、当該届出に係る者が同条第二項第一号及び第二号の規定に該当しないことを証する書面その他参考となるべき書面を添附しなければならない。",
+    "Văn bản liên quan đến việc thông báo theo quy định tại Khoản 1 Điều 31 của Luật phải đính kèm tài liệu chứng minh người theo thông báo đó không thuộc quy định tại Điểm 1 và Điểm 2 Khoản 2 Điều đó, cùng các tài liệu tham khảo khác."
+   ]
+  ]
+ },
+ {
+  "no": "第十四条",
+  "vno": "Điều 14",
+  "cap": "権限の委任",
+  "vcap": "Ủy quyền thẩm quyền",
+  "ch": "",
+  "sec": "",
+  "p": [
+   [
+    "",
+    "法に規定する財務大臣の権限のうち、次の各号に掲げるものは、当該各号に定める税関長に委任されるものとする。",
+    "Trong số các thẩm quyền của Bộ trưởng Bộ Tài chính quy định tại Luật, các thẩm quyền nêu tại từng điểm dưới đây được ủy quyền cho Cục trưởng Hải quan quy định tương ứng tại từng điểm đó:"
+   ],
+   [
+    "一",
+    "法第三条第一項及び第二項（同条第一項の許可に際し条件を付する場合に限る。）の規定、法第四条第一項の規定、法第五条の規定並びに法第六条の規定による権限　法第三条第一項の許可を受けようとする者が通関業務を行おうとする営業所の所在地（当該営業所が二以上ある場合には、主たるものの所在地）を管轄する税関長",
+    "Thẩm quyền theo quy định tại Khoản 1 và Khoản 2 Điều 3 (chỉ giới hạn ở trường hợp đính kèm điều kiện ngay khi cấp phép theo Khoản 1 Điều đó), quy định tại Khoản 1 Điều 4, quy định tại Điều 5 và quy định tại Điều 6 của Luật: Cục trưởng Hải quan có thẩm quyền quản hạt đối với địa điểm đặt văn phòng kinh doanh nơi đối tượng muốn xin cấp phép theo Khoản 1 Điều 3 của Luật dự kiến thực hiện nghiệp vụ thông quan (trường hợp có từ hai văn phòng kinh doanh trở lên thì là địa điểm đặt văn phòng kinh doanh chính);"
+   ],
+   [
+    "二",
+    "法第三条第二項（同条第一項の許可後に条件を付する場合に限り、法第八条第二項において準用する場合を含む。）及び第四項（法第八条第二項において準用する場合を含む。）の規定、法第八条第一項の規定、同条第二項において準用する法第五条の規定、法第九条第一項の規定、法第十条第二項の規定、法第十一条の規定、法第十二条の規定、法第二十二条第二項及び第三項の規定、法第三十一条第一項の規定、法第三十三条の二の規定、法第三十四条第一項及び第二項（法第三十五条第二項において準用する場合を含む。）の規定、法第三十五条第一項の規定、法第三十七条の規定、法第三十八条第一項の規定並びに法第三十九条第一項の規定による権限　当該権限の行使の対象となる者が通関業務を行う営業所の所在地（当該営業所が二以上ある場合には、主たるものの所在地）を管轄する税関長（以下この条において「二号税関長」という。）",
+    "Thẩm quyền theo quy định tại Khoản 2 (chỉ giới hạn ở trường hợp đính kèm điều kiện sau khi đã cấp phép theo Khoản 1 Điều đó, bao gồm cả trường hợp áp dụng tương tự tại Khoản 2 Điều 8 của Luật) và Khoản 4 (bao gồm cả trường hợp áp dụng tương tự tại Khoản 2 Điều 8 của Luật) Điều 3, quy định tại Khoản 1 Điều 8, quy định tại Điều 5 của Luật được áp dụng tương tự tại Khoản 2 Điều 8, quy định tại Khoản 1 Điều 9, quy định tại Khoản 2 Điều 10, quy định tại Điều 11, quy định tại Điều 12, quy định tại Khoản 2 và Khoản 3 Điều 22, quy định tại Khoản 1 Điều 31, quy định tại Điều 33-2, quy định tại Khoản 1 và Khoản 2 Điều 34 (bao gồm cả trường hợp áp dụng tương tự tại Khoản 2 Điều 35 của Luật), quy định tại Khoản 1 Điều 35, quy định tại Điều 37, quy định tại Khoản 1 Điều 38 và quy định tại Khoản 1 Điều 39 của Luật: Cục trưởng Hải quan có thẩm quyền quản hạt đối với địa điểm đặt văn phòng kinh doanh nơi đối tượng chịu sự thực thi thẩm quyền đó đang thực hiện nghiệp vụ thông quan (trường hợp có từ hai văn phòng kinh doanh trở lên thì là địa điểm đặt văn phòng kinh doanh chính) (sau đây trong Điều này gọi là \"Cục trưởng Hải quan Điểm 2\");"
+   ],
+   [
+    "三",
+    "法第十一条の二第二項から第六項までの規定による権限　同条第一項又は第四項に規定する通関業者に係る二号税関長",
+    "Thẩm quyền theo quy định từ Khoản 2 đến Khoản 6 Điều 11-2 của Luật: Cục trưởng Hải quan Điểm 2 tương ứng với doanh nghiệp kinh doanh dịch vụ thông quan quy định tại Khoản 1 hoặc Khoản 4 Điều đó;"
+   ],
+   [
+    "四",
+    "法第十一条の二第七項の規定による権限　同条第二項又は第四項の規定による承認をした税関長",
+    "Thẩm quyền theo quy định tại Khoản 7 Điều 11-2 của Luật: Cục trưởng Hải quan đã thực hiện phê duyệt theo quy định tại Khoản 2 hoặc Khoản 4 Điều đó;"
+   ],
+   [
+    "五",
+    "法第三十六条の規定による権限　同条の規定による申出の対象となる者に係る二号税関長",
+    "Thẩm quyền theo quy định tại Điều 36 của Luật: Cục trưởng Hải quan Điểm 2 tương ứng với đối tượng bị trình báo theo quy định tại Điều đó."
+   ],
+   [
+    "２",
+    "前項（第一号に係る部分に限る。）の規定により税関長に委任された権限のうち、通関業務を行う営業所であつて同号に定める税関長以外の税関長の所属する税関の管轄区域内にあるものに係る法第五条の規定による権限については、当該営業所の所在地を管轄する税関長も行うことができる。",
+    "Trong số các thẩm quyền được ủy quyền cho Cục trưởng Hải quan theo quy định tại khoản trước (chỉ giới hạn ở phần liên quan đến Điểm 1), đối với thẩm quyền theo quy định tại Điều 5 của Luật liên quan đến văn phòng kinh doanh thực hiện nghiệp vụ thông quan nằm trong khu vực quản hạt của Cục Hải quan trực thuộc Cục trưởng Hải quan khác không phải là Cục trưởng Hải quan quy định tại điểm đó, thì Cục trưởng Hải quan có thẩm quyền quản hạt đối với địa điểm đặt văn phòng kinh doanh đó cũng có thể thực hiện."
+   ],
+   [
+    "３",
+    "第一項（第二号に係る部分に限る。）の規定により税関長に委任された権限のうち、通関業務を行う営業所であつて二号税関長以外の税関長の所属する税関の管轄区域内にあるものに係る法第八条第一項の規定、同条第二項において準用する法第三条第二項及び第四項並びに法第五条の規定、法第九条第一項の規定、法第十二条の規定、法第二十二条第二項の規定、法第三十一条第一項の規定並びに法第三十八条第一項の規定による権限については、当該営業所の所在地を管轄する税関長も行うことができる。",
+    "Trong số các thẩm quyền được ủy quyền cho Cục trưởng Hải quan theo quy định tại Khoản 1 (chỉ giới hạn ở phần liên quan đến Điểm 2), đối với thẩm quyền theo quy định tại Khoản 1 Điều 8 của Luật, quy định tại Khoản 2 và Khoản 4 Điều 3 cũng như Điều 5 của Luật được áp dụng tương tự tại Khoản 2 Điều 8, quy định tại Khoản 1 Điều 9, quy định tại Điều 12, quy định tại Khoản 2 Điều 22, quy định tại Khoản 1 Điều 31 và quy định tại Khoản 1 Điều 38 của Luật liên quan đến văn phòng kinh doanh thực hiện nghiệp vụ thông quan nằm trong khu vực quản hạt của Cục Hải quan trực thuộc Cục trưởng Hải quan khác không phải là Cục trưởng Hải quan Điểm 2, thì Cục trưởng Hải quan có thẩm quyền quản hạt đối với địa điểm đặt văn phòng kinh doanh đó cũng có thể thực hiện."
+   ]
+  ]
+ },
+ {
+  "no": "附則",
+  "vno": "Điều khoản bổ sung",
+  "cap": "",
+  "vcap": "",
+  "ch": "附則",
+  "sec": "",
+  "p": [
+   [
+    "１",
+    "この政令は、法施行の日（昭和四十二年九月一日）から施行する。",
+    "Nghị định này có hiệu lực kể từ ngày Luật có hiệu lực (ngày 01 tháng 9 năm Chiêu Hòa thứ 42 [1967])."
+   ]
+  ]
+ }
+]

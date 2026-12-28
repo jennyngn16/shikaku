@@ -4,11 +4,11 @@ Web học thi tsukanshi (通関士) qua truyện ngắn công sở: đọc truy�
 
 Web tĩnh, mở `index.html` qua GitHub Pages (nhánh `main`, thư mục gốc).
 
-Nội dung hiện là bản mẫu: truyện và câu hỏi tự soạn theo dạng đề. 通関業法 đã có đủ bản gốc và bản dịch; 関税法 mới có một điều mẫu.
+Nội dung hiện là bản mẫu: truyện và câu hỏi tự soạn theo dạng đề. 通関業法 và 通関業法施行令 đã có đủ bản gốc và bản dịch; 関税法 mới có một điều mẫu.
 
 ## Sửa nội dung
 
-Luật 通関業法 nằm trong ba file:
+Luật 通関業法 nằm trong ba file (通関業法施行令 tương tự, với `src/sekorei.ja.txt` và `src/sekorei.vi.txt`):
 
 - `src/tsukangyoho.ja.txt`: bản gốc.
 - `src/tsukangyoho.vi.txt`: bản dịch. Sửa xong thì chạy `python3 src/pair.py` để ghép lại từng đoạn.
