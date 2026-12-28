@@ -31,7 +31,7 @@ K.builder({dicPath:path.join(__dirname,'../node_modules/kuromoji/dict')}).build(
   const h=l.slice(0,2);
   if(h=='Q '){const p=l.slice(2).split('|').map(x=>x.trim());q={id:p[0],ep:p[1]||'',type:p[2],topic:p[3],subj:p[4]||({s1:1,s2:2,s3:2}[p[1].slice(0,2)]),de:p[5]||'',year:p[6]||'',s:'',o:[],e:''};qs.push(q);last='s'}
   else if(h=='S '){q.s=l.slice(2);last='s'}
-  else if(/^o[+-]? /.test(l)){extra=q.de?Object.keys(LW).sort((a,b)=>b.length-a.length):[];const p=l.replace(/^o[+-]? /,'').split('||').map(x=>x.trim());if(l[1]=='+')(q.a=q.a||[]).push(q.o.length);q.o.push([tok(p[0]),p[1]||'',p[2]||'']);last='o'}
+  else if(/^o[+-]? /.test(l)){extra=q.de?Object.keys(LW).sort((a,b)=>b.length-a.length):[];const p=l.replace(/^o[+-]? /,'').split('||').map(x=>x.trim());if(l[1]=='+')(q.a=q.a||[]).push(q.o.length);q.o.push([tok(p[0]),p[1]||'',(p[2]||'').replace(/\\n/g,'\n')]);last='o'}
   else if(h=='A '){const a=l.slice(2).trim();if(q.type=='cloze'){q.a={};for(const x of a.split(',')){const[k,v]=x.split('=');q.a[k]=+v-1}}else if(q.type=='calc')q.a=+a;else q.a=a?a.split(',').map(x=>+x-1):[]}
   else if(h=='E ')q.e=l.slice(2).replace(/\\n/g,'\n');
   else if(last=='s')q.s+='\n'+l; else throw l}

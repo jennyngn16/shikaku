@@ -1,6 +1,6 @@
 通関業法	つうかんぎょうほう	Luật Kinh doanh dịch vụ thông quan	T
-通関業者	つうかんぎょうしゃ	đại lý thông quan (đã có giấy phép)	T
-認定通関業者	にんていつうかんぎょうしゃ	đại lý thông quan được chứng nhận (AEO)	T
+通関業者	つうかんぎょうしゃ	doanh nghiệp kinh doanh dịch vụ thông quan	T
+認定通関業者	にんていつうかんぎょうしゃ	doanh nghiệp kinh doanh dịch vụ thông quan được công nhận ưu tiên (AEO)	T
 通関業許可書	つうかんぎょうきょかしょ	giấy phép kinh doanh thông quan	T
 通関業	つうかんぎょう	kinh doanh dịch vụ thông quan	T
 通関業務	つうかんぎょうむ	nghiệp vụ thông quan	T
@@ -43,14 +43,14 @@
 輸入港	ゆにゅうこう	cảng nhập	T
 輸入許可	ゆにゅうきょか	giấy phép (cho phép) nhập khẩu	T
 輸入取引	ゆにゅうとりひき	giao dịch nhập khẩu	T
-指定保税地域	していほぜいちいき	khu bảo thuế chỉ định	T
-総合保税地域	そうごうほぜいちいき	khu bảo thuế tổng hợp	T
-保税地域	ほぜいちいき	khu vực bảo thuế	T
-保税蔵置場	ほぜいぞうちじょう	kho bảo thuế	T
-保税工場	ほぜいこうじょう	nhà máy bảo thuế	T
-保税展示場	ほぜいてんじじょう	khu triển lãm bảo thuế	T
-保税運送	ほぜいうんそう	vận chuyển bảo thuế	T
-蔵入承認	くらいれしょうにん	chấp thuận gửi kho bảo thuế quá 3 tháng	T
+指定保税地域	していほぜいちいき	khu ngoại quan chỉ định	T
+総合保税地域	そうごうほぜいちいき	khu ngoại quan tổng hợp	T
+保税地域	ほぜいちいき	khu vực ngoại quan	T
+保税蔵置場	ほぜいぞうちじょう	kho ngoại quan	T
+保税工場	ほぜいこうじょう	nhà máy ngoại quan	T
+保税展示場	ほぜいてんじじょう	khu triển lãm ngoại quan	T
+保税運送	ほぜいうんそう	vận chuyển ngoại quan	T
+蔵入承認	くらいれしょうにん	phê duyệt gửi kho ngoại quan quá 3 tháng	T
 蔵置	ぞうち	lưu kho	T
 課税価格	かぜいかかく	trị giá tính thuế	T
 現実支払価格	げんじつしはらいかかく	giá thực trả	T
@@ -150,7 +150,7 @@
 財務		tài chính	
 大臣		bộ trưởng	
 次		tiếp theo, sau đây	
-保税		bảo thuế (tạm hoãn thuế)	
+保税		ngoại quan, bảo thuế (tạm hoãn thuế)	
 必要		cần thiết	
 外国		nước ngoài	
 価格		giá cả	
@@ -175,7 +175,7 @@
 それ		cái đó	
 でも		nhưng	
 正しい		đúng	
-審査		thẩm tra, xét duyệt	
+審査		thẩm định, xét duyệt	
 名前		tên	
 名義		danh nghĩa	
 禁止		cấm	
