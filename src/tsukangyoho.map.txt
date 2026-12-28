@@ -1,0 +1,583 @@
+# Từ Nhật | cách đọc (để trống nếu tự đọc được) | các cách dịch trong bản tiếng Việt, ưu tiên từ trái sang
+通関業法|つうかんぎょうほう|Luật Kinh doanh dịch vụ hải quan
+認定通関業者|にんていつうかんぎょうしゃ|Doanh nghiệp kinh doanh dịch vụ hải quan được công nhận ưu tiên
+通関業者|つうかんぎょうしゃ|doanh nghiệp kinh doanh dịch vụ hải quan
+通関業務|つうかんぎょうむ|nghiệp vụ hải quan|hoạt động đó
+通関業|つうかんぎょう|kinh doanh dịch vụ hải quan|dịch vụ hải quan
+通関手続|つうかんてつづき|thủ tục thông quan
+通関書類|つうかんしょるい|chứng từ hải quan
+通関士試験|つうかんししけん|Kỳ thi Chuyên viên hải quan
+通関士|つうかんし|chuyên viên hải quan
+通関事務|つうかんじむ|công việc thông quan
+通関に関する手続|つうかんにかんするてつづき|thủ tục khác liên quan đến thông quan
+通関に関する事務|つうかんにかんするじむ|công việc hành chính liên quan đến thuế hải quan và thông quan
+通関|つうかん|thông quan
+関連業務|かんれんぎょうむ|nghiệp vụ liên quan
+財務大臣|ざいむだいじん|Bộ trưởng Bộ Tài chính
+財務省令|ざいむしょうれい|Thông tư của Bộ Tài chính
+省令|しょうれい|Thông tư
+政令|せいれい|Nghị định Chính phủ|văn bản dưới luật
+税関長|ぜいかんちょう|Cục trưởng Hải quan
+税関官署|ぜいかんかんしょ|cơ quan hải quan
+税関職員|ぜいかんしょくいん|công chức hải quan
+税関貨物取扱人|ぜいかんかもつとりあつかいにん|Người xử lý hàng hóa hải quan
+税関|ぜいかん|Cục Hải quan
+関税定率法|かんぜいていりつほう|Luật Thuế suất Hải quan
+関税率表|かんぜいりつひょう|Biểu thuế hải quan
+関税に関する法令|かんぜいにかんするほうれい|văn bản pháp luật khác về hải quan|văn bản pháp luật về hải quan|pháp luật về hải quan
+関税に関する法律|かんぜいにかんするほうりつ|các luật khác về hải quan|luật khác về hải quan|pháp luật về hải quan
+関税法|かんぜいほう|Luật Hải quan|Luật đó
+関税の申告納付|かんぜいのしんこくのうふ|kê khai, nộp thuế hải quan
+関税の額|かんぜいのがく|số thuế hải quan
+関税|かんぜい|thuế hải quan|hải quan
+課税価格|かぜいかかく|trị giá tính thuế
+納税の申告|のうぜいのしんこく|tờ khai nộp thuế
+申告納付|しんこくのうふ|kê khai, nộp thuế
+申告書|しんこくしょ|tờ khai
+申告|しんこく|tờ khai|khai
+許可申請書|きょかしんせいしょ|đơn xin cấp phép
+許可申請者|きょかしんせいしゃ|người xin cấp phép
+許可申請|きょかしんせい|đơn xin cấp phép
+許可証|きょかしょう|giấy chứng nhận cấp phép
+許可の取消し|きょかのとりけし|thu hồi giấy phép
+許可|きょか|cấp phép|giấy phép|Cấp phép
+申請書|しんせいしょ|đơn xin phép|đơn xin
+申請者|しんせいしゃ|người nộp đơn
+承認の申請|しょうにんのしんせい|đơn xin phê duyệt|nộp đơn xin Bộ trưởng Bộ Tài chính phê duyệt
+申請|しんせい|đơn xin cấp phép|đơn đề nghị|đơn xin|đơn
+承認|しょうにん|phê duyệt
+確認|かくにん|xác nhận
+認定|にんてい|công nhận
+輸出|ゆしゅつ|xuất khẩu
+輸入|ゆにゅう|nhập khẩu
+積戻し|つみもどし|tái xuất từ khu ngoại quan
+積込み|つみこみ|bốc xếp
+船用品|せんようひん|vật dụng tàu biển
+機用品|きようひん|vật dụng tàu bay
+船舶|せんぱく|tàu biển
+航空機|こうくうき|tàu bay
+往来|おうらい|qua lại
+本邦|ほんぽう|Nhật Bản
+外国貨物|がいこくかもつ|hàng hóa nước ngoài
+外国弁護士による法律事務の取扱い等に関する法律|がいこくべんごしによるほうりつじむのとりあつかいとうにかんするほうりつ|Luật về Xử lý công việc pháp lý bởi Luật sư nước ngoài, v.v.
+弁護士・外国法事務弁護士共同法人|べんごし・がいこくほうじむべんごしきょうどうほうじん|pháp nhân liên danh giữa luật sư và luật sư tư vấn pháp luật nước ngoài
+外国為替及び外国貿易法|がいこくかわせおよびがいこくぼうえきほう|Luật Ngoại hối và Ngoại thương
+外国|がいこく|nước ngoài
+保税蔵置場|ほぜいぞうちじょう|kho ngoại quan
+保税工場|ほぜいこうじょう|nhà máy ngoại quan
+保税作業|ほぜいさぎょう|hoạt động gia công, sản xuất ngoại quan
+保税展示場|ほぜいてんじじょう|khu triển lãm ngoại quan
+総合保税地域|そうごうほぜいちいき|khu ngoại quan tổng hợp
+行政不服審査法|ぎょうせいふふくしんさほう|Luật Khiếu nại hành chính
+不服申立書|ふふくもうしたてしょ|đơn khiếu nại hành chính
+不服申立て|ふふくもうしたて|khiếu nại hành chính
+審査請求|しんさせいきゅう|yêu cầu thẩm tra hành chính
+審査委員|しんさいいん|Ủy viên thẩm tra
+審査|しんさ|thẩm định
+主張|しゅちょう|đưa ra lập luận
+陳述|ちんじゅつ|trình bày ý kiến
+調査|ちょうさ|điều tra
+検査|けんさ|kiểm tra
+電磁的記録|でんじてききろく|bản ghi điện tử
+電子的方式|でんしてきほうしき|phương thức điện tử
+磁気的方式|じきてきほうしき|phương thức từ tính
+方式|ほうしき|phương thức
+知覚|ちかく|tri giác
+認識|にんしき|nhận biết
+記録|きろく|bản ghi
+電子計算機|でんしけいさんき|máy tính điện tử
+情報処理|じょうほうしょり|xử lý thông tin
+用に供される|ようにきょうされる|dùng cho
+準ずる書類|じゅんずるしょるい|chứng từ tương tự
+帳簿書類|ちょうぼしょるい|sổ sách chứng từ
+帳簿|ちょうぼ|sổ sách
+記帳|きちょう|ghi sổ
+書類|しょるい|chứng từ
+書面|しょめん|văn bản|tài liệu
+処分|しょぶん|quyết định xử lý|quyết định hành chính|quyết định|xử lý
+監督処分|かんとくしょぶん|quyết định xử lý giám sát
+懲戒処分|ちょうかいしょぶん|quyết định xử lý kỷ luật
+懲戒免職|ちょうかいめんしょく|kỷ luật buộc thôi việc
+通告処分|つうこくしょぶん|thông báo nộp phạt hành chính
+通告|つうこく|thông báo xử lý
+弁護士法人|べんごしほうじん|pháp nhân luật sư
+弁護士法|べんごしほう|Luật Luật sư
+弁護士|べんごし|luật sư
+弁理士法人|べんりしほうじん|pháp nhân đại diện sở hữu công nghiệp
+弁理士法|べんりしほう|Luật Đại diện sở hữu công nghiệp
+弁理士|べんりし|đại diện sở hữu công nghiệp
+合併後の法人等|がっぺいごのほうじんとう|pháp nhân sau sáp nhập, v.v.
+合併後存続する法人|がっぺいごそんぞくするほうじん|pháp nhân tồn tại sau sáp nhập
+合併により設立された法人|がっぺいによりせつりつされたほうじん|pháp nhân được thành lập do hợp nhất|pháp nhân được thành lập mới do hợp nhất
+合併|がっぺい|sáp nhập
+分割|ぶんかつ|chia, tách|chia/tách
+存続|そんぞく|tồn tại
+設立|せつりつ|thành lập
+法人|ほうじん|pháp nhân
+被相続人|ひそうぞくにん|người để lại di sản
+相続人|そうぞくにん|người thừa kế
+相続|そうぞく|thừa kế
+承継人|しょうけいにん|người kế thừa
+承継|しょうけい|kế thừa
+地位|ちい|địa vị pháp lý
+譲り渡し|ゆずりわたし|chuyển nhượng
+譲り受け|ゆずりうけ|nhận chuyển nhượng
+同意|どうい|sự đồng thuận
+全員|ぜんいん|toàn bộ
+選定|せんてい|chọn ra
+破産手続開始の決定|はさんてつづきかいしのけってい|quyết định mở thủ tục phá sản
+復権|ふっけん|phục hồi quyền lợi
+拘禁刑|こうきんけい|tù giam
+罰金刑|ばっきんけい|hình phạt tiền
+罰金の刑に処せられ|ばっきんのけいにしょせられ|bị kết án phạt tiền
+刑に処せられ|けいにしょせられ|bị kết án
+罰金|ばっきん|phạt tiền
+刑法|けいほう|Bộ luật Hình sự
+刑|けい|hình phạt
+執行|しっこう|chấp hành|tổ chức thực hiện
+国税通則法|こくぜいつうそくほう|Luật Quản lý Thuế Quốc gia
+地方税法|ちほうぜいほう|Luật Thuế Địa phương
+国税|こくぜい|thuế quốc gia
+地方税|ちほうぜい|thuế địa phương
+還付|かんぷ|nhận hoàn|hoàn trả
+免れ|まぬがれ|trốn thuế
+納付|のうふ|nộp
+暴力団員による不当な行為の防止等に関する法律|ぼうりょくだんいんによるふとうなこういのぼうしとうにかんするほうりつ|Luật Phòng chống hành vi bất chính của thành viên băng đảng tội phạm có tổ chức|Luật Phòng chống hành vi bất chính của thành viên băng đảng tội phạm có tổ chức
+暴力行為等処罰に関する法律|ぼうりょくこういとうしょばつにかんするほうりつ|Luật Xử phạt hành vi bạo lực, v.v.
+暴力団員等|ぼうりょくだんいんとう|thành viên băng đảng tội phạm, v.v.
+暴力団員|ぼうりょくだんいん|thành viên băng đảng tội phạm
+公務員|こうむいん|công chức
+心身の故障|しんしんのこしょう|suy giảm thể chất hoặc tâm thần
+役員|やくいん|thành viên ban điều hành|thành viên của ban điều hành
+職権|しょっけん|chức quyền
+支配力|しはいりょく|quyền chi phối
+支配され|しはいされ|chi phối
+事業活動|じぎょうかつどう|hoạt động kinh doanh
+事業|じぎょう|kinh doanh
+違反行為|いはんこうい|hành vi vi phạm
+違反|いはん|vi phạm
+不正の行為|ふせいのこうい|hành vi bất chính
+不正の手段|ふせいのしゅだん|thủ đoạn gian dối hoặc bất chính|thủ đoạn bất chính
+偽りその他不正の手段|いつわりそのたふせいのしゅだん|thủ đoạn gian dối hoặc bất chính khác
+偽りその他不正の行為|いつわりそのたふせいのこうい|thủ đoạn gian dối hoặc hành vi bất chính khác
+偽りの報告|いつわりのほうこく|báo cáo sai sự thật
+偽りの答弁|いつわりのとうべん|trả lời sai sự thật
+答弁|とうべん|trả lời
+行為者|こういしゃ|người trực tiếp thực hiện hành vi
+行為|こうい|hành vi
+罪|つみ|tội danh|tội
+営業所|えいぎょうしょ|văn phòng kinh doanh
+所在地|しょざいち|địa điểm
+住所|じゅうしょ|địa chỉ
+氏名|しめい|họ tên
+名称|めいしょう|tên gọi|danh xưng|chức danh|tên văn phòng
+責任者|せきにんしゃ|người chịu trách nhiệm
+責任|せきにん|trách nhiệm
+取扱貨物|とりあつかいかもつ|hàng hóa xử lý
+貨物|かもつ|hàng hóa
+種類|しゅるい|chủng loại|loại hình
+資産の状況|しさんのじょうきょう|tình hình tài sản
+添付|てんぷ|đính kèm
+記載|きさい|ghi rõ|ghi chép
+提出|ていしゅつ|nộp
+条件|じょうけん|điều kiện
+最少限度|さいしょうげんど|mức tối thiểu
+限度|げんど|giới hạn
+目的|もくてき|mục đích|nhằm
+達成|たっせい|đạt được
+遅滞なく|ちたいなく|không chậm trễ
+直ちに|ただちに|lập tức
+公告|こうこく|thông báo công khai
+交付|こうふ|cấp giấy chứng nhận
+職務|しょくむ|nhiệm vụ
+適用しない|てきようしない|không áp dụng
+この限りでない|このかぎりでない|quy định này không áp dụng
+適用上の所属|てきようじょうのしょぞく|mã số phân loại áp dụng
+適用上の解釈|てきようじょうのかいしゃく|cách giải thích trong việc áp dụng
+解釈|かいしゃく|cách giải thích
+適用|てきよう|áp dụng
+準用|じゅんよう|áp dụng tương tự
+基準|きじゅん|tiêu chuẩn
+経営の基礎|けいえいのきそ|nền tảng kinh doanh
+確実|かくじつ|vững chắc
+人的構成|じんてきこうせい|cơ cấu nhân sự
+遂行|すいこう|thực hiện
+能力|のうりょく|năng lực
+社会的信用|しゃかいてきしんよう|uy tín xã hội
+十分|じゅうぶん|có đủ
+信用失墜行為|しんようしっついこうい|hành vi làm mất uy tín
+信用|しんよう|uy tín
+品位|ひんい|phẩm giá
+害する|がいする|gây tổn hại
+要件|ようけん|điều kiện
+欠格事由|けっかくじゆう|các trường hợp không đủ tư cách cấp phép
+先行|せんこう|đi trước
+後続|こうぞく|nối tiếp
+制限|せいげん|hạn chế|bị hạn chế
+新設|しんせつ|thành lập mới
+新たに設けよう|あらたにもうけよう|thành lập mới
+新たに|あらたに|mới
+特例|とくれい|ngoại lệ
+受理|じゅり|tiếp nhận
+届出|とどけで|thông báo
+届け出|とどけで|thông báo
+みなさ|みなさ|được coi là
+みなし|みなし|được coi là
+みなす|みなす|được coi là
+消滅|しょうめつ|chấm dứt hiệu lực|chấm dứt tồn tại|chấm dứt
+廃止|はいし|chấm dứt hoạt động
+死亡|しぼう|qua đời
+解散|かいさん|giải thể
+進行中|しんこうちゅう|đang trong quá trình thực hiện
+現に|げんに|hiện
+引き続き|ひきつづき|vẫn tiếp tục
+判明|はんめい|phát hiện
+取消し|とりけし|thu hồi|hủy kết quả
+取り消さ|とりけさ|bị thu hồi|bị hủy
+取り消し|とりけし|hủy bỏ|hủy
+取り消す|とりけす|thu hồi
+変更|へんこう|thay đổi
+意見の聴取|いけんのちょうしゅ|lấy ý kiến
+意見を述べる|いけんをのべる|trình bày ý kiến
+意見を聴|いけんをき|lấy ý kiến
+意見|いけん|ý kiến
+聴か|きか|lấy ý kiến
+機会|きかい|cơ hội
+与え|あたえ|trao cho
+事項|じこう|nội dung
+設置|せっち|bố trí
+置か|おか|bố trí
+置こう|おこう|bố trí
+置く|おく|đưa
+一定の種類|いっていのしゅるい|một số chủng loại
+一定期間|いっていきかん|trong một thời hạn nhất định
+取り扱う|とりあつかう|xử lý
+取扱い|とりあつかい|xử lý
+依頼者|いらいしゃ|khách hàng ủy thác
+依頼をした者|いらいをしたもの|người ủy thác
+依頼|いらい|ủy thác|yêu cầu
+他人|たにん|người khác
+記名|きめい|ký tên
+更正|こうせい|ấn định điều chỉnh thuế
+相違|そうい|sự khác biệt
+基因|きいん|xuất phát từ|nguyên nhân dẫn đến|do
+増加|ぞうか|tăng
+計算|けいさん|tính toán
+転記|てんき|sao chép
+誤り|あやまり|lỗi
+客観的に明らか|きゃっかんてきにあきらか|rõ ràng về mặt khách quan
+類する|るいする|tương tự
+通知|つうち|thông báo
+立会い|たちあい|có mặt chứng kiến
+求める|もとめる|yêu cầu
+名義貸し|めいぎがし|cho mượn danh nghĩa
+名義|めいぎ|danh nghĩa
+使用人|しようにん|người làm công
+使用|しよう|sử dụng
+禁止|きんし|cấm
+料金の額|りょうきんのがく|mức phí
+料金|りょうきん|mức phí
+掲示|けいじ|niêm yết
+見やすい|みやすい|dễ nhìn thấy
+正当な理由|せいとうなりゆう|lý do chính đáng
+理由|りゆう|lý do
+秘密|ひみつ|bí mật
+守る|まもる|giữ
+義務|ぎむ|nghĩa vụ
+知り得た|しりえた|biết được
+漏らし|もらし|tiết lộ
+盗用|とうよう|sử dụng trái phép
+同様とする|どうようとする|áp dụng tương tự
+同じ|おなじ|hiểu tương tự
+以下同じ|いかおなじ|sau đây hiểu tương tự
+従業者|じゅうぎょうしゃ|nhân viên
+従事|じゅうじ|làm công tác|đang làm nghiệp vụ|làm công việc
+効力|こうりょく|hiệu lực
+影響を及ぼす|えいきょうをおよぼす|làm ảnh hưởng
+措置|そち|biện pháp
+解してはならない|かいしてはならない|không được hiểu là
+収入|しゅうにゅう|doanh thu
+保存|ほぞん|lưu trữ
+異動|いどう|sự biến động nhân sự|biến động nhân sự
+担当|たんとう|phụ trách
+件数|けんすう|số lượng vụ việc
+報告書|ほうこくしょ|báo cáo
+報告|ほうこく|báo cáo
+毎年一回以上|まいとしいっかいいじょう|mỗi năm ít nhất một lần
+毎年一回|まいとしいっかい|mỗi năm một lần
+毎回|まいかい|mỗi kỳ thi
+試験委員|しけんいいん|Ủy viên hội đồng thi
+試験科目|しけんかもく|môn thi
+試験|しけん|kỳ thi|thi
+科目|かもく|môn thi
+合格の決定|ごうかくのけってい|quyết định công nhận đỗ
+合格の取消し|ごうかくのとりけし|hủy kết quả đỗ
+合格|ごうかく|thi đỗ
+知識|ちしき|kiến thức
+判定|はんてい|đánh giá
+作成要領|さくせいようりょう|phương pháp lập
+作成|さくせい|tạo lập|lập|ra đề thi
+実務|じつむ|thực hành
+手続|てつづき|thủ tục
+一部免除|いちぶめんじょ|miễn một phần
+免除|めんじょ|miễn
+一部|いちぶ|một phần
+全部若しくは一部|ぜんぶもしくはいちぶ|toàn bộ hoặc một phần
+全部又は一部|ぜんぶまたはいちぶ|toàn bộ hoặc một phần
+官庁|かんちょう|cơ quan nhà nước
+通算|つうさん|tổng thời gian cộng dồn
+期間|きかん|thời hạn|thời gian
+管轄区域|かんかつくいき|phạm vi quản hạt
+資格|しかく|tư cách
+実費|じっぴ|chi phí thực tế
+勘案|かんあん|cân nhắc
+受験手数料|じゅけんてすうりょう|lệ phí dự thi
+受験の手続|じゅけんのてつづき|thủ tục đăng ký dự thi
+納め|おさめ|nộp
+問題|もんだい|đề thi
+採点|さいてん|chấm thi
+委嘱|いしょく|ủy nhiệm
+学識経験|がくしきけいけん|học thức và kinh nghiệm chuyên môn
+情状|じょうじょう|tình tiết vi phạm
+委任|いにん|ủy quyền
+権限|けんげん|thẩm quyền
+喪失|そうしつ|mất
+停止|ていし|đình chỉ
+業務改善命令|ぎょうむかいぜんめいれい|lệnh cải thiện nghiệp vụ
+改善|かいぜん|cải thiện
+運営|うんえい|vận hành
+命令|めいれい|văn bản dưới luật|lệnh
+命ずる|めいずる|ra lệnh
+命じ|めいじ|ra lệnh
+責めに帰すべき理由|せめにきすべきりゆう|lý do thuộc về trách nhiệm
+戒告|かいこく|khiển trách
+申出|もうしで|kiến nghị
+申し出|もうしで|trình báo
+何人も|なんぴとも|bất kỳ ai
+事実|じじつ|sự việc
+適当な|てきとうな|thích hợp
+付記|ふき|ghi kèm
+徴取|ちょうしゅ|yêu cầu
+報告を徴し|ほうこくをちょうし|yêu cầu doanh nghiệp kinh doanh dịch vụ hải quan báo cáo
+職員|しょくいん|công chức
+質問|しつもん|chất vấn
+身分を示す証票|みぶんをしめすしょうひょう|giấy chứng nhận nhân thân
+携帯|けいたい|mang theo
+関係者|かんけいしゃ|người có liên quan
+請求|せいきゅう|yêu cầu
+提示|ていじ|xuất trình
+犯罪捜査|はんざいそうさ|điều tra tội phạm hình sự
+告訴|こくそ|đơn yêu cầu khởi tố
+公訴を提起|こうそをていき|khởi tố công tố
+拒み|こばみ|từ chối
+妨げ|さまたげ|cản trở
+忌避|きひ|trốn tránh
+代表者|だいひょうしゃ|người đại diện
+代理人|だいりにん|người đại diện
+代理|だいり|đại diện
+代行|だいこう|thực hiện thay
+罰する|ばっする|trừng phạt
+科する|かする|bị áp dụng
+各本条|かくほんじょう|từng điều tương ứng
+限定|げんてい|bị giới hạn
+公布の日|こうふのひ|ngày công bố
+起算|きさん|tính từ
+施行前|しこうまえ|trước khi Luật này có hiệu lực
+施行後|しこうご|sau khi Luật này có hiệu lực
+施行|しこう|có hiệu lực
+旧法|きゅうほう|Luật cũ
+免許|めんきょ|giấy phép
+相当規定|そうとうきてい|quy định tương ứng
+相当する規定|そうとうするきてい|quy định tương ứng
+相当する|そうとうする|tương đương
+罰則|ばっそく|chế tài xử phạt
+なお従前の例による|なおじゅうぜんのれいによる|vẫn áp dụng theo quy định trước đây
+従前の例による|じゅうぜんのれいによる|vẫn áp dụng theo lệ cũ
+身元保証物|みもとほしょうぶつ|tài sản bảo lãnh nhân thân
+規制|きせい|quản lý
+適正かつ迅速|てきせいかつじんそく|chính xác và nhanh chóng
+適正|てきせい|đúng đắn
+迅速|じんそく|nhanh chóng
+実施|じっし|thi hành|thực hiện
+確保|かくほ|bảo đảm|đảm bảo
+確定|かくてい|xác định
+定義|ていぎ|giải thích từ ngữ|định nghĩa
+用語|ようご|thuật ngữ
+業として|ぎょうとして|như một ngành nghề kinh doanh
+業務|ぎょうむ|nghiệp vụ|công việc
+事務|じむ|công việc
+この法律に基づく命令|このほうりつにもとづくめいれい|văn bản dưới luật ban hành căn cứ theo Luật này|văn bản dưới luật
+この法律|このほうりつ|Luật này
+法律|ほうりつ|luật|Luật
+同法|どうほう|Luật đó
+法令|ほうれい|văn bản pháp luật|pháp luật
+規定|きてい|quy định
+基づい|もとづい|căn cứ theo|căn cứ trên
+基づき|もとづき|căn cứ theo|căn cứ trên
+基づく|もとづく|căn cứ theo|căn cứ trên
+場所|ばしょ|địa điểm
+申し込み|もうしこみ|đăng ký
+必要|ひつよう|cần thiết
+審査させ|しんささせ|thẩm định nội dung
+内容|ないよう|nội dung
+書面その他|しょめんそのた|các tài liệu khác
+者|もの|người|đối tượng|tổ chức, cá nhân
+前項|ぜんこう|khoản trước
+次項|じこう|khoản tiếp theo
+同項|どうこう|khoản đó|điều đó
+前条|ぜんじょう|Điều trước
+次条|じじょう|Điều tiếp theo
+同条|どうじょう|Điều đó|điều đó
+前号|ぜんごう|điểm trước
+前各号|ぜんかくごう|điểm nào nêu trên
+次の各号|つぎのかくごう|bất kỳ điểm nào sau đây|các điểm nêu sau|các điểm sau đây
+当該各号|とうがいかくごう|từng điểm đó
+各号|かくごう|bất kỳ điểm nào
+次に掲げる|つぎにかかげる|dưới đây|sau đây
+掲げる|かかげる|nêu tại|nêu tương ứng tại
+経過|けいか|chưa qua|đã qua|kết thúc
+該当|がいとう|thuộc|rơi vào
+適合|てきごう|đáp ứng
+及び|および|và
+並びに|ならびに|và|cũng như|đồng thời
+又は|または|hoặc
+若しくは|もしくは|hoặc|hay
+営も|いとなも|kinh doanh
+営む|いとなむ|kinh doanh
+営ん|いとなん|kinh doanh
+定め|さだめ|quy định|ấn định
+定める|さだめる|quy định
+ただし|ただし|tuy nhiên
+場合|ばあい|trường hợp
+日本|にほん|Nhật Bản
+目次|もくじ|mục lục
+付する|ふする|đính kèm
+付され|ふされ|đính kèm
+付し|ふし|đính kèm
+付さ|ふさ|đính kèm
+旨|むね|việc đó|việc về việc đó
+備える|そなえる|đáp ứng các điều kiện
+以内|いない|không quá
+以下の|いかの|không quá
+以上|いじょう|trở lên
+六十日以内|ろくじゅうにちいない|trong thời hạn 60 ngày
+三年|さんねん|3 năm
+二年間|にねんかん|2 năm
+二年|にねん|2 năm
+五年|ごねん|5 năm
+十五年|じゅうごねん|15 năm
+一年|いちねん|1 năm
+六月|ろくげつ|6 tháng
+一月|いちげつ|1 tháng
+百万円|ひゃくまんえん|1.000.000 yên
+五十万円|ごじゅうまんえん|500.000 yên
+三十万円|さんじゅうまんえん|300.000 yên
+十五人|じゅうごにん|15 Ủy viên
+三人|さんにん|3 Ủy viên
+二人|ふたり|2 người
+なければならない|なければならない|phải
+てはならない|てはならない|không được
+ことができない|ことができない|không thể|không cho phép
+ことができる|ことができる|có thể
+定めるところにより|さだめるところにより|theo quy định của
+受けることがなくなつ|うけることがなくなっ|không còn phải
+受けた者|うけたもの|đối tượng đã được cấp|người đã nhận|người bị|người đã được|người được
+受けた|うけた|đã nhận được|đã nhận|đã được|bị|được|nhận
+受けよう|うけよう|muốn được|muốn dự thi|tìm cách dự thi|tìm cách được
+受ける者|うけるもの|người chịu
+受ける|うける|nhận được|nhận|dự thi
+受け|うけ|đã được|nhận được|nhận|được|dự thi|bị
+当該|とうがい|đó|này|nói trên
+その他|そのた|khác|và các
+その者|そのもの|người đó|đối tượng đó
+その|その|đó|của mình|của người đó
+これらの者|これらのもの|những người này
+これらの|これらの|này|đó
+これら|これら|này|đó
+これに|これに|vào chứng từ đó|đó
+含む|ふくむ|bao gồm
+いずれかに|いずれかに|bất kỳ điểm nào|bất kỳ trường hợp nào
+いずれか|いずれか|bất kỳ điểm nào|bất kỳ trường hợp nào
+に係る|にかかる|liên quan đến|đối với|theo|thuộc
+に関する|にかんする|liên quan đến|về
+に関し|にかんし|liên quan đến|về
+につき|につき|đối với|liên quan đến
+について|について|đối với|về
+に対して|にたいして|đối với|cho|trước
+に対し|にたいし|đối với|cho
+とき|とき|khi|trường hợp
+行なう|おこなう|thực hiện|tổ chức|làm
+行なわせる|おこなわせる|thực hiện
+行う|おこなう|thực hiện|tiến hành
+行おう|おこなおう|dự kiến thực hiện|dự kiến tiến hành
+行つた|おこなった|thực hiện
+限られ|かぎられ|giới hạn
+に限る|にかぎる|chỉ giới hạn ở
+部分|ぶぶん|phần
+有する|ゆうする|có đủ|có
+有し|ゆうし|có
+終わり|おわり|chấp hành xong
+処する|しょする|bị phạt
+附則|ふそく|Điều khoản bổ sung
+除く|のぞく|trừ
+除き|のぞき|trừ
+それぞれ|それぞれ|tương ứng
+応じ|おうじ|theo yêu cầu|theo sự ủy thác
+用いて|もちいて|sử dụng|dưới danh xưng
+かかわらず|かかわらず|không phụ thuộc vào
+認める|みとめる|xét thấy
+認めた|みとめた|nhận thấy
+代えて|かえて|thay cho
+ほか|ほか|ngoài
+至つた|いたった|rơi vào
+かつ|かつ|đồng thời|và
+とともに|とともに|đồng thời
+他の法律|たのほうりつ|các luật khác
+他の|たの|các luật khác|luật khác
+他に|たに|cho người khác
+図る|はかる|nhằm
+従う|したがう|được hiểu theo
+得る|える|nhận được
+間|あいだ|giữa
+入れる|いれる|đưa vào
+作られる|つくられる|được tạo lập
+数|かず|số lượng
+示す|しめす|thể hiện
+次の|つぎの|sau đây
+照らし|てらし|xét trên
+履行|りこう|hoàn thành nghĩa vụ
+犯し|おかし|phạm
+いかなる|いかなる|không phân biệt
+同等以上|どうとういじょう|tương đương trở lên
+関連する|かんれんする|có liên quan
+あらかじめ|あらかじめ|trước
+準ずる|じゅんずる|tương tự
+有無|うむ|có hay không
+設け|もうけ|lập
+設けよう|もうけよう|thành lập
+なろうとする|なろうとする|muốn trở thành
+どの|どの|bất kỳ
+額|がく|mức
+決定する|けっていする|quyết định
+各税関長|かくぜいかんちょう|các Cục trưởng Hải quan
+この節|このせつ|Mục này
+この項|このこう|khoản này
+この号|このごう|điểm này
+とる|とる|áp dụng
+をしようとする|をしようとする|khi dự định|dự kiến|muốn
+しようとする|しようとする|khi xem xét|âm mưu thực hiện|khi dự định
+ようとする|ようとする|muốn|dự kiến
+のうちから|のうちから|từ những người
+のうち|のうち|trong số
+ため|ため|để|nhằm
+でなくなつた|でなくなった|không còn là|không còn giữ tư cách đó|không còn
+でない者|でないもの|không phải là
+以外|いがい|ngoài
+という|という|gọi là
+をいう|をいう|là
+あつたとき|あったとき|khi có|khi phát sinh|có
+があるとき|があるとき|khi|nếu có|có
+において|において|tại|trong
+により|により|theo|do|bằng
+よつて|よって|theo|bằng|mà
+してする|してする|gửi|trước|cho

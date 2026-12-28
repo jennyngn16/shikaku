@@ -34,9 +34,10 @@ K.builder({dicPath:path.join(__dirname,'../node_modules/kuromoji/dict')}).build(
   else if(last=='s')q.s+='\n'+l; else throw l}
  for(const q of qs){const[j,v]=two(q.s);q.s=tok(j);q.v=v;if(q.a===undefined)q.a=[];}
  // laws
- const laws=[];let a;for(const l of R('laws.txt').split('\n')){if(!l.trim())continue;
-  if(l[0]=='#'){const p=l.slice(1).split('|').map(x=>x.trim());a={id:p[0],law:p[1],no:p[2],jp:tok(p[3]),t:p[3],vi:p[4],ch:p[5]||'',p:[],tip:''};laws.push(a)}
-  else if(l[0]=='*')a.tip=l.slice(2);else{const[j,v]=two(l);a.p.push([tok(j),v,j])}}
+ const law=require('./laws.js')(plain);const laws=law.laws;let a;console.log('law words with a match in the translation',law.st.ok,'without',law.st.no);
+for(const l of R('laws.txt').split('\n')){if(!l.trim())continue;
+  if(l[0]=='#'){const p=l.slice(1).split('|').map(x=>x.trim());a={id:p[0],law:p[1],no:p[2],jp:tok(p[3]),t:p[3],vi:p[4],ch:p[5]||'',p:[],tip:'',sample:1};laws.push(a)}
+  else if(l[0]=='*')a.tip=l.slice(2);else{const[j,v]=two(l);a.p.push([tok(j),v,j,''])}}
  const D={};for(const k in G)D[k]=[G[k].r||'',G[k].m,G[k].t?1:0];
  const out=path.join(__dirname,'../data');fs.mkdirSync(out,{recursive:true});
  const w=(n,x)=>{const s=Array.isArray(x)?'[\n'+x.map(y=>JSON.stringify(y)).join(',\n')+'\n]':JSON.stringify(x);fs.writeFileSync(out+'/'+n,s);console.log(n,s.length)};
