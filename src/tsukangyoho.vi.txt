@@ -1,4 +1,4 @@
-LUẬT KINH DOANH DỊCH VỤ thông quan (通関業法)
+LUẬT KINH DOANH DỊCH VỤ THÔNG QUAN (通関業法)
 Sửa đổi toàn bộ Luật Người xử lý hàng hóa hải quan (Luật số 28 năm Minh Trị thứ 34 [1901]).
 
 MỤC LỤC
@@ -59,7 +59,7 @@ b (ロ). Lập tờ khai, đơn xin phép, đơn khiếu nại hành chính và 
 
 4. "Chuyên viên thông quan" (通関士) là người đã nhận được sự xác nhận theo quy định tại Khoản 1 Điều 31 và làm công tác nghiệp vụ thông quan cho doanh nghiệp kinh doanh dịch vụ thông quan.
 
-CHƯƠNG 2: KINH DOANH DỊCH VỤ thông quan
+CHƯƠNG 2: KINH DOANH DỊCH VỤ THÔNG QUAN
 Mục 1: Cấp phép
 (Giấy phép kinh doanh dịch vụ thông quan)
 Điều 3.
@@ -237,7 +237,7 @@ Theo quy định của Nghị định Chính phủ, doanh nghiệp kinh doanh d�
 
 Theo quy định của Nghị định Chính phủ, mỗi năm một lần, doanh nghiệp kinh doanh dịch vụ thông quan phải nộp cho Bộ trưởng Bộ Tài chính báo cáo ghi rõ số lượng vụ việc nghiệp vụ thông quan đã xử lý, mức phí đã nhận đối với các vụ việc đó và các nội dung khác liên quan đến nghiệp vụ thông quan.
 
-CHƯƠNG 3: CHUYÊN VIÊN thông quan
+CHƯƠNG 3: CHUYÊN VIÊN THÔNG QUAN
 Mục 1: Kỳ thi Chuyên viên thông quan
 (Kỳ thi Chuyên viên thông quan)
 Điều 23.
@@ -321,7 +321,7 @@ Khi phát hiện đã nhận được sự xác nhận theo Khoản 1 Điều tr
 (Cấm cho mượn danh nghĩa)
 Điều 33. Chuyên viên thông quan (bao gồm cả người thuộc quy định tại Điểm 1 Điều trước mà chưa có thông báo biến động nhân sự theo quy định tại Khoản 2 Điều 22) không được để người khác sử dụng danh nghĩa của mình cho nghiệp vụ thông quan.
 
-CHƯƠNG 4: TRÁCH NHIỆM CỦA DOANH NGHIỆP KINH DOANH DỊCH VỤ thông quan, V.V.
+CHƯƠNG 4: TRÁCH NHIỆM CỦA DOANH NGHIỆP KINH DOANH DỊCH VỤ THÔNG QUAN, V.V.
 (Lệnh cải thiện nghiệp vụ)
 Điều 33-2. Khi xét thấy cần thiết nhằm đảm bảo việc thực hiện đúng đắn hoạt động kinh doanh dịch vụ thông quan, trong giới hạn cần thiết đó, Bộ trưởng Bộ Tài chính có thể ra lệnh cho doanh nghiệp kinh doanh dịch vụ thông quan phải áp dụng các biện pháp cần thiết để cải thiện việc vận hành nghiệp vụ của mình.
 
