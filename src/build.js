@@ -24,21 +24,23 @@ K.builder({dicPath:path.join(__dirname,'../node_modules/kuromoji/dict')}).build(
    if(x&&(!t||x.length>t.length)){out.push(...plain(buf));buf='';if(!G[x])G[x]={...LW[x],t:''};out.push([x,hasK(x)?G[x].r||LW[x]?.r||rd(x):'',x]);seen[x]=1;i+=x.length;continue}if(t){out.push(...plain(buf));buf='';out.push([t,hasK(t)?G[t].r||rd(t):'',t]);seen[t]=1;i+=t.length}else buf+=s[i++]}out.push(...plain(buf));
    const m=[];for(const x of out){if(typeof x=='string'&&typeof m[m.length-1]=='string')m[m.length-1]+=x;else m.push(x)}return m}
  const two=s=>{const i=s.indexOf('||');return i<0?[s.trim(),'']:[s.slice(0,i).trim(),s.slice(i+2).trim()]};
+ // Link a word to the exact wording present in its own Vietnamese translation when possible.
+ const inTranslation=(tokens,vi)=>tokens.map(t=>{if(!Array.isArray(t)||!t[2]||!vi)return t;const meanings=(G[t[2]]?.m||'').split(/[,;，]/).map(x=>x.trim()).filter(Boolean);const text=vi.normalize('NFC'),low=text.toLowerCase();for(const m of meanings){const term=m.normalize('NFC').toLowerCase();let i=low.indexOf(term);while(i>=0){if(!/\p{L}/u.test(text[i-1]||' ')&&!/[\p{L}\d]/u.test(text[i+term.length]||' '))return [...t,text.slice(i,i+term.length)];i=low.indexOf(term,i+1)}}return t});
  // stories
  const eps=[];let ep;for(const l of R('stories.txt').split('\n')){if(!l.trim())continue;
-  if(l[0]=='#'){const p=l.slice(1).split('|').map(x=>x.trim());ep={id:p[0],jp:tok(p[1]),t:p[1],vi:p[2],place:p[3],scene:p[4],laws:p[5].split(','),lines:[],keys:[]};eps.push(ep)}
+  if(l[0]=='#'){const p=l.slice(1).split('|').map(x=>x.trim());ep={id:p[0],jp:tok(p[1]),t:p[1],vi:p[2],place:p[3],scene:p[4],laws:p[5].split(','),series:p[6]||'',episode:p[7]||'',lines:[],keys:[]};eps.push(ep)}
   else if(l[0]=='*')ep.keys.push(l.slice(2));
-  else{let who='',b=l;if(l[0]=='>')b=l.slice(1);else{const m=l.match(/^([^:]+): /);who=m[1];b=l.slice(m[0].length)}const[j,v]=two(b);ep.lines.push([who,tok(j),v])}}
+  else{let who='',b=l;if(l[0]=='>')b=l.slice(1);else{const m=l.match(/^([^:]+): /);who=m[1];b=l.slice(m[0].length)}const[j,v]=two(b);const words=tok(j);ep.lines.push([who,ep.id=='s1e7'?inTranslation(words,v):words,v])}}
  // questions
  const qs=[];let q,last;for(const f of ['past.txt','review.txt','questions.txt'])for(const l of R(f).split('\n')){if(!l.trim())continue;
   const h=l.slice(0,2);
   if(h=='Q '){const p=l.slice(2).split('|').map(x=>x.trim());q={id:p[0],ep:p[1]||'',type:p[2],topic:p[3],subj:p[4]||({s1:1,s2:2,s3:2}[p[1].slice(0,2)]),de:p[5]||'',year:p[6]||'',s:'',o:[],e:''};qs.push(q);last='s'}
   else if(h=='S '){q.s=l.slice(2);last='s'}
-  else if(/^o[+-]? /.test(l)){extra=q.de||q.id.startsWith('on')?Object.keys(LW).sort((a,b)=>b.length-a.length):[];const p=l.replace(/^o[+-]? /,'').split('||').map(x=>x.trim());if(l[1]=='+')(q.a=q.a||[]).push(q.o.length);q.o.push([tok(p[0]),p[1]||'',(p[2]||'').replace(/\\n/g,'\n')]);last='o'}
+  else if(/^o[+-]? /.test(l)){extra=q.de||q.id.startsWith('on')?Object.keys(LW).sort((a,b)=>b.length-a.length):[];const p=l.replace(/^o[+-]? /,'').split('||').map(x=>x.trim());if(l[1]=='+')(q.a=q.a||[]).push(q.o.length);const words=tok(p[0]);q.o.push([q.ep=='s1e7'?inTranslation(words,p[1]):words,p[1]||'',(p[2]||'').replace(/\\n/g,'\n')]);last='o'}
   else if(h=='A '){const a=l.slice(2).trim();if(q.type=='cloze'){q.a={};for(const x of a.split(',')){const[k,v]=x.split('=');q.a[k]=+v-1}}else if(q.type=='calc')q.a=+a;else q.a=a?a.split(',').map(x=>+x-1):[]}
   else if(h=='E ')q.e=l.slice(2).replace(/\\n/g,'\n');
   else if(last=='s')q.s+='\n'+l; else throw l}
- for(const q of qs){const[j,v]=two(q.s);extra=q.de||q.id.startsWith('on')?Object.keys(LW).sort((a,b)=>b.length-a.length):[];q.s=tok(j);q.v=v;if(q.a===undefined)q.a=[];}
+ for(const q of qs){const[j,v]=two(q.s);extra=q.de||q.id.startsWith('on')?Object.keys(LW).sort((a,b)=>b.length-a.length):[];const words=tok(j);q.s=q.ep=='s1e7'?inTranslation(words,v):words;q.v=v;if(q.a===undefined)q.a=[];}
  // laws
  const law=require('./laws.js')(plain,rd);const laws=law.laws;let a;console.log('law words with a match in the translation',law.st.ok,'without',law.st.no);
 for(const l of R('laws.txt').split('\n')){if(!l.trim())continue;

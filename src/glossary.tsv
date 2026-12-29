@@ -2412,3 +2412,53 @@ AEO		doanh nghiệp được công nhận ưu tiên (AEO)
 重量		trọng lượng
 総数		tổng số
 多数		số đông
+限定申告者	げんていしんこくしゃ	người khai báo thuộc diện bị giới hạn	T
+輸入取引者	ゆにゅうとりひきしゃ	bên thực hiện giao dịch nhập khẩu	T
+購入依頼書	こうにゅういらいしょ	đơn yêu cầu mua hàng	T
+包括委任状	ほうかついにんじょう	giấy ủy quyền chung	T
+委任状	いにんじょう	giấy ủy quyền	T
+復代理	ふくだいり	đại diện lại	T
+開庁時間外	かいちょうじかんがい	ngoài giờ làm việc của hải quan	T
+開庁時間外執務	かいちょうじかんがいしつむ	việc hải quan làm việc ngoài giờ	T
+間接的	かんせつてき	gián tiếp	T
+営利目的	えいりもくてき	mục đích sinh lợi	T
+反復継続	はんぷくけいぞく	lặp lại, liên tục	T
+保管契約	ほかんけいやく	hợp đồng lưu kho	T
+無料	むりょう	miễn phí	T
+有料	ゆうりょう	có thu phí	T
+別料金	べつりょうきん	phí riêng	T
+許可後	きょかご	sau khi được cấp phép	T
+申告前	しんこくまえ	trước khi khai báo	T
+申告後	しんこくご	sau khi khai báo	T
+上段	じょうだん	dòng trên	T
+下段	げだん	dòng dưới	T
+代理人欄	だいりにんらん	ô người đại diện	T
+輸入者欄	ゆにゅうしゃらん	ô người nhập khẩu	T
+作成の日	さくせいのひ	ngày lập	T
+先行	せんこう	thực hiện trước	T
+輸入申告者	ゆにゅうしんこくしゃ	người khai nhập khẩu	T
+作成の日後	さくせいのひご	sau ngày lập	T
+ゼロ	ぜろ	số không	T
+午後	ごご	buổi chiều	T
+佐藤	さとう	Sato	T
+高橋	たかはし	Takahashi	T
+メール	めーる	email	T
+声をかける	こえをかける	lên tiếng hỏi, bắt chuyện	T
+グループ会社	ぐるーぷがいしゃ	công ty cùng tập đoàn	T
+関東倉庫	かんとうそうこ	Kanto Warehouse	T
+相談	そうだん	hỏi ý kiến, trao đổi	T
+読み直す	よみなおす	đọc lại	T
+許可なし	きょかなし	chưa có giấy phép	T
+書類作成	しょるいさくせい	việc lập giấy tờ	T
+先方	せんぽう	bên kia, đối tác	T
+画面	がめん	màn hình	T
+明日	あした	ngày mai	T
+今回	こんかい	lần này	T
+一律	いちりつ	đồng loạt, một cách cứng nhắc	T
+翌朝	よくあさ	sáng hôm sau	T
+商事	しょうじ	công ty thương mại	T
+取りかかる	とりかかる	bắt đầu thực hiện	T
+必ず	かならず	nhất định, luôn luôn	T
+一度	いちど	một lần	T
+メモ	めも	ghi chú	T
+声	こえ	giọng nói, lời nói	T

@@ -111,6 +111,32 @@
 * Kỷ luật cá nhân (Điều 35): 戒告 / đình chỉ hành nghề trong 1 năm / cấm hành nghề 2 năm.
 * Xử phạt công ty (Điều 34): đình chỉ toàn bộ hay một phần nghiệp vụ trong 1 năm, hoặc thu hồi giấy phép.
 
+# s1e7 | ゼロ円の書類 | Bộ hồ sơ 0 yên | Phòng thông quan của forwarder ở Yokohama | office | tsu2,tsu3,tsu7,tsu22,rei8,tt2-1,tt2-2,tt2-3 | Phạm vi nghiệp vụ và quan hệ ủy quyền | 1
+> 横浜のフォワーダー「みなと通商」。午後、佐藤がメールを見ながら、通関士の高橋に声をかけた。 || Tại công ty forwarder Minato Tsusho ở Yokohama, buổi chiều hôm ấy, Sato nhìn email rồi hỏi chuyên viên thông quan Takahashi.
+佐藤: グループ会社の関東倉庫から相談です。倉庫の長期契約を取るため、毎月お客さんの輸入申告書を無料で作ってあげたいそうです。 || Bên Kanto Warehouse, công ty cùng tập đoàn, vừa hỏi ý kiến. Để nhận được hợp đồng thuê kho dài hạn, họ muốn lập miễn phí tờ khai nhập khẩu cho khách mỗi tháng.
+佐藤: 申告書はお客さん自身が税関へ提出しますし、別料金も取りません。通関業の許可はなくても大丈夫でしょうか。 || Tờ khai sẽ do chính khách hàng nộp cho hải quan, bên kho cũng không thu phí riêng. Họ không có giấy phép kinh doanh dịch vụ thông quan thì có được không anh?
+> 高橋はメールを読み直した。 || Takahashi đọc lại email.
+高橋: その条件で毎月続けるなら、許可なしではできないよ。他人の依頼で税関に提出する通関書類を作成することも通関業務だからね。 || Với những điều kiện này mà thực hiện hằng tháng thì không thể làm khi chưa có giấy phép. Lập giấy tờ thông quan để nộp cho hải quan theo yêu cầu của người khác cũng là nghiệp vụ thông quan.
+リン: でも、提出するのはお客さんですよね？ || Nhưng người nộp là khách hàng mà anh?
+高橋: 誰が提出するかだけでは決まらない。書類作成は無料でも、有料の保管契約を増やすために反復継続して行うなら、間接的な営利目的がある。別法人の会社からの依頼も「他人の依頼」だよ。 || Không thể chỉ dựa vào việc ai là người nộp để kết luận. Dù lập giấy tờ miễn phí, nếu làm lặp lại, liên tục nhằm tăng số hợp đồng lưu kho có thu phí thì có mục đích sinh lợi gián tiếp. Yêu cầu từ công ty khác pháp nhân cũng là yêu cầu của “người khác”.
+佐藤: 分かりました。先方には、通関書類の作成を始める前に伝えます。 || Em hiểu rồi. Em sẽ báo cho bên đó trước khi họ bắt đầu lập giấy tờ thông quan.
+> 佐藤は別の案件の画面を開いた。 || Sato mở màn hình của một lô hàng khác.
+佐藤: こちらは明日入港する貨物です。荷主から、輸入申告の前に開庁時間外の執務を求める届出を頼まれています。 || Còn đây là lô hàng sẽ cập cảng ngày mai. Khách nhờ công ty mình gửi thông báo yêu cầu hải quan làm việc ngoài giờ trước khi khai nhập khẩu.
+高橋: 今回の届出は、これから行う通関業務に先行する関連業務だね。申告後、許可までの間にその申告に関連して行う届出なら、通関手続に含まれる。 || Thông báo lần này là nghiệp vụ liên quan thực hiện trước nghiệp vụ thông quan sắp tiến hành. Nếu thông báo liên quan đến tờ khai và được thực hiện từ sau khi khai đến trước khi được cấp phép thì thuộc thủ tục thông quan.
+リン: じゃあ、許可後の手続は全部、関連業務なんですか？ || Vậy mọi thủ tục sau khi được cấp phép đều là nghiệp vụ liên quan ạ?
+高橋: いや、全部ではないよ。例えば輸入許可後の修正申告は通関手続に含まれる。時間だけで一律に判断しないこと。 || Không, không phải tất cả. Chẳng hạn khai bổ sung sau khi được phép nhập khẩu vẫn thuộc thủ tục thông quan. Đừng phân loại tất cả chỉ dựa vào thời điểm.
+> 翌朝、高橋は別の案件の資料をリンに渡した。 || Sáng hôm sau, Takahashi đưa cho Linh hồ sơ của một vụ việc khác.
+高橋: この貨物は法令上、輸入申告者の資格が限定されている。限定申告者のL社が、輸入取引者のM商事に輸入を依頼し、M商事がうちに通関手続を委任した案件だ。 || Với hàng hóa này, pháp luật giới hạn tư cách của người được khai nhập khẩu. Công ty L là người khai báo thuộc diện bị giới hạn, đã nhờ M Trading là bên thực hiện giao dịch nhập khẩu và M Trading ủy quyền thủ tục thông quan cho công ty mình.
+リン: 輸入者欄には、委任してくれたM商事だけを書けばいいですか？ || Ở ô người nhập khẩu, em chỉ ghi M Trading, bên ủy quyền cho mình, phải không anh?
+高橋: L社の住所・名称を上段に、M商事の住所・名称を下段に書く。代理人欄には、うちの住所・名称を書くんだ。 || Ghi địa chỉ và tên của L ở dòng trên, địa chỉ và tên của M Trading ở dòng dưới. Còn ô người đại diện thì ghi địa chỉ và tên công ty mình.
+高橋: L社とM商事の関係は、購入依頼書などで確認して。M商事から依頼を受けたことを証する書類は、包括委任状でもいいから、作成の日後3年間保存する。 || Em kiểm tra quan hệ giữa L và M Trading bằng đơn yêu cầu mua hàng hoặc giấy tờ tương tự nhé. Giấy tờ chứng minh mình nhận yêu cầu từ M Trading có thể là giấy ủy quyền chung; giấy tờ đó phải được lưu giữ ba năm sau ngày lập.
+リン: 委任状は、毎回税関に提出しますか？ || Giấy ủy quyền có phải lần nào cũng nộp cho hải quan không ạ?
+高橋: 必要がある場合を除き、別に提出する必要はないよ。でも、提出しなくてよいことと、社内で保存しなくてよいことは別だ。 || Trừ trường hợp cần thiết, không phải nộp riêng giấy tờ chứng minh việc ủy quyền. Nhưng không phải nộp không có nghĩa là không phải lưu giữ tại công ty.
+> リンは「確認する書類」と「保存する書類」を分けてメモし、申告書の下書きに取りかかった。 || Linh ghi chú riêng “giấy tờ cần kiểm tra” và “giấy tờ cần lưu giữ”, rồi bắt đầu soạn bản nháp tờ khai.
+* Lập giấy tờ thông quan cho người khác có thể là 通関業務; tính 業として phải xét việc thực hiện lặp lại, liên tục và mục đích sinh lợi trực tiếp hoặc gián tiếp.
+* Thông báo làm việc ngoài giờ trước khi khai liên quan đến nghiệp vụ sắp thực hiện là 関連業務; sau khi khai đến khi được phép, thông báo gắn với tờ khai là 通関手続. Không suy ra mọi thủ tục sau cấp phép đều là 関連業務.
+* Với tình huống 限定申告者 tại mục 2-1(3), xác nhận quan hệ L–M; phân biệt việc đó với nghĩa vụ lưu giấy tờ chứng minh doanh nghiệp thông quan nhận yêu cầu từ M.
+
 # s2e1 | 国境はどこにある | Biên giới nằm ở đâu | Bãi container ở cảng | port | kan2,kan67
 > 一月の本牧ふ頭。風が冷たい。リンはヘルメットをかぶり、岸壁に立っていた。 || Bến Honmoku tháng Giêng. Gió lạnh. Linh đội mũ bảo hộ, đứng trên cầu cảng.
 > クレーンが、コンテナを一つずつ船から下ろしている。 || Cần cẩu đang hạ từng container từ tàu xuống.
