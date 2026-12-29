@@ -24,10 +24,12 @@ const due=()=>Store.all('voc').filter(([,v])=>(v.due||0)<=Date.now());
 // ---- law references inside answers and explanations
 const refBtn=(id,label)=>L.some(a=>a.id==id)?`<button class="ref" data-ref="${id}">${label}</button>`:label;
 const PRE={'法':'tsu','令':'rei','規則':'soku'};
+// 基本通達 sections: "6−4−2", "11の2−1"; numbers that follow one with ・ are sections too
+const ttId=n=>'tt'+n.replace('の','n').replace(/[−－]/g,'-');
 // "法1条・13条・令4条1号": a bare number keeps the law named before it; laws the app does not hold get no link
-const refJa=s=>{let cur='';return s.split(/([・、〜～])/).map((t,i)=>{if(i%2)return t;const m=/^(\s*)(法|令|規則)?(\d+)条(の(\d+))?/.exec(t);if(!m){if(/^\s*[^\d\s(（]/.test(t))cur='';return t}if(m[2])cur=PRE[m[2]];if(!cur)return t;return m[1]+refBtn(cur+m[3]+(m[5]?'-'+m[5]:''),m[0].slice(m[1].length))+t.slice(m[0].length)}).join('')};
+const refJa=s=>{let cur='';return s.split(/([・、〜～])/).map((t,i)=>{if(i%2)return t;const n=/^(\s*)(基本通達)?(\d+(?:の\d+)?(?:[−－-]\d+)+)/.exec(t);if(n&&(n[2]||cur=='tt')){cur='tt';return n[1]+refBtn(ttId(n[3]),t.slice(n[1].length,n[0].length))+t.slice(n[0].length)}const m=/^(\s*)(法|令|規則)?(\d+)条(の(\d+))?/.exec(t);if(!m){if(/^\s*[^\d\s(（]/.test(t))cur='';return t}if(m[2])cur=PRE[m[2]];if(!cur)return t;return m[1]+refBtn(cur+m[3]+(m[5]?'-'+m[5]:''),m[0].slice(m[1].length))+t.slice(m[0].length)}).join('')};
 // "Điều 6", "Điều 8 Nghị định", "Điều 1-2 Thông tư"; "Điều 32 Luật Hải quan" and other laws stay plain
-const refVi=s=>s.replace(/Điều (\d+(?:-\d+)?)/g,(m,no,i)=>{const rest=s.slice(i+m.length).replace(/^(?:\s*(?:điểm|khoản|Điểm|Khoản|mục|tiết)\s*\d+(?:[–\-]\d+)?(?:\([a-z]\))?|\s*\([a-z]\))*\s*/,'');
+const refVi=s=>s.replace(/(Thông tư (?:hướng dẫn )?cơ bản|mục) (\d+(?:の\d+)?(?:[−－-]\d+)+)/g,(m,w,no)=>refBtn(ttId(no),m)).replace(/Điều (\d+(?:-\d+)?)/g,(m,no,i)=>{const rest=s.slice(i+m.length).replace(/^(?:\s*(?:điểm|khoản|Điểm|Khoản|mục|tiết)\s*\d+(?:[–\-]\d+)?(?:\([a-z]\))?|\s*\([a-z]\))*\s*/,'');
  if(/^(Luật (?!Kinh doanh)|Bộ luật|đến )/.test(rest))return m;return refBtn((/^Nghị định/.test(rest)?'rei':/^Thông tư/.test(rest)?'soku':'tsu')+no,m)});
 const refs=(text,q)=>{const h=esc(text);if(q.subj!=1)return h;return h.split('\n').map(l=>{const k=l.indexOf('Căn cứ: ');return k<0?refVi(l):refVi(l.slice(0,k))+'Căn cứ: '+refJa(l.slice(k+8))}).join('\n')};
 
