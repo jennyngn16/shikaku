@@ -48,10 +48,12 @@ const openLaw=(id,from)=>{const a=L.find(x=>x.id==id);if(!a)return;closeLaw();bo
  yomi(box);document.body.append(box);document.body.classList.add('noscroll');$('.lb',box).addEventListener('scroll',()=>{if(innerWidth>820)closePop()},{passive:true});$('[data-lclose]',box).focus()};
 
 // ---- questions
-// past papers: the instruction line is not translated, and the choices get their own table
-const stemVi=q=>{if(!q.de)return q.v;return q.v.split('\n').slice(1).filter(l=>!/^Các phương án( lựa chọn)?:/.test(l)).join('\n').trim()};
-const optTable=(q,exam)=>`<div class="ot"><table><thead><tr><th>Số</th><th>Lựa chọn</th>${exam?'':`<th data-vi ${P.vi?'':'hidden'}>Nghĩa tiếng Việt</th>`}</tr></thead><tbody>${q.o.map((x,i)=>`<tr><td>${i+1}</td><td class="j" lang="ja">${J(x[0])}</td>${exam?'':`<td data-vi ${P.vi?'':'hidden'}>${esc(x[1])}</td>`}</tr>`).join('')}</tbody></table></div>`;
-const qv=(q,o={})=>`<article class="q" data-q="${q.id}"><div class="meta"><span>${o.no?`Câu ${o.no}. `:''}${TY[q.type]}</span><span>${esc(q.topic)}</span>${q.de?'<span>Đề thật</span>':'<span>Câu mẫu soạn theo dạng đề</span>'}</div>
+// the choices of a fill-in question: two number/choice pairs a row, numbered down each side
+const optTable=(q,exam)=>{const n=Math.ceil(q.o.length/2),cell=i=>q.o[i]?`<td class="n">${i+1}</td><td><div class="j" lang="ja">${J(q.o[i][0])}</div>${exam?'':`<div class="vi" data-vi ${P.vi?'':'hidden'}>${esc(q.o[i][1])}</div>`}</td>`:'<td></td><td></td>';
+ return `<div class="ot"><table><tbody>${Array.from({length:n},(_,i)=>`<tr>${cell(i)}${cell(i+n)}</tr>`).join('')}</tbody></table></div>`};
+// the option list is in the table, so it is left out of the translated stem
+const stemVi=q=>q.type=='cloze'?q.v.split('\n').filter(l=>!/^Các phương án( lựa chọn)?:/.test(l)).join('\n').trim():q.v;
+const qv=(q,o={})=>`<article class="q" data-q="${q.id}"><div class="meta"><span>${o.no?`Câu ${o.no}. `:''}<span lang="ja">${TY[q.type].split(' (')[0]}</span></span></div>
 <div class="stem" lang="ja">${J(q.s)}</div>${o.exam||!stemVi(q)?'':`<p class="vi" data-vi ${P.vi?'':'hidden'}>${esc(stemVi(q))}</p>`}
 ${q.type=='cloze'?optTable(q,o.exam):''}
 ${q.type=='cloze'?`<div class="cz">${Object.keys(q.a).map(k=>`<label data-k="${k}"><b lang="ja">（${k}）</b><select id="${q.id}-${k}" lang="ja"><option value="">Chọn</option>${q.o.map((x,i)=>`<option value="${i}">${i+1}. ${esc(raw(x[0]))}</option>`).join('')}</select></label>`).join('')}</div>`
