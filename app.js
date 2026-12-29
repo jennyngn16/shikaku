@@ -50,7 +50,7 @@ const openLaw=(id,from)=>{const a=L.find(x=>x.id==id);if(!a)return;closeLaw();bo
 // ---- questions
 // the choices of a fill-in question: two number/choice pairs a row, numbered down each side
 const optTable=(q,exam)=>{const n=Math.ceil(q.o.length/2),cell=i=>q.o[i]?`<td class="n">${i+1}</td><td><div class="j" lang="ja">${J(q.o[i][0])}</div>${exam?'':`<div class="vi" data-vi ${P.vi?'':'hidden'}>${esc(q.o[i][1])}</div>`}</td>`:'<td></td><td></td>';
- return `<div class="ot"><table><tbody>${Array.from({length:n},(_,i)=>`<tr>${cell(i)}${cell(i+n)}</tr>`).join('')}</tbody></table></div>`};
+ return `<div class="ot" data-vi ${P.vi&&!exam?'':'hidden'}><table><tbody>${Array.from({length:n},(_,i)=>`<tr>${cell(i)}${cell(i+n)}</tr>`).join('')}</tbody></table></div>`};
 // the option list is in the table, so it is left out of the translated stem
 const stemVi=q=>q.type=='cloze'?q.v.split('\n').filter(l=>!/^Các phương án( lựa chọn)?:/.test(l)).join('\n').trim():q.v;
 const qv=(q,o={})=>`<article class="q" data-q="${q.id}"><div class="meta"><span>${o.no?`Câu ${o.no}. `:''}<span lang="ja">${TY[q.type].split(' (')[0]}</span></span></div>
