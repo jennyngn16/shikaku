@@ -1353,7 +1353,7 @@ FOB		giá giao lên tàu (Free On Board)
 託送		ký gửi
 統計		thống kê
 品目		danh mục hàng
-分類		phân loại
+分類		phân loại	T
 諸		các
 かっこ		dấu ngoặc
 タイプ		đánh máy
@@ -1451,3 +1451,353 @@ FOB		giá giao lên tàu (Free On Board)
 明治		niên hiệu Minh Trị
 大正		niên hiệu Đại Chính
 回		lần
+乙		Ất (bên B, người B)
+甲	こう	Giáp (bên A, người A)
+丙	へい	Bính (bên C)
+丁	てい	Đinh (bên D)
+入	にゅう	vào, nhập
+上		trên
+双方		cả hai bên
+両方		cả hai
+満たす		đáp ứng
+中		trong, đang
+受託		nhận ủy thác
+本店		trụ sở chính
+委託		ủy thác
+電子		điện tử
+組合せ		tổ hợp
+管内		trong địa bàn quản lý
+毎月		hằng tháng
+同僚		đồng nghiệp
+不		không (bất)
+人数		số người
+人員		nhân sự
+案件		vụ việc
+沿う		phù hợp theo
+復職		quay lại làm việc
+含める		bao gồm
+通常		thông thường
+年次		hằng năm
+無		không, không có
+休職		nghỉ tạm thời (vẫn giữ chức)
+繰り返す		lặp lại
+不足		thiếu
+不要		không cần
+発送		gửi đi
+許す		cho phép
+公開		công khai
+側		phía, bên
+両者		cả hai
+移す		chuyển
+上限		mức trần
+除外		loại trừ
+新		mới
+行える		có thể thực hiện
+先立つ		đi trước
+現在		hiện tại
+自動的		tự động
+続ける		tiếp tục
+有効		có hiệu lực
+任意		tùy ý, tự nguyện
+数える		đếm, tính
+続く		tiếp diễn
+交通		giao thông
+別に		riêng
+研修		đào tạo
+肩書		chức danh
+社		công ty
+取得		được cấp, có được
+同年		cùng năm
+官署		cơ quan
+件		vụ, việc
+申		trình báo
+付ける		gắn kèm
+実績		thực tế đã phát sinh
+示せる		có thể chỉ ra
+集計		tổng hợp số liệu
+在職		đang làm việc
+要す		cần
+補う		bổ sung
+原因		nguyên nhân
+免職		cách chức
+人事		nhân sự
+単一		duy nhất
+内部		nội bộ
+全て		tất cả
+直す		sửa
+複雑		phức tạp
+採用		tuyển dụng
+制度		chế độ
+管轄		quản lý theo địa bàn
+以前		trước đây
+知らせる		thông báo
+欠落		thiếu sót
+未		chưa
+相手		đối phương
+渡す		giao, chuyển cho
+経緯		quá trình, diễn biến
+非公開		không công khai
+東京		Tokyo
+減		giảm
+検		kiểm
+行い		hành vi
+通		thông, thông qua
+個々		từng cái
+位置付ける		định vị
+空欄		ô trống
+将来		tương lai
+代替		thay thế
+決める		quyết định
+頻度		tần suất
+解消		chấm dứt, xóa bỏ
+裁判		xét xử
+給与		tiền lương
+歴		tiền sử, lý lịch
+議決		biểu quyết
+株主		cổ đông
+段階		giai đoạn
+既存		hiện có
+別々		riêng rẽ
+点		điểm
+自体		bản thân
+独立		độc lập
+現行		hiện hành
+存在		tồn tại
+概算		ước tính
+復帰		trở lại
+事後		sau đó, hậu kiểm
+反映		phản ánh
+商号		tên thương mại
+使える		dùng được
+料		phí
+帰		quy về
+責	せき	trách nhiệm
+全		toàn bộ
+省く		bỏ qua
+無効		vô hiệu
+欠席		vắng mặt
+東西		Đông và Tây
+身分		tư cách, thân phận
+変える		thay đổi
+正式		chính thức
+合わせる		khớp, gộp
+調整		điều chỉnh
+伝える		truyền đạt
+聴く		lắng nghe, lấy ý kiến
+物流		logistics
+他社		công ty khác
+同社		công ty đó
+別件		vụ việc khác
+仮に		giả sử
+改正		sửa đổi
+準備		chuẩn bị
+豊富		phong phú
+指摘		chỉ ra
+候補		ứng viên, phương án đề xuất
+日常		hằng ngày
+補完		bổ sung cho đủ
+当日		ngày hôm đó
+案内		hướng dẫn
+後日		sau này
+月末		cuối tháng
+章		chương
+納	のう	nộp
+得		được
+立替		ứng trước
+払い		trả tiền
+更改		thay đổi hợp đồng (đổi mới nghĩa vụ)
+私法		luật tư
+運ぶ		vận chuyển
+申し立てる		khiếu nại, đề nghị
+区域		khu vực
+共通		chung
+証拠		chứng cứ
+用意		chuẩn bị sẵn
+返却		trả lại
+雇う		thuê, tuyển
+多寡		nhiều hay ít
+点数		điểm số
+比較		so sánh
+苦情		khiếu nại, phàn nàn
+統制		kiểm soát
+委ねる		giao phó
+漏れ		rò rỉ, sót
+支払い		thanh toán
+人格		tư cách (pháp nhân)
+調べる		kiểm tra
+介入		can thiệp
+達す		đạt tới
+見込		dự kiến
+全国		toàn quốc
+従前		trước đó
+増える		tăng
+交代		luân phiên, thay thế
+現員		nhân sự hiện có
+切り替える		chuyển đổi
+外れる		nằm ngoài, tách khỏi
+単位		đơn vị
+商品		hàng hóa
+少数		số ít
+果たす		hoàn thành
+正確		chính xác
+現		hiện
+会場		địa điểm tổ chức
+永久		vĩnh viễn
+預ける		gửi giữ
+発行		cấp phát
+満了		mãn hạn
+借りる		mượn
+差戻し		trả lại (hồ sơ)
+翌月		tháng sau
+出勤		đi làm
+追認		truy nhận (chấp thuận sau)
+初め		lúc đầu
+遡る		hồi tố, tính ngược lại
+版		phiên bản
+法的		về mặt pháp lý
+同士		giữa những người cùng nhóm
+転職		chuyển việc
+働く		làm việc
+適法		hợp pháp
+明示		nêu rõ
+転送		chuyển tiếp
+宛て		gửi đến
+解す		hiểu là
+分ける		chia, phân biệt
+直	ちょく	ngay, trực tiếp
+前月		tháng trước
+控え		bản lưu
+月別		theo từng tháng
+締める		khóa sổ
+残す		để lại, lưu
+収受		thu nhận
+実行		thực hiện
+日にち		ngày
+告知		thông báo
+留保		bảo lưu
+権利		quyền
+犯罪		tội phạm
+捜査		điều tra hình sự
+切り替わる		chuyển sang
+現職		đương chức
+特別		đặc biệt
+所長		trưởng văn phòng
+製品		sản phẩm
+争う		tranh chấp
+無関係		không liên quan
+出題		ra đề
+支援		hỗ trợ
+完成		hoàn thành
+知人		người quen
+受注		nhận đơn hàng
+予約		đặt chỗ
+取り次ぐ		làm trung gian
+子会社		công ty con
+工業		công nghiệp
+部品		linh kiện
+当事者		đương sự, các bên
+引く		kéo, trừ
+使い方		cách dùng
+集める		thu thập
+直後		ngay sau
+当てはまる		phù hợp, thuộc trường hợp
+交わす		trao đổi, ký kết
+求人		tuyển người
+未定		chưa quyết định
+欠如		thiếu
+在任		đang tại nhiệm
+今		bây giờ
+支所		chi nhánh
+常設		thường trực
+持ち込む		mang đến
+債務		nghĩa vụ nợ
+隠す		che giấu
+誤字		lỗi chính tả
+絞る		thu hẹp
+国際		quốc tế
+狭い		hẹp
+単純		đơn giản
+配分		phân bổ
+遅れ		chậm trễ
+見直し		xem xét lại
+週		tuần
+本則		quy định chính
+籍		biên chế, tư cách thành viên
+新任		mới nhận chức
+発表		công bố
+移る		chuyển sang
+引渡し		giao hàng
+急病		ốm đột xuất
+欠く		thiếu
+設問		câu hỏi trong đề
+按分		phân bổ theo tỷ lệ
+営	えい	kinh doanh
+仲		trung gian
+途中		giữa chừng
+案		bản dự thảo, phương án
+清掃		vệ sinh
+主体		chủ thể
+調達		thu mua
+入札		đấu thầu
+競争		cạnh tranh
+割戻し		chiết khấu hoàn lại
+担う		đảm nhiệm
+済ませる		làm xong
+不当		không chính đáng
+是正		chấn chỉnh
+放置		bỏ mặc
+公知		ai cũng biết
+公訴		công tố
+提起		khởi (tố)
+見える		nhìn thấy
+緊急		khẩn cấp
+下げる		giảm
+都合		lý do cá nhân, sự thuận tiện
+本来		vốn dĩ
+仕方		cách làm
+退任		thôi giữ chức
+任命		bổ nhiệm
+先月		tháng trước
+欠ける		thiếu
+立場		vị trí, lập trường
+付く		được gắn kèm
+指示		chỉ thị
+両立		cùng tồn tại được
+計上		ghi vào sổ
+大きな		lớn
+照らす		đối chiếu
+募る		tuyển, kêu gọi
+家	いえ	nhà
+分野		lĩnh vực
+早める		đẩy nhanh
+自動		tự động
+選べる		được chọn
+組み合わせる		kết hợp
+長	ちょう	trưởng
+参		tham
+考		khảo
+足る		đủ
+月間		trong một tháng
+期		kỳ
+式		công thức, hình thức
+語		từ ngữ
+酒		rượu
+節		mục
+始め		bắt đầu
+満		đủ
+発		phát
+了		xong
+択一		chọn một
+担当者	たんとうしゃ	người phụ trách	T
+一本化	いっぽんか	thống nhất một đầu mối	T
+輸出入	ゆしゅつにゅう	xuất nhập khẩu	T
+未申告	みしんこく	chưa khai báo	T
+仕入価格	しいれかかく	giá mua vào	T
+仕入先	しいれさき	nhà cung cấp	T
+開庁時間外	かいちょうじかんがい	ngoài giờ hành chính	T
+仮陸揚げ	かりりくあげ	dỡ hàng tạm thời	T
+審査中	しんさちゅう	đang thẩm định	T
+在職中	ざいしょくちゅう	trong thời gian đang làm việc	T
+船用品	せんようひん	đồ dùng cung ứng cho tàu	T
+全輸入者	ぜんゆにゅうしゃ	toàn bộ người nhập khẩu	T
+分類判断	ぶんるいはんだん	phán đoán phân loại	T

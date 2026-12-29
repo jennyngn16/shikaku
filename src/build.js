@@ -30,15 +30,15 @@ K.builder({dicPath:path.join(__dirname,'../node_modules/kuromoji/dict')}).build(
   else if(l[0]=='*')ep.keys.push(l.slice(2));
   else{let who='',b=l;if(l[0]=='>')b=l.slice(1);else{const m=l.match(/^([^:]+): /);who=m[1];b=l.slice(m[0].length)}const[j,v]=two(b);ep.lines.push([who,tok(j),v])}}
  // questions
- const qs=[];let q,last;for(const f of ['past.txt','questions.txt'])for(const l of R(f).split('\n')){if(!l.trim())continue;
+ const qs=[];let q,last;for(const f of ['past.txt','review.txt','questions.txt'])for(const l of R(f).split('\n')){if(!l.trim())continue;
   const h=l.slice(0,2);
   if(h=='Q '){const p=l.slice(2).split('|').map(x=>x.trim());q={id:p[0],ep:p[1]||'',type:p[2],topic:p[3],subj:p[4]||({s1:1,s2:2,s3:2}[p[1].slice(0,2)]),de:p[5]||'',year:p[6]||'',s:'',o:[],e:''};qs.push(q);last='s'}
   else if(h=='S '){q.s=l.slice(2);last='s'}
-  else if(/^o[+-]? /.test(l)){extra=q.de?Object.keys(LW).sort((a,b)=>b.length-a.length):[];const p=l.replace(/^o[+-]? /,'').split('||').map(x=>x.trim());if(l[1]=='+')(q.a=q.a||[]).push(q.o.length);q.o.push([tok(p[0]),p[1]||'',(p[2]||'').replace(/\\n/g,'\n')]);last='o'}
+  else if(/^o[+-]? /.test(l)){extra=q.de||q.id.startsWith('on')?Object.keys(LW).sort((a,b)=>b.length-a.length):[];const p=l.replace(/^o[+-]? /,'').split('||').map(x=>x.trim());if(l[1]=='+')(q.a=q.a||[]).push(q.o.length);q.o.push([tok(p[0]),p[1]||'',(p[2]||'').replace(/\\n/g,'\n')]);last='o'}
   else if(h=='A '){const a=l.slice(2).trim();if(q.type=='cloze'){q.a={};for(const x of a.split(',')){const[k,v]=x.split('=');q.a[k]=+v-1}}else if(q.type=='calc')q.a=+a;else q.a=a?a.split(',').map(x=>+x-1):[]}
   else if(h=='E ')q.e=l.slice(2).replace(/\\n/g,'\n');
   else if(last=='s')q.s+='\n'+l; else throw l}
- for(const q of qs){const[j,v]=two(q.s);extra=q.de?Object.keys(LW).sort((a,b)=>b.length-a.length):[];q.s=tok(j);q.v=v;if(q.a===undefined)q.a=[];}
+ for(const q of qs){const[j,v]=two(q.s);extra=q.de||q.id.startsWith('on')?Object.keys(LW).sort((a,b)=>b.length-a.length):[];q.s=tok(j);q.v=v;if(q.a===undefined)q.a=[];}
  // laws
  const law=require('./laws.js')(plain,rd);const laws=law.laws;let a;console.log('law words with a match in the translation',law.st.ok,'without',law.st.no);
 for(const l of R('laws.txt').split('\n')){if(!l.trim())continue;
@@ -46,7 +46,7 @@ for(const l of R('laws.txt').split('\n')){if(!l.trim())continue;
   else if(l[0]=='*')a.tip=l.slice(2);else{const[j,v]=two(l);a.p.push([tok(j),v,j,''])}}
  const D={};for(const k in G)D[k]=[G[k].r||(hasK(k)?rd(k):''),G[k].m,G[k].t?1:0];
  // one topic list for the 通関業法 questions, in the order of the law
- const T=require('./topics.js');for(const q of qs){const n=T.id[q.id]??T.name[q.topic];if(String(q.subj)=='1'){if(n===undefined)throw new Error('no topic for '+q.id);q.topic=T.list[n-1];q.tn=n}}
+ const T=require('./topics.js');for(const q of qs){const n=T.id[q.id]??T.name[q.topic]??(T.list.indexOf(q.topic)+1||undefined);if(String(q.subj)=='1'){if(n===undefined)throw new Error('no topic for '+q.id);q.topic=T.list[n-1];q.tn=n}}
  // readings for Japanese quoted inside Vietnamese text (explanations, headings)
  const Y={},RUN=/[一-龠々〆ヶぁ-んァ-ヺー]+/g;const scan=s=>{for(const x of String(s||'').match(RUN)||[])if(hasK(x)&&!Y[x]){extra=Object.keys(LW).sort((a,b)=>b.length-a.length);Y[x]=tok(x).map(t=>typeof t=='string'?t:[t[0],t[1]])}};
  for(const q of qs){scan(q.e);scan(q.v);for(const o of q.o){scan(o[1]);scan(o[2])}}
