@@ -1,3 +1,0 @@
-# kan67 | 関税法 | 第67条 | 輸出又は輸入の許可 | Cho phép xuất khẩu hoặc nhập khẩu | 第六章 通関
-貨物を輸出し、又は輸入しようとする者は、政令で定めるところにより、当該貨物の品名並びに数量及び価格その他必要な事項を税関長に申告し、貨物につき必要な検査を経て、その許可を受けなければならない。 || Người muốn xuất hoặc nhập khẩu hàng phải theo nghị định khai với Cục trưởng Hải quan tên hàng, số lượng, giá và các mục cần thiết khác, qua kiểm tra cần thiết đối với hàng rồi được cho phép.
-* Thứ tự: 申告, 検査, 許可.

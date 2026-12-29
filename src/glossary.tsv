@@ -57,7 +57,7 @@
 買付手数料	かいつけてすうりょう	hoa hồng mua hàng	T
 関税率表	かんぜいりつひょう	biểu thuế quan	T
 関税法	かんぜいほう	Luật Hải quan	T
-関税定率法	かんぜいていりつほう	Luật Thuế quan	T
+関税定率法	かんぜいていりつほう	Luật Biểu thuế hải quan	T
 特許権	とっきょけん	quyền sáng chế	T
 名義貸し	めいぎがし	cho mượn danh nghĩa	T
 立会い	たちあい	có mặt chứng kiến	T
@@ -167,7 +167,7 @@
 意見		ý kiến	
 確認		xác nhận	
 合格		thi đỗ	
-承認		chấp thuận	
+承認		phê duyệt	
 場合		trường hợp	
 当該		(cái) đó, có liên quan	
 見る		nhìn, xem	
@@ -1801,3 +1801,614 @@ FOB		giá giao lên tàu (Free On Board)
 船用品	せんようひん	đồ dùng cung ứng cho tàu	T
 全輸入者	ぜんゆにゅうしゃ	toàn bộ người nhập khẩu	T
 分類判断	ぶんるいはんだん	phán đoán phân loại	T
+つて		theo (cách viết cổ của って/った)
+つた		theo (cách viết cổ của って/った)
+物件		vật, đồ vật (tang vật)
+偽		giả, gian dối
+供託		ký gửi, ký quỹ tại cơ quan gửi giữ
+出港		rời cảng
+船長		thuyền trưởng
+割合		tỷ lệ
+差押え		kê biên
+差押		kê biên
+差し押さえる		kê biên
+機長		cơ trưởng
+金銭		tiền
+延滞		chậm nộp
+収容		lưu giữ cưỡng chế tại kho hải quan
+領		nhận, lãnh (領置: tạm giữ)
+公売		bán đấu giá công khai
+空港		sân bay
+止		dừng, ngừng
+目録		danh mục, bản kê
+侵		xâm phạm
+侵す		xâm phạm
+執る		thực hiện, áp dụng (biện pháp)
+株式会社		công ty cổ phần
+付		kèm theo, giao
+信書		thư tín
+積荷		hàng chở trên tàu
+売却		bán
+捜索		khám xét
+置物		vật bày trí
+意匠		kiểu dáng công nghiệp
+後段		câu sau
+媒体		vật mang tin
+長官		Tổng cục trưởng, người đứng đầu cơ quan
+臨検		khám xét tại chỗ
+留置		tạm giữ (hàng)
+出力		xuất ra (dữ liệu)
+控除		khấu trừ
+没収		tịch thu
+賠償		bồi thường
+特許庁		Cục Sáng chế
+従		theo, phụ
+代金		tiền hàng
+土地		đất đai
+育成		nuôi trồng, tạo giống (育成者権: quyền đối với giống cây trồng)
+当局		cơ quan có thẩm quyền
+実用		thực dụng (実用新案: giải pháp hữu ích)
+新案		sáng kiến mới, giải pháp hữu ích
+課す		đánh (thuế), áp
+課する		đánh (thuế), áp
+猶予		hoãn
+販売		bán hàng
+乗じる		nhân với
+居所		nơi cư trú
+証券		chứng khoán
+納金		nộp tiền
+次号		điểm tiếp theo
+過誤		nộp nhầm, sai sót
+時効		thời hiệu
+搭乗		lên tàu bay
+類		loại
+処す		xử phạt
+嫌疑		nghi vấn phạm tội
+充当		bù trừ, dùng để thanh toán
+充てる		dùng vào
+すると		khi làm
+所轄		thuộc thẩm quyền quản lý
+著作		tác phẩm (著作権: quyền tác giả)
+組成		cấu thành
+沿海		ven biển
+通航		lưu thông hàng hải
+予知		biết trước
+電気		điện
+差		chênh lệch
+各項		các khoản
+建設		xây dựng
+随意		tùy ý (随意契約: bán trực tiếp không đấu giá)
+特恵		ưu đãi thuế quan
+取締		kiểm soát, quản lý
+取締り		kiểm soát, trấn áp
+一括		gộp chung
+過大		quá mức
+仮装		ngụy trang, giả tạo
+故障		hỏng hóc
+運航		vận hành tàu, tàu bay
+有価		có giá
+農林		nông lâm nghiệp
+水産		thủy sản
+併		đồng thời, gộp
+置		đặt, để
+換価		chuyển tài sản thành tiền
+隠蔽		che giấu
+前段		câu trước
+受益		hưởng lợi
+一団		một nhóm, một khu liền kề
+商標		nhãn hiệu
+累積		cộng dồn
+休日		ngày nghỉ
+回線		đường truyền
+警察官		cảnh sát
+児童		trẻ em
+侵害		xâm phạm
+廉売		bán phá giá
+変質		biến chất
+日数		số ngày
+際す		nhân dịp
+講ずる		thực hiện (biện pháp)
+未納		chưa nộp
+端		đầu, phần lẻ
+端数		số lẻ
+資する		góp phần
+締約		ký kết (締約国: nước thành viên)
+航空		hàng không
+便宜		tạo thuận tiện
+腐敗		thối hỏng
+隣接		liền kề
+名宛		người nhận (được ghi tên)
+生産		sản xuất
+増減		tăng giảm
+字句		câu chữ
+入国		nhập cảnh
+出国		xuất cảnh
+完納		nộp đủ
+手入れ		sửa sang, bảo dưỡng
+工事		công trình thi công
+取戻す		lấy lại
+取り戻す		lấy lại
+消す		xóa
+裁判官		thẩm phán
+印刷		in ấn
+複写		sao chụp
+読替える		đọc thay thế (cách hiểu khi áp dụng tương ứng)
+引継ぎ		bàn giao, kế thừa
+更新		gia hạn, làm mới
+短期		ngắn hạn
+覚醒剤		chất kích thích (ma túy tổng hợp)
+知的		trí tuệ (知的財産: tài sản trí tuệ)
+身体		thân thể
+着手		bắt tay thực hiện
+犯す		phạm (tội)
+調書		biên bản
+場		nơi, trường hợp
+公示		công bố công khai
+難破		đắm, gặp nạn (tàu)
+遅い		chậm
+達する		đạt đến
+困難		khó khăn
+著しい		rõ rệt, đáng kể
+要求		yêu cầu
+訴え		khởi kiện
+回路		mạch (mạch tích hợp)
+博覧		triển lãm
+処置		xử trí
+ポルノ		văn hóa phẩm khiêu dâm
+疎い		xa lạ
+振替		chuyển khoản
+模造		làm nhái
+磁気		từ tính
+テープ		băng (từ)
+なら		nếu
+両		cả hai
+当たり		khi, đối với
+起因		bắt nguồn từ
+債権		quyền đòi nợ
+乗船		lên tàu
+款		tiểu mục
+認容		chấp nhận (đơn)
+租税		thuế
+保全		bảo toàn
+保証		bảo lãnh
+知		biết
+切り捨てる		bỏ phần lẻ
+生活		đời sống
+満つ		đủ, đầy (満たない: chưa đủ)
+払いもどす		hoàn trả
+もどす		hoàn lại
+遭難		gặp nạn
+卸		dỡ hàng
+位置		vị trí
+被る		chịu (thiệt hại)
+株式		cổ phần
+進行		tiến hành
+供する		cung cấp, đưa vào sử dụng
+受		nhận
+国庫		ngân khố nhà nước
+虞		e ngại, nguy cơ
+質		thế chấp, cầm cố
+諮問		tham vấn
+撤廃		bãi bỏ
+撤去		tháo dỡ
+免税		miễn thuế
+被害		thiệt hại
+正常		bình thường
+遂げる		thực hiện đến cùng
+怠る		chểnh mảng, không thực hiện
+社団		hội đoàn (pháp nhân)
+たばこ		thuốc lá
+開示		công khai, tiết lộ
+地方裁判所		Tòa án địa phương
+消去		xóa bỏ
+急速		khẩn cấp
+備え付ける		trang bị, lập và để sẵn
+残余		phần còn lại
+弁済		trả nợ
+過		quá
+陸地		đất liền
+釈明		giải trình
+存する		tồn tại
+短縮		rút ngắn
+課金		thu phí
+占有		chiếm hữu
+当分		trong thời gian trước mắt
+税務署		chi cục thuế
+少ない		ít
+あわせる		gộp
+三つ		ba cái
+元		gốc, ban đầu
+寄贈		tặng, biếu
+相殺		bù trừ (相殺関税: thuế đối kháng)
+別表		phụ lục, bảng kèm theo
+傷害		gây thương tích
+助勢		tiếp tay
+暴行		hành hung
+凶器		hung khí
+集合		tụ tập
+結集		tập hợp
+脅迫		đe dọa
+背任		lạm dụng tín nhiệm
+収納		thu nhận (tiền vào ngân khố)
+順位		thứ tự ưu tiên
+損傷		hư hỏng
+連帯		liên đới
+原産		xuất xứ
+国原		(締約国原産品) hàng có xuất xứ nước thành viên
+産品		sản phẩm
+荷		hàng
+因る		do
+授受		giao nhận
+仕分け		phân loại
+公共		công cộng
+こえる		vượt quá
+休業		tạm nghỉ kinh doanh
+廃業		bỏ kinh doanh
+休止		tạm ngừng
+振興		thúc đẩy
+相互		lẫn nhau
+便益		lợi ích
+医療		y tế
+銃砲		súng
+爆発		nổ
+火薬		thuốc nổ
+印紙		tem thuế
+差出人		người gửi
+残金		tiền còn lại
+一貫		xuyên suốt
+用		dùng cho
+武器		vũ khí
+車両		xe cộ
+減税		giảm thuế
+庁		cơ quan, tổng cục
+情		tình tiết
+犯人		người phạm tội
+住居		nhà ở
+成年		người thành niên
+日没		lúc mặt trời lặn
+日出		lúc mặt trời mọc
+出入り		ra vào
+立会		chứng kiến
+歳入		thu ngân sách
+判決		bản án
+当事		đương sự
+記号		ký hiệu
+寄港		ghé cảng
+予防		phòng ngừa
+みだりに		tùy tiện, trái phép
+国債		trái phiếu chính phủ
+償還		hoàn trả (trái phiếu)
+法務		tư pháp
+審議		thẩm nghị
+参加		tham gia
+長等		thủ trưởng và các chủ thể liên quan
+密輸		buôn lậu
+減額		giảm số tiền
+はいる		vào
+かに		(từ nối)
+行く		đi
+立てる		dựng, đặt ra
+飲食		ăn uống
+排他		độc quyền, loại trừ (排他的経済水域: vùng đặc quyền kinh tế)
+水域		vùng nước
+海域		vùng biển
+やむ		ngừng, dứt
+現況		hiện trạng
+立入る		đi vào (để kiểm tra)
+不実		không đúng sự thật
+店		cửa hàng
+高度		cao cấp
+ネットワーク		mạng
+違法		trái luật
+公課		khoản đóng góp bắt buộc
+利子		tiền lãi
+先だつ		đi trước, ưu tiên trước
+公用		dùng cho công vụ
+検疫		kiểm dịch
+但し		tuy nhiên
+自重		trọng lượng bản thân
+航行		chạy tàu, bay
+乗り込む		lên (tàu, máy bay)
+押収		thu giữ
+派出		cử đến
+貸		cho vay, cho thuê
+付け		kèm, gắn
+改築		cải tạo, xây lại
+能率		hiệu suất
+拒む		từ chối
+但書		điều khoản loại trừ (câu "tuy nhiên")
+価値		giá trị
+搬出		đưa ra ngoài
+拳銃		súng ngắn
+物質		chất
+感染		lây nhiễm
+病原		mầm bệnh
+構成		cấu thành
+具備		có đủ
+刀剣		đao kiếm
+危険		nguy hiểm
+動植物		động thực vật
+引き渡す		bàn giao
+生命		tính mạng
+有		có
+社外		ngoài công ty
+遺失		đánh rơi, thất lạc
+当る		tương ứng, đảm nhận
+封		niêm phong
+封印		niêm phong
+税務		công tác thuế
+政治		chính trị
+応ずる		đáp ứng
+媒介		môi giới, trung gian
+供		cung cấp
+追徴		truy thu
+追徴金		số tiền truy thu
+去る		rời đi
+接続		kết nối
+官職		chức vụ công chức
+発す		phát ra, ban hành
+履歴		lịch sử, quá trình
+援助		viện trợ, hỗ trợ
+看守		giám thị trại giam
+女子		nữ
+証		thẻ, giấy chứng nhận
+破壊		phá hủy
+中止		đình chỉ
+区間		đoạn, chặng
+ことに		việc
+原		gốc
+前年		năm trước
+行なう		thực hiện
+延納		nộp chậm được phép (gia hạn nộp)
+混合		trộn lẫn
+済		đã xong
+形状		hình dạng
+麻薬		ma túy
+向		hướng
+精神		tinh thần (向精神薬: thuốc hướng thần)
+大麻		cần sa
+けし		cây anh túc
+買春		mua dâm
+需要		nhu cầu
+社債		trái phiếu công ty
+発明		sáng chế
+日前		trước ngày
+電信		điện tín
+集		tập
+夜		đêm
+年中		trong năm
+夜間		ban đêm
+備え付け		trang bị sẵn
+まとめる		gộp lại
+みなせる		có thể coi là
+もれる		bị sót
+つなげる		nối
+ひとたび		một khi
+よい		được, tốt
+すでに		đã
+欄外		ngoài cột
+控		bản lưu
+えと		(viết kèm)
+ともに		cùng
+取り上げる		thu lấy
+あらゆる		mọi
+専用		chuyên dùng
+AEO		doanh nghiệp được công nhận ưu tiên (AEO)
+引き		kéo
+外為法		Luật Ngoại hối và Ngoại thương
+門		cổng
+資		vốn, tài sản
+やり直し		làm lại
+見つける		phát hiện
+率		tỷ lệ
+解せる		hiểu là
+平		bình (平成: Bình Thành)
+成		thành
+記		ghi
+きの		(cách viết trong 附則)
+送り出す		gửi đi
+燃料		nhiên liệu
+消耗		tiêu hao
+帆布		vải buồm
+綱		dây thừng
+器		dụng cụ
+代る		thay
+長期		dài hạn
+欠		thiếu
+暴力		bạo lực
+追放		loại trừ, trục xuất
+運動		phong trào
+センター		trung tâm
+累計		tổng cộng dồn
+立入		vào kiểm tra
+繰上		(繰上請求) yêu cầu nộp trước hạn
+不良		xấu
+納期		thời hạn nộp
+強制		cưỡng chế
+震災		thiên tai động đất
+風水害		bão lụt
+火災		hỏa hoạn
+同日		cùng ngày
+減じる		giảm
+早い		sớm
+民事		dân sự
+金		tiền
+約束		cam kết
+発給		cấp phát (chứng từ)
+国外		ngoài nước
+所得		thu nhập
+過怠		sơ suất (過怠税: thuế phạt do sơ suất)
+民法		Bộ luật Dân sự
+賃借		thuê
+傭		thuê
+よう船		thuê tàu
+詰める		xếp, đóng
+発着		xuất phát và đến
+明瞭		rõ ràng
+荷受		nhận hàng
+遠洋		biển xa
+漁業		ngư nghiệp
+トン		tấn
+航海		chuyến đi biển
+代		thay, tiền
+存置		để lại
+公聴		nghe ý kiến công khai (公聴会: phiên điều trần)
+新築		xây mới
+且つ		và, đồng thời
+区別		phân biệt
+薄弱		yếu kém
+耐える		chịu được
+石油		dầu mỏ
+精製		tinh chế
+工程		công đoạn
+混じる		lẫn vào
+歩留まり		tỷ lệ thu hồi thành phẩm
+季節		mùa
+見本市		hội chợ
+会期		thời gian tổ chức
+集積		tập kết
+失		mất
+係留		neo đậu
+即す		phù hợp với
+仕る		(làm, cách viết cổ)
+仕向		gửi đến (仕向地: nơi đến)
+吸		hút
+煙		khói (吸煙: hút thuốc)
+医薬品		dược phẩm
+品質		chất lượng
+安全		an toàn
+薬物		thuốc, dược chất
+小銃		súng trường
+銃		súng
+太政官		Thái chính quan (cơ quan thời Minh Trị)
+布告		bố cáo
+化学		hóa học
+兵器		vũ khí
+一種		một loại
+貨幣		tiền tệ
+紙幣		tiền giấy
+表す		thể hiện
+偽造		làm giả
+変造		sửa đổi trái phép
+総務		Tổng vụ (総務大臣: Bộ trưởng Nội vụ và Truyền thông)
+預貯金		tiền gửi
+公安		an ninh công cộng
+風俗		thuần phong mỹ tục
+害す		gây hại
+書籍		sách
+図画		tranh ảnh
+彫刻		điêu khắc
+持込む		mang vào
+分解		tháo rời
+障害		trở ngại
+知れる		được biết
+天然		tự nhiên
+果実		hoa lợi, quả
+容積		dung tích
+急迫		cấp bách
+引換		đổi lấy
+公権力		công quyền
+実現		thực hiện
+棄却		bác bỏ
+装置		thiết bị
+包装		bao bì
+渡		trao
+電磁		điện từ
+一方		một bên
+他方		bên kia
+市町村		cấp thị xã, xã
+水難		tai nạn đường thủy
+救護		cứu hộ
+署長		chi cục trưởng
+純		thuần, tịnh
+種別		phân loại
+延べ		tổng cộng
+面積		diện tích
+文化		văn hóa
+交流		giao lưu
+公表		công bố
+救		cứu
+紛失		thất lạc
+焼失		bị cháy mất
+基く		dựa trên
+小型		cỡ nhỏ
+抵抗		chống cự
+抑止		ngăn chặn
+事態		tình thế
+合理		hợp lý
+出し入れ		đưa vào lấy ra
+施す		thực hiện
+採取		thu lấy
+運行		vận hành
+器具		dụng cụ
+回避		né tránh
+第三国		nước thứ ba
+留める		giữ lại
+制服		đồng phục
+着用		mặc
+局長		cục trưởng
+観光		du lịch
+源泉		nguồn
+出発		xuất phát
+延期		hoãn
+支署		chi nhánh hải quan
+同種		cùng loại
+外務		ngoại giao
+財団		quỹ (pháp nhân tài sản)
+被告		bị cáo, bị đơn
+被疑		bị nghi
+総称		gọi chung
+酒税		thuế rượu
+酒類		đồ uống có cồn
+専売		độc quyền bán
+割当て		phân bổ hạn ngạch
+公私		công tư
+身辺		trên người, bên mình
+かくす		giấu
+発信		gửi đi
+受信		nhận
+顕著		rõ rệt
+跡		dấu vết
+錠		khóa
+はずす		tháo
+操作		thao tác
+海上		trên biển
+保安		an ninh
+邸宅		dinh thự
+建造		đóng (tàu), xây dựng
+同居		sống chung
+隣人		hàng xóm
+不便		bất tiện
+徴		thu, trưng
+通訳		phiên dịch
+翻訳		biên dịch
+旅館		lữ quán, nhà trọ
+公衆		công chúng
+逃走		bỏ trốn
+隠滅		tiêu hủy (chứng cứ)
+誤記		ghi nhầm
+明白		rõ ràng
+論ずる		bàn đến
+過程		quá trình
+航路		tuyến hành trình
+代え		thay thế
+枚数		số tờ
+罪名		tội danh
+趣		ý, nội dung
+趣旨		mục đích
+区		khu
+患		mắc (bệnh)
+重い		nặng
+総		tổng
+通則		quy tắc chung
+特		đặc biệt
+ます		(đuôi lịch sự)
+まま		giữ nguyên
+ベース		cơ sở
+レジストリ		sổ đăng ký
+全額		toàn bộ số tiền
+数等		số lượng
+患者		người bệnh
+重量		trọng lượng
+総数		tổng số
+多数		số đông

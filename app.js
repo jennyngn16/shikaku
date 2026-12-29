@@ -28,15 +28,24 @@ const due=()=>Store.all('voc').filter(([,v])=>(v.due||0)<=Date.now());
 
 // ---- law references inside answers and explanations
 const refBtn=(id,label)=>L.some(a=>a.id==id)?`<button class="ref" data-ref="${id}">${label}</button>`:label;
-const PRE={'法':'tsu','令':'rei','規則':'soku'};
+const PRE={'関税法':'kan','法':'tsu','令':'rei','規則':'soku'};
 // 基本通達 sections: "6−4−2", "11の2−1"; numbers that follow one with ・ are sections too
 const ttId=n=>'tt'+n.replace('の','n').replace(/[−－]/g,'-');
 // "法1条・13条・令4条1号": a bare number keeps the law named before it; laws the app does not hold get no link
-const refJa=s=>{let cur='';return s.split(/([・、〜～])/).map((t,i)=>{if(i%2)return t;const n=/^(\s*)(基本通達)?(\d+(?:の\d+)?(?:[−－-]\d+)+)/.exec(t);if(n&&(n[2]||cur=='tt')){cur='tt';return n[1]+refBtn(ttId(n[3]),t.slice(n[1].length,n[0].length))+t.slice(n[0].length)}const m=/^(\s*)(法|令|規則)?(\d+)条(の(\d+))?/.exec(t);if(!m){if(/^\s*[^\d\s(（]/.test(t))cur='';return t}if(m[2])cur=PRE[m[2]];if(!cur)return t;return m[1]+refBtn(cur+m[3]+(m[5]?'-'+m[5]:''),m[0].slice(m[1].length))+t.slice(m[0].length)}).join('')};
-// "Điều 6", "Điều 8 Nghị định", "Điều 1-2 Thông tư"; "Điều 32 Luật Hải quan" and other laws stay plain
-const refVi=s=>s.replace(/(Thông tư (?:hướng dẫn )?cơ bản|mục) (\d+(?:の\d+)?(?:[−－-]\d+)+)/g,(m,w,no)=>refBtn(ttId(no),m)).replace(/Điều (\d+(?:-\d+)?)/g,(m,no,i)=>{const rest=s.slice(i+m.length).replace(/^(?:\s*(?:điểm|khoản|Điểm|Khoản|mục|tiết)\s*\d+(?:[–\-]\d+)?(?:\([a-z]\))?|\s*\([a-z]\))*\s*/,'');
- if(/^(Luật (?!Kinh doanh)|Bộ luật|đến )/.test(rest))return m;return refBtn((/^Nghị định/.test(rest)?'rei':/^Thông tư/.test(rest)?'soku':'tsu')+no,m)});
-const refs=(text,q)=>{const h=esc(text);if(q.subj!=1)return h;return h.split('\n').map(l=>{const k=l.indexOf('Căn cứ: ');return k<0?refVi(l):refVi(l.slice(0,k))+'Căn cứ: '+refJa(l.slice(k+8))}).join('\n')};
+const refJa=s=>{let cur='';return s.split(/([・、〜～])/).map((t,i)=>{if(i%2)return t;const n=/^(\s*)(基本通達)?(\d+(?:の\d+)?(?:[−－-]\d+)+)/.exec(t);if(n&&(n[2]||cur=='tt')){cur='tt';return n[1]+refBtn(ttId(n[3]),t.slice(n[1].length,n[0].length))+t.slice(n[0].length)}const m=/^(\s*)(関税法|法|令|規則)?(\d+)条(の(\d+))?/.exec(t);if(!m){if(/^\s*[^\d\s(（]/.test(t))cur='';return t}if(m[2])cur=PRE[m[2]];if(!cur)return t;return m[1]+refBtn(cur+m[3]+(m[5]?'-'+m[5]:''),m[0].slice(m[1].length))+t.slice(m[0].length)}).join('')};
+// "Điều 6", "Điều 8 Nghị định", "Điều 1-2 Thông tư", "Điều 67 Luật Hải quan"; other laws stay plain
+const MORE=/^(?:\s*(?:điểm|khoản|Điểm|Khoản|mục|tiết)\s*\d+(?:[–\-]\d+)?(?:\([a-z]\))?|\s*\([a-z]\))*\s*/;
+// "Điều 108-4 đến Điều 112 Luật Hải quan": every article of the list belongs to the law named after it
+const lawAfter=t=>{let x;do{t=t.replace(MORE,'');x=/^(?:,|và|hoặc|đến)\s*(?:(?:(?:[Kk]hoản|[Đđ]iểm)\s*\d+\s*)*(?:Điều )?\d+(?:-\d+)?|(?:[Kk]hoản|[Đđ]iểm)\s*\d+)/.exec(t);if(x)t=t.slice(x[0].length)}while(x);return t.replace(/^của /,'')};
+// kan: link Customs Act citations only (subjects whose other "Điều N" are not the 通関業法)
+const refVi=(s,kan)=>s.replace(/(Thông tư (?:hướng dẫn )?cơ bản|mục) (\d+(?:の\d+)?(?:[−－-]\d+)+)/g,(m,w,no)=>kan?m:refBtn(ttId(no),m)).replace(/関税法第?(\d+)条(?:の(\d+))?/g,(m,n,k)=>refBtn('kan'+n+(k?'-'+k:''),m)).replace(/Điều (\d+(?:-\d+)?)/g,(m,no,i,all)=>{const rest=all.slice(i+m.length).replace(MORE,'');
+ if(/^Luật Hải quan/.test(lawAfter(rest))||/Luật Hải quan,? $/.test(all.slice(0,i)))return refBtn('kan'+no,m);
+ if(kan||/^(Luật (?!Kinh doanh)|Bộ luật|đến )/.test(rest))return m;return refBtn((/^Nghị định/.test(rest)?'rei':/^Thông tư/.test(rest)?'soku':'tsu')+no,m)});
+const refs=(text,q)=>{const h=esc(text);if(q.subj!=1)return refVi(h,1);return h.split('\n').map(l=>{const k=l.indexOf('Căn cứ: ');return k<0?refVi(l):refVi(l.slice(0,k))+'Căn cứ: '+refJa(l.slice(k+8))}).join('\n')};
+// Customs Act articles the Japanese question itself cites, offered under the stem
+const kanCites=q=>{const t=[q.s,...(q.o||[]).map(x=>x[0])].map(raw).join('\n').normalize('NFKC');const ids=new Map();for(const m of t.matchAll(/関税法第?([0-9一二三四五六七八九十百]+)条(?:の([0-9一二三四五六七八九十]+))?/g)){const n=kn(m[1]),k=m[2]?'-'+kn(m[2]):'';ids.set('kan'+n+k,`関税法${n}条${k.replace('-','の')}`)}
+ const b=[...ids].map(([id,l])=>refBtn(id,l)).filter(x=>x.startsWith('<'));return b.length?`<p class="sm cites" lang="ja">📖 ${b.join('　')}</p>`:''};
+const kn=s=>{if(/^\d+$/.test(s))return +s;let t=0,c=0;for(const x of s){const d='一二三四五六七八九'.indexOf(x)+1;if(d)c=d;else{t+=(c||1)*(x=='百'?100:10);c=0}}return t+c};
 
 const paraHTML=p=>`<div class="p${/^[（イロ]/.test(p[3])?' sub':p[3]&&!/[０-９]/.test(p[3])?' it':''}"><div class="j" lang="ja">${p[3]?`<b class="no">${esc(p[3])}</b> `:''}${J(p[0])}</div><div class="v">${esc(p[1])}</div></div>`;
 let box=null,boxFrom=null;
@@ -49,16 +58,16 @@ const openLaw=(id,from)=>{const a=L.find(x=>x.id==id);if(!a)return;closeLaw();bo
 
 // ---- questions
 // the choices of a fill-in question: two number/choice pairs a row, numbered down each side
-const optTable=(q,exam)=>{const n=Math.ceil(q.o.length/2),cell=i=>q.o[i]?`<td class="n">${i+1}</td><td><div class="j" lang="ja">${J(q.o[i][0])}</div>${exam?'':`<div class="vi" data-vi ${P.vi?'':'hidden'}>${esc(q.o[i][1])}</div>`}</td>`:'<td></td><td></td>';
+const optTable=(q,exam)=>{const n=Math.ceil(q.o.length/2),cell=i=>q.o[i]?`<td class="n">${i+1}</td><td><div class="j" lang="ja">${J(q.o[i][0])}</div>${exam?'':`<div class="vi" data-vi ${P.vi?'':'hidden'}>${refVi(esc(q.o[i][1]),1)}</div>`}</td>`:'<td></td><td></td>';
  return `<div class="ot" data-vi ${P.vi&&!exam?'':'hidden'}><table><tbody>${Array.from({length:n},(_,i)=>`<tr>${cell(i)}${cell(i+n)}</tr>`).join('')}</tbody></table></div>`};
 // the option list is in the table, so it is left out of the translated stem
 const stemVi=q=>q.type=='cloze'?q.v.split('\n').filter(l=>!/^Các phương án( lựa chọn)?:/.test(l)).join('\n').trim():q.v;
 const qv=(q,o={})=>`<article class="q" data-q="${q.id}"><div class="meta"><span>${o.no?`Câu ${o.no}. `:''}<span lang="ja">${TY[q.type].split(' (')[0]}</span></span></div>
-<div class="stem" lang="ja">${J(q.s)}</div>${o.exam||!stemVi(q)?'':`<p class="vi" data-vi ${P.vi?'':'hidden'}>${esc(stemVi(q))}</p>`}
+<div class="stem" lang="ja">${J(q.s)}</div>${o.exam||!stemVi(q)?'':`<p class="vi" data-vi ${P.vi?'':'hidden'}>${refVi(esc(stemVi(q)),1)}</p>`}${o.exam?'':kanCites(q)}
 ${q.type=='cloze'?optTable(q,o.exam):''}
 ${q.type=='cloze'?`<div class="cz">${Object.keys(q.a).map(k=>`<label data-k="${k}"><b lang="ja">（${k}）</b><select id="${q.id}-${k}" lang="ja"><option value="">Chọn</option>${q.o.map((x,i)=>`<option value="${i}">${i+1}. ${esc(raw(x[0]))}</option>`).join('')}</select></label>`).join('')}</div>`
 :q.type=='calc'?`<div class="gap"><input class="num" id="${q.id}-n" inputmode="numeric" placeholder="Nhập kết quả" aria-label="Kết quả"> <span>円</span></div>`
-:`<div class="opts">${q.o.map((x,i)=>`<div class="opt ${q.type}" role="${q.type=='multi'?'checkbox':'radio'}" aria-checked="false" tabindex="0" data-i="${i}"><span class="n">${i+1}</span><div><div class="t" lang="ja">${J(x[0])}</div>${o.exam?'':`<div class="vi" data-vi ${P.vi?'':'hidden'}>${esc(x[1])}</div>`}<div class="why" hidden></div></div></div>`).join('')}${q.type=='single'&&q.de?`<div class="opt single" role="radio" aria-checked="false" tabindex="0" data-i="-1"><span class="n">0</span><div class="t" lang="ja">該当するものはない</div></div>`:''}</div>`}
+:`<div class="opts">${q.o.map((x,i)=>`<div class="opt ${q.type}" role="${q.type=='multi'?'checkbox':'radio'}" aria-checked="false" tabindex="0" data-i="${i}"><span class="n">${i+1}</span><div><div class="t" lang="ja">${J(x[0])}</div>${o.exam?'':`<div class="vi" data-vi ${P.vi?'':'hidden'}>${refVi(esc(x[1]),1)}</div>`}<div class="why" hidden></div></div></div>`).join('')}${q.type=='single'&&q.de?`<div class="opt single" role="radio" aria-checked="false" tabindex="0" data-i="-1"><span class="n">0</span><div class="t" lang="ja">該当するものはない</div></div>`:''}</div>`}
 <div class="row gap" data-act>${o.exam?'':`<button class="btn" data-check>Chấm câu này</button><button class="chip" data-qvi aria-pressed="${P.vi}">Dịch</button>`}</div><div class="res" hidden></div></article>`;
 const answer=(q,el)=>{if(q.type=='cloze'){const a={};for(const k in q.a){const v=$(`[data-k="${k}"] select`,el).value;if(v==='')return null;a[k]=+v}return a}if(q.type=='calc'){const v=$('.num',el).value.replace(/\D/g,'');return v===''?null:+v}const a=$$('.opt.on',el).map(x=>+x.dataset.i);return a.length?a:null};
 const right=(q,a)=>{if(a==null)return false;if(q.type=='cloze')return Object.keys(q.a).every(k=>q.a[k]===a[k]);if(q.type=='calc')return a===q.a;const g=q.a.length?q.a:[-1];return g.length==a.length&&g.every(i=>a.includes(i))};

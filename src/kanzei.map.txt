@@ -1,0 +1,75 @@
+# Chỉ dùng cho 関税法: thêm cách dịch trong bản tiếng Việt của luật này (cùng định dạng tsukangyoho.map.txt)
+政令|せいれい|nghị định của Chính phủ
+財務省令|ざいむしょうれい|thông tư của Bộ Tài chính
+規定|きてい|quy định
+場合|ばあい|trường hợp
+額|がく|số tiền|số thuế|mức
+当該|とうがい|tương ứng|liên quan|đó
+認定|にんてい|xác định|công nhận
+税関|ぜいかん|hải quan
+特例|とくれい|chế độ đặc biệt|quy định đặc biệt|đặc biệt
+更正|こうせい|điều chỉnh
+準用|じゅんよう|áp dụng tương ứng
+同項|どうこう|khoản đó
+同条|どうじょう|Điều đó
+税関職員|ぜいかんしょくいん|nhân viên hải quan
+指定保税地域|していほぜいちいき|khu ngoại quan chỉ định
+総合保税地域|そうごうほぜいちいき|khu ngoại quan tổng hợp
+保税地域|ほぜいちいき|khu vực ngoại quan
+保税蔵置場|ほぜいぞうちじょう|kho ngoại quan
+保税工場|ほぜいこうじょう|nhà máy ngoại quan
+保税展示場|ほぜいてんじじょう|khu triển lãm ngoại quan
+保税運送|ほぜいうんそう|vận chuyển ngoại quan
+保税作業|ほぜいさぎょう|hoạt động gia công ngoại quan|hoạt động ngoại quan|gia công ngoại quan
+外国貨物|がいこくかもつ|hàng hóa nước ngoài|hàng nước ngoài
+内国貨物|ないこくかもつ|hàng hóa trong nước|hàng nội địa
+外国貿易船|がいこくぼうえきせん|tàu ngoại thương
+船用品|せんようひん|đồ dùng trên tàu|vật phẩm dùng trên tàu|vật dụng trên tàu
+機用品|きようひん|đồ dùng trên tàu bay|vật phẩm dùng trên tàu bay|vật dụng trên tàu bay
+船舶|せんぱく|tàu biển|tàu
+航空機|こうくうき|tàu bay|máy bay
+記載|きさい|ghi
+保存|ほぞん|lưu giữ|lưu trữ
+書類|しょるい|chứng từ|giấy tờ|hồ sơ
+帳簿|ちょうぼ|sổ sách
+電磁的記録|でんじてききろく|dữ liệu điện từ
+許可|きょか|giấy phép|cấp phép|cho phép|phép
+承認|しょうにん|phê duyệt
+申告|しんこく|khai báo|tờ khai
+特例申告書|とくれいしんこくしょ|tờ khai đặc biệt
+特例申告|とくれいしんこく|khai báo đặc biệt
+輸入|ゆにゅう|nhập khẩu
+輸出|ゆしゅつ|xuất khẩu
+関税定率法|かんぜいていりつほう|Luật Biểu thuế hải quan
+関税に関する法律|かんぜいにかんするほうりつ|luật khác về thuế hải quan|luật về thuế hải quan|pháp luật về thuế hải quan
+関税|かんぜい|thuế hải quan
+国税通則法|こくぜいつうそくほう|Luật Thông tắc quốc thuế
+国税|こくぜい|quốc thuế
+担保|たんぽ|bảo đảm
+拘禁刑|こうきんけい|hình phạt giam giữ
+罰金|ばっきん|phạt tiền
+通告|つうこく|thông báo nộp phạt
+処分|しょぶん|quyết định|xử lý|định đoạt
+交付|こうふ|cấp|giao
+事項|じこう|nội dung|vấn đề
+調査|ちょうさ|kiểm tra|điều tra|khảo sát
+違反|いはん|vi phạm
+貨物|かもつ|hàng hóa
+手続|てつづき|thủ tục
+通知書|つうちしょ|thông báo
+通知|つうち|thông báo
+公告|こうこく|thông báo công khai|công bố|niêm yết
+取消し|とりけし|hủy bỏ|thu hồi
+停止|ていし|đình chỉ|tạm dừng
+期間|きかん|thời hạn|thời gian
+申請書|しんせいしょ|đơn đề nghị|đơn
+同意|どうい|đồng ý
+審査請求|しんさせいきゅう|yêu cầu thẩm tra
+暴力団員等|ぼうりょくだんいんとう|thành viên băng đảng tội phạm
+質問|しつもん|chất vấn|hỏi
+権限|けんげん|quyền hạn|thẩm quyền
+事業|じぎょう|hoạt động kinh doanh|hoạt động
+基準|きじゅん|tiêu chuẩn
+積戻し|つみもどし|tái xuất
+積込み|つみこみ|xếp lên
+本邦|ほんぽう|Nhật Bản
