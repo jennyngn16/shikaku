@@ -1,0 +1,6 @@
+module.exports={
+list:["Mục đích, định nghĩa, phạm vi nghiệp vụ", "Cấp phép kinh doanh", "Điều kiện không được cấp phép", "Văn phòng kinh doanh", "Chấm dứt, thu hồi và kế thừa giấy phép", "Thông báo thay đổi", "Chuyên viên thông quan: bố trí và thẩm định", "Lấy ý kiến và thông báo kiểm tra", "Nghĩa vụ của doanh nghiệp và chuyên viên", "Sổ sách, thông báo, báo cáo", "Xác nhận và mất tư cách chuyên viên", "Xử lý giám sát, kỷ luật, lệnh cải thiện", "Hình phạt"],
+// exam questions, by id
+id:{"d59-01": 1, "d59-06": 1, "d59-11": 1, "d59-07": 2, "d59-02": 3, "d59-12": 4, "d59-03": 5, "d59-13": 5, "d59-14": 6, "d59-08": 7, "d59-09": 7, "d59-04": 9, "d59-15": 9, "d59-05": 10, "d59-16": 10, "d59-17": 11, "d59-18": 11, "d59-10": 12, "d59-19": 12, "d59-20": 13, "d58-06": 1, "d58-11": 1, "d58-07": 2, "d58-13": 3, "d58-12": 4, "d58-14": 5, "d58-15": 5, "d58-16": 6, "d58-01": 7, "d58-08": 7, "d58-02": 8, "d58-09": 9, "d58-17": 9, "d58-10": 10, "d58-18": 10, "d58-03": 11, "d58-19": 11, "d58-04": 12, "d58-20": 12, "d58-05": 13},
+// sample questions, by the topic written in questions.txt
+name:{"Mục đích, định nghĩa": 1, "Giấy phép kinh doanh": 2, "Bố trí tsukanshi": 7, "Văn phòng thông quan": 4, "Thẩm tra của tsukanshi": 7, "Cấm cho mượn danh nghĩa": 9, "Nêu ý kiến, kiểm hóa": 8, "Nghĩa vụ của đại lý": 9, "Xác nhận, kỷ luật": 11, "Xử phạt công ty": 13}};

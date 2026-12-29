@@ -7,7 +7,7 @@ const yomi=(n,u)=>{const h=Math.floor(n/100),t=Math.floor(n/10)%10,o=n%10;let s=
  if(u=='年')return (o==4?s.replace(/よん$/,'よ'):s)+'ねん';
  if(u=='項'){if(o==1)s=s.replace(/いち$/,'いっ');if(o==8)s=s.replace(/はち$/,'はっ');if(!o&&t)s=s.replace(/じゅう$/,'じゅっ');if(o==6)s=s.replace(/ろく$/,'ろっ')}
  return s+{条:'じょう',項:'こう',号:'ごう','':''}[u]};
-module.exports=(plain,terms)=>{const R=f=>fs.readFileSync(path.join(__dirname,f),'utf8');
+module.exports=(plain,rd)=>{const R=f=>fs.readFileSync(path.join(__dirname,f),'utf8');
  const LAWS=[['tsukangyoho','通関業法','tsu'],['sekorei','通関業法施行令','rei'],['kisoku','通関業法施行規則','soku'],['tsutatsu','通関業法基本通達','tt']],N=JSON.parse(R('tsukangyoho.notes.json'));
  const map={};for(const l of R('tsukangyoho.map.txt').split('\n')){if(!l||l[0]=='#')continue;const[w,r,...v]=l.split('|');map[w]={r,v}}
  const keys=Object.keys(map).sort((a,b)=>b.length-a.length);
@@ -23,7 +23,7 @@ module.exports=(plain,terms)=>{const R=f=>fs.readFileSync(path.join(__dirname,f)
      out.push([m[0],'だい'+yomi(n,m[2])+(sub?'の'+yomi(sub,''):''),m[0],v]);v?st.ok++:(st.no++,st.miss[m[0]]=(st.miss[m[0]]||0)+1);i+=m[0].length;continue}
    if(/^(法(第|（|施行の日)|令(第|（|」))/.test(rest)&&!/[一-龠]/.test(s[i-1]||'')){flush();const w=rest[0],v=find(vi,[w=='法'?'Luật':'Nghị định']);out.push([w,w=='法'?'ほう':'れい',w,v]);v?st.ok++:st.no++;i++;continue}
    const k=keys.find(k=>s.startsWith(k,i));
-   if(k){flush();const v=find(vi,map[k].v);if(v)st.ok++;else{st.no++;st.miss[k]=(st.miss[k]||0)+1}out.push([k,/[一-龠々]/.test(k)?map[k].r:'',k,v||'']);i+=k.length;continue}
+   if(k){flush();const v=find(vi,map[k].v);if(v)st.ok++;else{st.no++;st.miss[k]=(st.miss[k]||0)+1}out.push([k,/[一-龠々]/.test(k)?map[k].r||rd(k):'',k,v||'']);i+=k.length;continue}
    buf+=s[i++]}
   flush();const r=[];for(const x of out)if(typeof x=='string'&&typeof r[r.length-1]=='string')r[r.length-1]+=x;else r.push(x);return r};
  const id=(pre,no)=>pre=='tt'?pre+no.replace('の','n'):no=='附則'?pre+'fu':pre+num(no.replace(/第|条.*/g,''))+(/の/.test(no)?'-'+num(no.split('の')[1]):'');

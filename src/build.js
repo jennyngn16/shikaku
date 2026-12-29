@@ -8,8 +8,11 @@ const terms=Object.keys(G).filter(k=>G[k].t=='T').sort((a,b)=>b.length-a.length)
 const miss={};
 K.builder({dicPath:path.join(__dirname,'../node_modules/kuromoji/dict')}).build((e,tk)=>{if(e)throw e;
  const seen={};
- function plain(s){return s?tk.tokenize(s).map(t=>{const w=t.surface_form;let b=t.basic_form=='*'?w:t.basic_form;
-   let r=t.reading&&t.reading!='*'?hira(t.reading):'';if(G[w]&&G[w].r&&hasK(w))r=G[w].r;
+ // readings kuromoji lacks or gets wrong
+ const FIX={'扱':'あつかい','該':'がい','引':'ひき','行っ':'おこなっ','等':'とう','他':'ほか','指':'し','申':'もうし','令':'れい','年':'ねん','界':'かい','業':'ぎょう','節':'せつ','章':'しょう','語':'ご','漏洩':'ろうえい','間':'あいだ'};
+ const rd=s=>tk.tokenize(s).map(t=>FIX[t.surface_form]||(t.reading&&t.reading!='*'?hira(t.reading):hasK(t.surface_form)?'':t.surface_form)).join('');
+ function plain(s){let prev='';return s?tk.tokenize(s).map(t=>{const w=t.surface_form;let b=t.basic_form=='*'?w:t.basic_form;
+   let r=t.reading&&t.reading!='*'?hira(t.reading):'';if(FIX[w])r=FIX[w];if(w=='間'&&prev=='税関')r='かん';prev=w;if(G[w]&&G[w].r&&hasK(w))r=G[w].r;
    const g=G[w]?w:G[b]?b:'';const skip=/^(記号)/.test(t.pos)||/^[\s\d,.()（）・「」、。]+$/.test(w);
    if(skip)return w;
    if(!g&&!/助詞|助動詞|非自立|接尾|数/.test(t.pos+t.pos_detail_1)&&!/^[ぁ-ん]$/.test(w))miss[b]=(miss[b]||0)+1;
@@ -18,7 +21,7 @@ K.builder({dicPath:path.join(__dirname,'../node_modules/kuromoji/dict')}).build(
  const LW={};for(const l of R('tsukangyoho.map.txt').split('\n')){const[w,r,m]=l.split('|');if(m&&w.length>1&&l[0]!='#')LW[w]={r,m}}
  let extra=[];
  function tok(s){const out=[];let i=0,buf='';while(i<s.length){const x=extra.find(t=>s.startsWith(t,i)),t=terms.find(t=>s.startsWith(t,i));
-   if(x&&(!t||x.length>t.length)){out.push(...plain(buf));buf='';if(!G[x])G[x]={...LW[x],t:''};out.push([x,hasK(x)?G[x].r:'',x]);seen[x]=1;i+=x.length;continue}if(t){out.push(...plain(buf));buf='';out.push([t,hasK(t)?G[t].r:'',t]);seen[t]=1;i+=t.length}else buf+=s[i++]}out.push(...plain(buf));
+   if(x&&(!t||x.length>t.length)){out.push(...plain(buf));buf='';if(!G[x])G[x]={...LW[x],t:''};out.push([x,hasK(x)?G[x].r||LW[x]?.r||rd(x):'',x]);seen[x]=1;i+=x.length;continue}if(t){out.push(...plain(buf));buf='';out.push([t,hasK(t)?G[t].r||rd(t):'',t]);seen[t]=1;i+=t.length}else buf+=s[i++]}out.push(...plain(buf));
    const m=[];for(const x of out){if(typeof x=='string'&&typeof m[m.length-1]=='string')m[m.length-1]+=x;else m.push(x)}return m}
  const two=s=>{const i=s.indexOf('||');return i<0?[s.trim(),'']:[s.slice(0,i).trim(),s.slice(i+2).trim()]};
  // stories
@@ -37,13 +40,24 @@ K.builder({dicPath:path.join(__dirname,'../node_modules/kuromoji/dict')}).build(
   else if(last=='s')q.s+='\n'+l; else throw l}
  for(const q of qs){const[j,v]=two(q.s);extra=q.de?Object.keys(LW).sort((a,b)=>b.length-a.length):[];q.s=tok(j);q.v=v;if(q.a===undefined)q.a=[];}
  // laws
- const law=require('./laws.js')(plain);const laws=law.laws;let a;console.log('law words with a match in the translation',law.st.ok,'without',law.st.no);
+ const law=require('./laws.js')(plain,rd);const laws=law.laws;let a;console.log('law words with a match in the translation',law.st.ok,'without',law.st.no);
 for(const l of R('laws.txt').split('\n')){if(!l.trim())continue;
   if(l[0]=='#'){const p=l.slice(1).split('|').map(x=>x.trim());a={id:p[0],law:p[1],no:p[2],jp:tok(p[3]),t:p[3],vi:p[4],ch:p[5]||'',p:[],tip:'',sample:1};laws.push(a)}
   else if(l[0]=='*')a.tip=l.slice(2);else{const[j,v]=two(l);a.p.push([tok(j),v,j,''])}}
- const D={};for(const k in G)D[k]=[G[k].r||'',G[k].m,G[k].t?1:0];
+ const D={};for(const k in G)D[k]=[G[k].r||(hasK(k)?rd(k):''),G[k].m,G[k].t?1:0];
+ // one topic list for the 通関業法 questions, in the order of the law
+ const T=require('./topics.js');for(const q of qs){const n=T.id[q.id]??T.name[q.topic];if(String(q.subj)=='1'){if(n===undefined)throw new Error('no topic for '+q.id);q.topic=T.list[n-1];q.tn=n}}
+ // readings for Japanese quoted inside Vietnamese text (explanations, headings)
+ const Y={},RUN=/[一-龠々〆ヶぁ-んァ-ヺー]+/g;const scan=s=>{for(const x of String(s||'').match(RUN)||[])if(hasK(x)&&!Y[x]){extra=Object.keys(LW).sort((a,b)=>b.length-a.length);Y[x]=tok(x).map(t=>typeof t=='string'?t:[t[0],t[1]])}};
+ for(const q of qs){scan(q.e);scan(q.v);for(const o of q.o){scan(o[1]);scan(o[2])}}
+ for(const a of laws){scan(a.ch);scan(a.no);scan(a.t);scan(a.vi);scan(a.tip);for(const p of a.p){scan(p[1]);scan(p[3])}}
+ for(const e of eps){e.keys.forEach(scan);e.lines.forEach(l=>scan(l[2]))}scan('該当するものはない');
+ // headings, labels, names and the raw text behind tokens
+ const isTok=x=>Array.isArray(x)&&x.length&&x.every(t=>typeof t=='string'||(Array.isArray(t)&&typeof t[0]=='string'&&typeof t[1]=='string'))&&x.some(t=>typeof t!='string');
+ const walk=x=>{if(typeof x=='string')scan(x);else if(isTok(x))scan(x.map(t=>typeof t=='string'?t:t[0]).join(''));else if(x&&typeof x=='object')Object.values(x).forEach(walk)};
+ walk(qs);walk(eps);walk(laws);scan(R('../app.js'));scan(R('../art.js'));
  const out=path.join(__dirname,'../data');fs.mkdirSync(out,{recursive:true});
  const w=(n,x)=>{const s=Array.isArray(x)?'[\n'+x.map(y=>JSON.stringify(y)).join(',\n')+'\n]':JSON.stringify(x);fs.writeFileSync(out+'/'+n,s);console.log(n,s.length)};
- w('stories.json',eps);w('questions.json',qs);w('laws.json',laws);w('dict.json',D);
+ w('stories.json',eps);w('questions.json',qs);w('laws.json',laws);w('dict.json',D);w('yomi.json',Y);
  const ms=Object.entries(miss).sort((a,b)=>b[1]-a[1]);console.log('eps',eps.length,'q',qs.length,'laws',laws.length,'missing',ms.length);fs.writeFileSync(''+require('os').tmpdir()+'/miss.txt',ms.map(x=>x[0]).join(' '));
 });
